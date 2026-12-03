@@ -1,0 +1,570 @@
+/* TrendHub Daily — all articles */
+var POSTS = [
+  {
+    "title": "South Africa Reach 247 for Six on Day One in Guwahati",
+    "category": "Sports",
+    "excerpt": "Kuldeep Yadav took three wickets as South Africa closed day one on 247 for six in Guwahati.",
+    "url": "sports.html#india-sa-guwahati-day-one-247-6",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "India Declare on 720 for Nine in Wellington",
+    "category": "Sports",
+    "excerpt": "India declared on 720 for nine in Wellington, with KL Rahul scoring 136 and Rishabh Pant making 128.",
+    "url": "sports.html#india-720-wellington-new-zealand",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Australia Edge England in MCG Twenty20 Thriller",
+    "category": "Sports",
+    "excerpt": "Nikhil Chaudhary scored 66 as Australia beat England by three wickets with one ball to spare.",
+    "url": "sports.html#australia-england-t20-mcg-thriller",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Pakistan Seal Test Series With Eight Wicket Win Over Sri Lanka",
+    "category": "Sports",
+    "excerpt": "Pakistan beat Sri Lanka by eight wickets in Rawalpindi to win the Test series 1-0.",
+    "url": "sports.html#pakistan-sri-lanka-test-series-win",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Bangladesh A Reach Semi Finals With One Wicket Win",
+    "category": "Sports",
+    "excerpt": "Iqbal Hossain Emon hit the winning six as Bangladesh A beat Afghanistan A by one wicket in Doha.",
+    "url": "sports.html#bangladesh-a-afghanistan-a-one-wicket",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Mushfiqur Rahim Ruled Out of Centurion Test",
+    "category": "Sports",
+    "excerpt": "Mushfiqur Rahim will miss the second Test against South Africa with a groin injury.",
+    "url": "sports.html#mushfiqur-ruled-out-centurion-test",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "McBurnie Late Double Stuns Brighton at Hull",
+    "category": "Sports",
+    "excerpt": "Oli McBurnie scored twice in stoppage time as Hull City beat Brighton 2-0.",
+    "url": "sports.html#hull-brighton-mcburnie-late-double",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Arsenal Held to 2-2 Draw at Newcastle",
+    "category": "Sports",
+    "excerpt": "Arsenal were held 2-2 at Newcastle after Noni Madueke rescued a late point.",
+    "url": "sports.html#arsenal-newcastle-2-2-draw",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Leeds Stun Chelsea With 4-1 Win at Stamford Bridge",
+    "category": "Sports",
+    "excerpt": "Leeds United came from behind to beat Chelsea 4-1 in their first win at Stamford Bridge since 1999.",
+    "url": "sports.html#leeds-stun-chelsea-4-1",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Pochettino Takes Charge of Manchester United at Liverpool",
+    "category": "Sports",
+    "excerpt": "Mauricio Pochettino takes charge of Manchester United for the first time at Anfield against Liverpool.",
+    "url": "sports.html#pochettino-first-game-liverpool-man-utd",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Real Madrid Come Back to Beat Celta Vigo 2-1",
+    "category": "Sports",
+    "excerpt": "Carlos Espi scored a late winner as Real Madrid came from behind to beat Celta Vigo 2-1.",
+    "url": "sports.html#real-madrid-celta-vigo-2-1-comeback",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Dortmund Go Top After Late Win at Gladbach",
+    "category": "Sports",
+    "excerpt": "Felix Nmecha scored late as Borussia Dortmund beat Gladbach 1-0 to go top of the Bundesliga.",
+    "url": "sports.html#dortmund-top-bundesliga-gladbach",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Alcaraz and Zverev Reach ATP Finals Title Match",
+    "category": "Sports",
+    "excerpt": "Carlos Alcaraz and Alexander Zverev won their semi finals to reach the ATP Finals title match in Turin.",
+    "url": "sports.html#atp-finals-alcaraz-zverev-final",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Saudi Arabia Beat France 1-0 at Under-17 World Cup",
+    "category": "Sports",
+    "excerpt": "Shaman Al-Kahtani scored the only goal as Saudi Arabia beat France 1-0 in Doha.",
+    "url": "sports.html#saudi-arabia-france-u17-1-0",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Verstappen Wins Las Vegas Grand Prix From Pole",
+    "category": "Sports",
+    "excerpt": "Max Verstappen won the Las Vegas Grand Prix after Kimi Antonelli was fastest in qualifying but took a grid penalty.",
+    "url": "sports.html#verstappen-wins-las-vegas-grand-prix",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Hunger Games Prequel Tops the Box Office",
+    "category": "Entertainment",
+    "excerpt": "The Hunger Games prequel opens with 56 million dollars on its first day in North America.",
+    "url": "entertainment.html#hunger-games-sunrise-reaping-box-office",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Jamie Miller Holds UK Number One for a Fifth Week",
+    "category": "Entertainment",
+    "excerpt": "Jamie Miller holds the UK number one spot for a fifth week with Babydoll.",
+    "url": "entertainment.html#jamie-miller-babydoll-fifth-week-number-one",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Robert Pattinson Named as the New James Bond",
+    "category": "Entertainment",
+    "excerpt": "Robert Pattinson is named the new James Bond, with Denis Villeneuve set to direct.",
+    "url": "entertainment.html#robert-pattinson-new-james-bond",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Ramayana Passes 1,500 Crore in Just Two Weeks",
+    "category": "Entertainment",
+    "excerpt": "Ramayana passes 1,500 crore rupees worldwide in just 14 days.",
+    "url": "entertainment.html#ramayana-part-1-1500-crore",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Godzilla Minus Zero Sets a Box Office Record",
+    "category": "Entertainment",
+    "excerpt": "Godzilla Minus Zero sets the record for a live-action foreign-language opening in North America.",
+    "url": "entertainment.html#godzilla-minus-zero-record-opening",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "The Cat in the Hat Opens Second at the Box Office",
+    "category": "Entertainment",
+    "excerpt": "The Cat in the Hat opens with 20.5 million dollars in North America.",
+    "url": "entertainment.html#cat-in-the-hat-2026-opening",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "U2 Score a Twelfth UK Number One Album",
+    "category": "Entertainment",
+    "excerpt": "U2 score their twelfth UK number one album with Carnaval De Luz.",
+    "url": "entertainment.html#u2-carnaval-de-luz-number-one-album",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "James Blunt Returns to Number One After Nearly 20 Years",
+    "category": "Entertainment",
+    "excerpt": "James Blunt returns to the top of the UK albums chart after nearly 20 years.",
+    "url": "entertainment.html#james-blunt-airplane-mode-number-one",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Black Doves Season Two Tops Netflix Around the World",
+    "category": "Entertainment",
+    "excerpt": "Black Doves Season 2 becomes the most-watched show on Netflix around the world.",
+    "url": "entertainment.html#black-doves-season-2-netflix-number-one",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Taken: Natalee Holloway Stays at Number One on Netflix",
+    "category": "Entertainment",
+    "excerpt": "Taken: Natalee Holloway holds the Netflix number one spot for a second week.",
+    "url": "entertainment.html#taken-natalee-holloway-netflix-top-10",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Netflix Horror Series The Body Is a Surprise Hit",
+    "category": "Entertainment",
+    "excerpt": "Netflix horror series The Body draws 5.1 million views in its first five days.",
+    "url": "entertainment.html#the-body-netflix-horror-series",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Predator: Badlands Sets a Franchise Box Office Record",
+    "category": "Entertainment",
+    "excerpt": "Predator: Badlands opens with 80 million dollars worldwide, a franchise record.",
+    "url": "entertainment.html#predator-badlands-box-office-record",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Olivia Rodrigo Brings Christmas Early to the UK Chart",
+    "category": "Entertainment",
+    "excerpt": "Olivia Rodrigo enters the UK Top 10 with her first Christmas song.",
+    "url": "entertainment.html#olivia-rodrigo-christmas-single",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Oasis and Iron Maiden Join the Rock and Roll Hall of Fame",
+    "category": "Entertainment",
+    "excerpt": "Oasis and Iron Maiden join the Rock and Roll Hall of Fame class of 2026.",
+    "url": "entertainment.html#rock-hall-2026-inductees",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Dhindora Season Two Arrives on Netflix After Five Years",
+    "category": "Entertainment",
+    "excerpt": "Dhindora Season 2 arrives on Netflix five years after the first season.",
+    "url": "entertainment.html#dhindora-season-2-netflix",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Claude Helps Claim a Proof of the Riemann Hypothesis",
+    "category": "Trending",
+    "excerpt": "An AI-assisted proof claim has been independently verified in Lean code, but it is not yet peer reviewed.",
+    "url": "trending.html#riemann-hypothesis-claude-proof",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "CrowdStrike in Talks to Buy Zscaler in Huge Cyber Deal",
+    "category": "Trending",
+    "excerpt": "The two cybersecurity firms together are worth about 265 billion dollars, but no deal is certain yet.",
+    "url": "trending.html#crowdstrike-zscaler-talks",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Zelda Ocarina of Time Remake Sells 5.2 Million Copies in Four Days",
+    "category": "Trending",
+    "excerpt": "Nintendo says the Switch 2 remake is its fastest selling game on the new console so far.",
+    "url": "trending.html#zelda-ocarina-remake-sales",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Wolfenstein 3 Is Officially in Production at MachineGames",
+    "category": "Trending",
+    "excerpt": "Xbox confirmed the long-awaited sequel during its 25th anniversary celebrations.",
+    "url": "trending.html#wolfenstein-3-in-production",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Game Awards 2026 Nominees Revealed as GTA 6 Leads With Eight Nods",
+    "category": "Trending",
+    "excerpt": "Six games will compete for Game of the Year at the ceremony on 10 December.",
+    "url": "trending.html#game-awards-2026-nominees",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Beaver Moon on 24 November Starts a Run of Four Supermoons",
+    "category": "Trending",
+    "excerpt": "The full Beaver Moon begins a run of four supermoons lasting into February 2027.",
+    "url": "trending.html#beaver-moon-supermoon-series",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Voyager 1 Becomes the First Object One Light-Day From Earth",
+    "category": "Trending",
+    "excerpt": "NASA's probe reached about 16 billion miles from Earth on 18 November.",
+    "url": "trending.html#voyager-1-one-light-day",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Webb Telescope Study Reconstructs a Stellar Merger in Andromeda",
+    "category": "Trending",
+    "excerpt": "A Nature study used Webb data to piece together the history of colliding stars.",
+    "url": "trending.html#webb-andromeda-stellar-merger",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "UN Talks on Killer Robots Fail to Agree Binding Rules",
+    "category": "Trending",
+    "excerpt": "Geneva talks ended with only a promise to work on possible rules by 2028.",
+    "url": "trending.html#un-killer-robots-talks-fail",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Google Brings Computer Use to the Gemini App for Mac",
+    "category": "Trending",
+    "excerpt": "Gemini can now click and type inside Mac apps in a separate virtual display.",
+    "url": "trending.html#gemini-computer-use-mac",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Amazon Nears a 7.5 Billion Dollar Deal for AI Startup Decart",
+    "category": "Trending",
+    "excerpt": "Amazon is in final-stage talks to buy the young AI chip software startup.",
+    "url": "trending.html#amazon-decart-7-5-billion-deal",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "IBM Unveils 520-Qubit Nighthawk r3 Quantum Processor",
+    "category": "Trending",
+    "excerpt": "IBM plans to link two of the new chips into a 1,040-qubit system in 2027.",
+    "url": "trending.html#ibm-nighthawk-r3-quantum",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Valve Says Steam Machine Prices Are Uncertain as Memory Costs Rise",
+    "category": "Trending",
+    "excerpt": "Valve cannot say how many more Steam Machines it can make, or at what price.",
+    "url": "trending.html#valve-steam-machine-price-uncertain",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "BepiColombo Reaches Mercury After an Eight-Year Journey",
+    "category": "Trending",
+    "excerpt": "The ESA and JAXA spacecraft entered Mercury orbit on 21 November.",
+    "url": "trending.html#bepicolombo-mercury-arrival",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "OpenAI and Google Cut the Cost of Top AI Models",
+    "category": "Trending",
+    "excerpt": "Gemini 4 Neon costs less than half the price of the leading OpenAI and Anthropic models.",
+    "url": "trending.html#openai-google-ai-price-cuts",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "South Africa Beat Bangladesh by Nine Wickets in First Test",
+    "category": "Sports",
+    "excerpt": "South Africa took a 1-0 lead in the series with a nine-wicket win over Bangladesh in Johannesburg.",
+    "url": "sports.html#sa-beat-bangladesh-first-test",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Bangladesh vs South Africa: Second Test Starts 23 November in Centurion",
+    "category": "Sports",
+    "excerpt": "Bangladesh must win in Centurion to level the series after losing the first Test by nine wickets.",
+    "url": "sports.html#bangladesh-sa-second-test-preview",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "India Host South Africa in Guwahati From 22 November",
+    "category": "Sports",
+    "excerpt": "India and South Africa meet in the second Test in Guwahati, starting 22 November 2026.",
+    "url": "sports.html#india-sa-guwahati-test",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "FIFA U-17 World Cup 2026 Kicks Off in Qatar",
+    "category": "Sports",
+    "excerpt": "The FIFA U-17 World Cup 2026 began in Qatar on 19 November, with the final set for 13 December.",
+    "url": "sports.html#u17-world-cup-qatar",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "GTA 6 Is Finally Here",
+    "category": "Trending",
+    "excerpt": "After a 13-year wait, Grand Theft Auto 6 was released on 19 November 2026.",
+    "url": "trending.html#gta-6-released",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Stranger Things 5 Arrives on 26 November",
+    "category": "Trending",
+    "excerpt": "The final season of Stranger Things begins on 26 November, with Volume 1 dropping first.",
+    "url": "trending.html#stranger-things-5",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Zootopia 2 Hits Cinemas on 26 November",
+    "category": "Trending",
+    "excerpt": "Zootopia 2 opens in cinemas on 26 November 2026, and it is already tracking for a huge opening.",
+    "url": "trending.html#zootopia-2-cinemas",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Black Friday 2026 Falls on 27 November",
+    "category": "Trending",
+    "excerpt": "Black Friday is on 27 November 2026, with Cyber Monday following on 30 November.",
+    "url": "trending.html#black-friday-2026",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "FIFA World Cup 2026 Draw Set for 5 December in Washington DC",
+    "category": "News",
+    "excerpt": "The draw for the first 48-team FIFA World Cup will take place on 5 December 2026 in Washington DC.",
+    "url": "news.html#world-cup-2026-draw",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Avatar: Fire and Ash Collector's Edition Arrives 8 December",
+    "category": "News",
+    "excerpt": "The Collector's Edition of Avatar: Fire and Ash arrives on 4K and digital on 8 December 2026.",
+    "url": "news.html#avatar-collectors-edition",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Bitcoin Slips Below $60,000",
+    "category": "News",
+    "excerpt": "Bitcoin fell below $60,000 on 20 November 2026, its lowest point since September 2024.",
+    "url": "news.html#bitcoin-below-60000",
+    "date": "2026-11-20"
+  },
+  {
+    "title": "Stranger Things 5 to End on New Year's Eve",
+    "category": "News",
+    "excerpt": "The final episode of Stranger Things will air on New Year's Eve, closing the show's story.",
+    "url": "news.html#stranger-things-finale-new-year",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Why Bitcoin's Price Moves So Fast",
+    "category": "Economic",
+    "excerpt": "Bitcoin fell below $60,000 on 20 November. Here is why crypto prices swing so much.",
+    "url": "economic.html#why-bitcoin-moves-fast",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Black Friday and Cyber Monday: 27 and 30 November",
+    "category": "Economic",
+    "excerpt": "Black Friday is 27 November and Cyber Monday is 30 November 2026. Here is how to shop smart.",
+    "url": "economic.html#black-friday-cyber-monday",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Five Ways to Save Money When Shopping Online",
+    "category": "Economic",
+    "excerpt": "Simple habits that can save you real money every time you shop online.",
+    "url": "economic.html#save-money-shopping-online",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "How to Check a News Story Before You Share It",
+    "category": "Politics",
+    "excerpt": "Fake news spreads fast. These simple checks take one minute and can stop a false story.",
+    "url": "politics.html#check-news-before-sharing",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "What Is a General Election?",
+    "category": "Politics",
+    "excerpt": "A simple guide to how general elections work and why they matter.",
+    "url": "politics.html#what-is-general-election",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "How Big International Summits Work",
+    "category": "Politics",
+    "excerpt": "Leaders meet, talk, and sign agreements. Here is what actually happens at a summit.",
+    "url": "politics.html#how-summits-work",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Why Short Videos Are Everywhere Now",
+    "category": "Video",
+    "excerpt": "Short vertical videos have taken over the internet. Here is why they work so well.",
+    "url": "video.html#short-videos-everywhere",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "The Calm Appeal of ASMR Videos",
+    "category": "Video",
+    "excerpt": "Millions watch ASMR videos to relax. What makes soft sounds so soothing?",
+    "url": "video.html#calm-appeal-asmr",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "How to Make Your First Video With Free Tools",
+    "category": "Video",
+    "excerpt": "You do not need money to start making videos. These free tools are enough to begin.",
+    "url": "video.html#first-video-free-tools",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "What Is AI, in Simple Words?",
+    "category": "AI Tutorial",
+    "excerpt": "Artificial intelligence sounds complex, but the basic idea is simple. Here it is in plain words.",
+    "url": "ai-tutorial.html#what-is-ai-simple",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "How to Ask an AI Chatbot a Good Question",
+    "category": "AI Tutorial",
+    "excerpt": "The quality of an AI answer depends on the quality of your question. Here is how to ask well.",
+    "url": "ai-tutorial.html#ask-ai-good-question",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Make a Video With AI: The Basics",
+    "category": "AI Tutorial",
+    "excerpt": "AI tools can now help you make videos. Here is how the process works, step by step.",
+    "url": "ai-tutorial.html#make-video-with-ai",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Write Better Captions With AI",
+    "category": "AI Tutorial",
+    "excerpt": "A good caption can make people stop and watch. AI can help you write one in seconds.",
+    "url": "ai-tutorial.html#better-captions-with-ai",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "What Is the House Edge?",
+    "category": "Casino",
+    "excerpt": "Every casino game is designed so the house wins over time. This is called the house edge.",
+    "url": "casino.html#what-is-house-edge",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Gambling Rules Are Different Everywhere",
+    "category": "Casino",
+    "excerpt": "What is legal in one country may be illegal in another. Always check your local rules first.",
+    "url": "casino.html#gambling-rules-differ",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Play Responsibly: Know the Warning Signs",
+    "category": "Casino",
+    "excerpt": "Gambling should stay fun. If it stops being fun, these are the signs to watch for.",
+    "url": "casino.html#play-responsibly",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Stranger Things 5: The Final Season Begins 26 November",
+    "category": "Entertainment",
+    "excerpt": "The final season of Stranger Things starts on 26 November 2026, with the story ending on New Year's Eve.",
+    "url": "entertainment.html#stranger-things-5-final-season",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Zootopia 2 Arrives in Cinemas on 26 November",
+    "category": "Entertainment",
+    "excerpt": "Judy Hopps and Nick Wilde return in Zootopia 2, out in cinemas on 26 November 2026.",
+    "url": "entertainment.html#zootopia-2-review-preview",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Avatar: Fire and Ash Returns to the Big Screen",
+    "category": "Entertainment",
+    "excerpt": "The third Avatar film continues the story of Pandora. Here is what fans should know.",
+    "url": "entertainment.html#avatar-fire-and-ash-film",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Why 2026 Is a Big Year for Movie Fans",
+    "category": "Entertainment",
+    "excerpt": "From Avatar to Zootopia 2, this year has given cinema fans a lot to enjoy.",
+    "url": "entertainment.html#big-year-for-movie-fans",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Can You Really Earn Money Online for Free?",
+    "category": "$ Earning Free",
+    "excerpt": "An honest answer: yes, small amounts are possible, but there is no free and easy fortune.",
+    "url": "earning-free.html#earn-money-online-free-real",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Free Ways to Learn New Skills Online",
+    "category": "$ Earning Free",
+    "excerpt": "You can learn almost anything for free online, if you know where to look.",
+    "url": "earning-free.html#learn-skills-free-online",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Five Free Tools Every Beginner Should Know",
+    "category": "$ Earning Free",
+    "excerpt": "Free tools that can help you write, design, edit and plan without spending money.",
+    "url": "earning-free.html#free-tools-beginners",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "How to Spot an Online Earning Scam",
+    "category": "$ Earning Free",
+    "excerpt": "If it promises big money for no work, it is almost certainly a scam. Here is how to tell.",
+    "url": "earning-free.html#spot-earning-scam",
+    "date": "2026-11-21"
+  }
+];
