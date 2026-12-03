@@ -1,6 +1,76 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "OpenAI Reverses Decision to Cut Off Cursor",
+    "category": "Trending",
+    "excerpt": "OpenAI has reversed its decision to cut off the AI coding tool Cursor, after striking a new deal with SpaceX.",
+    "url": "trending.html#openai-reverses-cursor-cutoff",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Jennifer Barreto Crowned Miss Universe 2026",
+    "category": "Entertainment",
+    "excerpt": "Jennifer Barreto of Puerto Rico was crowned Miss Universe 2026 on home soil, the first mother to win the title.",
+    "url": "entertainment.html#jennifer-barreto-miss-universe-2026",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Russian Strikes on Ukraine Kill at Least 24",
+    "category": "News",
+    "excerpt": "Large-scale Russian air strikes on Ukraine killed at least 24 people and damaged the German embassy in Kyiv.",
+    "url": "news.html#russian-strikes-ukraine-december-3",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Kim Jong Un Visits Tianjin in China",
+    "category": "News",
+    "excerpt": "North Korean leader Kim Jong Un visited Tianjin in China, in one of his most searched trips abroad.",
+    "url": "news.html#kim-jong-un-visits-tianjin",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "India's Economy Grows 7.9% in Second Quarter",
+    "category": "Economic",
+    "excerpt": "India's economy grew 7.9% in the July-September quarter, official data showed on 30 November.",
+    "url": "economic.html#india-gdp-grows-7-9-percent-q2",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Gukesh Fights Back as Sindarov Holds Lead in Chess World Championship",
+    "category": "Sports",
+    "excerpt": "Defending champion Gukesh Dommaraju fought hard for a draw in Game 7, but Javokhir Sindarov still leads 4.5-2.5 in Geneva.",
+    "url": "sports.html#gukesh-sindarov-game-7-draw",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Dune: Part Three First Reactions Praise a Spectacular Finale",
+    "category": "Entertainment",
+    "excerpt": "The first reactions to Dune: Part Three call it a show-stopping spectacle, with praise for Timothee Chalamet, Zendaya and Robert Pattinson.",
+    "url": "entertainment.html#dune-part-three-first-reactions",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "\"Slopaganda\" Is Oxford's Word of the Year 2026",
+    "category": "Trending",
+    "excerpt": "Oxford University Press has named 'slopaganda' its 2026 Word of the Year, as use of the term rose 1,300% in a year.",
+    "url": "trending.html#slopaganda-oxford-word-of-the-year-2026",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Warren Buffett Dies at 96",
+    "category": "News",
+    "excerpt": "Warren Buffett, the legendary investor known as the Oracle of Omaha, has died at the age of 96.",
+    "url": "news.html#warren-buffett-dies-at-96",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "California Storm Floods Southern California",
+    "category": "Trending",
+    "excerpt": "A powerful storm flooded freeways and roads across Southern California, leaving at least one person dead.",
+    "url": "trending.html#california-storm-floods-southern-california",
+    "date": "2026-12-03"
+  },
+  {
     "title": "South Africa Reach 247 for Six on Day One in Guwahati",
     "category": "Sports",
     "excerpt": "Kuldeep Yadav took three wickets as South Africa closed day one on 247 for six in Guwahati.",
