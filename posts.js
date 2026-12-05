@@ -1,6 +1,146 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "NSA Urges Immediate Move to Post-Quantum Cryptography",
+    "category": "Trending",
+    "excerpt": "The NSA has told national security system owners to speed up the switch to post-quantum cryptography after AI companies reported discoveries affecting some of today's encryption.",
+    "url": "trending.html#nsa-post-quantum-cryptography-push",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "US F-16 Crashes Near Strait of Hormuz, Pilot Rescued",
+    "category": "News",
+    "excerpt": "A US F-16 fighter jet went down near the Strait of Hormuz on 4 December and the pilot was rescued by an unmanned drone boat.",
+    "url": "news.html#us-f-16-crashes-strait-of-hormuz",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "John Bolton Sentenced to Six Months in Prison",
+    "category": "Politics",
+    "excerpt": "Former national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information.",
+    "url": "politics.html#john-bolton-sentenced-six-months",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Ohio State Opts Out of Bowl Game After 8-4 Season",
+    "category": "Sports",
+    "excerpt": "Ohio State has withdrawn from bowl consideration after an 8-4 season, ending a year that began with the Buckeyes ranked number one.",
+    "url": "sports.html#ohio-state-opts-out-bowl-game",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "US Measles Cases Reach 6,943 in 2026, Highest Since 1991",
+    "category": "News",
+    "excerpt": "The United States has reported 6,943 confirmed measles cases in 2026, more than three times the total for all of 2025.",
+    "url": "news.html#us-measles-cases-6943-highest-since-1991",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "RBI Raises Repo Rate by 50 Basis Points to 6%",
+    "category": "Economic",
+    "excerpt": "India's central bank has raised its key repo rate by 50 basis points to 6 per cent, a bigger rise than markets expected.",
+    "url": "economic.html#rbi-raises-repo-rate-6-percent",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Papua Riots Kill 64 and Displace Thousands",
+    "category": "News",
+    "excerpt": "Riots linked to the Papua independence movement have killed 64 people and displaced more than 11,000, Indonesian police say.",
+    "url": "news.html#papua-riots-kill-64-displace-thousands",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "TSMC Clarifies US Investment Stays at $265 Billion After $365 Billion Claim",
+    "category": "Economic",
+    "excerpt": "TSMC has said its official US investment remains $265 billion, after a $365 billion figure was announced at an Arizona ceremony.",
+    "url": "economic.html#tsmc-clarifies-us-investment-265-billion",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Gukesh and Sindarov Draw Ninth Game as Sindarov Keeps Two-Point Lead",
+    "category": "Sports",
+    "excerpt": "World champion Gukesh Dommaraju and challenger Javokhir Sindarov drew game nine of the World Chess Championship in 41 moves.",
+    "url": "sports.html#gukesh-sindarov-game-9-draw",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "China-Linked Hackers Suspected in AI-Assisted Breaches of US Agencies",
+    "category": "Trending",
+    "excerpt": "US officials suspect China-linked hackers used an AI tool called Artex in breaches of systems tied to the CIA, FBI and Agriculture Department.",
+    "url": "trending.html#china-linked-hackers-ai-breaches-us-agencies",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "DoorDash Says AI Tools Were Used in a Data Breach Affecting Customers",
+    "category": "Trending",
+    "excerpt": "DoorDash says attackers used AI tools to access customer names, emails, phone numbers and delivery addresses in four countries.",
+    "url": "trending.html#doordash-ai-data-breach",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Trump Signs 63 Pardons and Commutations in One Day",
+    "category": "Politics",
+    "excerpt": "President Donald Trump signed 63 pardons and commutations on 3 December, covering drug cases and Clean Air Act violations.",
+    "url": "politics.html#trump-63-pardons-commutations",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Chi McBride, Star of Hawaii Five-0 and Boston Public, Dies at 65",
+    "category": "Entertainment",
+    "excerpt": "Actor Chi McBride, known for Hawaii Five-0, Boston Public and Pushing Daisies, has died at 65.",
+    "url": "entertainment.html#chi-mcbride-dies-at-65",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Magnitude 5.5 Earthquake Shakes Central Turkey and Is Felt in Ankara",
+    "category": "News",
+    "excerpt": "A magnitude 5.5 earthquake struck Corum province in central Turkey on 3 December, shaking buildings as far away as Ankara.",
+    "url": "news.html#turkey-earthquake-5-5-corum",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Netflix Reveals First Look at Kennedy, With Michael Fassbender as Joe Sr.",
+    "category": "Entertainment",
+    "excerpt": "Netflix has released first-look images of Kennedy, its eight-part drama about the Kennedy family, starring Michael Fassbender.",
+    "url": "entertainment.html#netflix-kennedy-first-look-fassbender",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Kayem Meat Recall Surges Again as Shoppers Are Told to Check Their Freezers",
+    "category": "News",
+    "excerpt": "Searches for the Kayem Foods meat recall surged this week as the USDA warns recalled packs may still be in home freezers.",
+    "url": "news.html#kayem-meat-recall-check-freezer",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Bitcoin Falls to a Two-Year Low Near $52,000 as Quantum Warning Hits Crypto",
+    "category": "Economic",
+    "excerpt": "Bitcoin fell about 12 per cent on 3 December to its lowest level since August 2024, after US agencies warned that AI advances could threaten today's encryption.",
+    "url": "economic.html#bitcoin-falls-two-year-low-52000",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Jalen Hurts Texts Joe Milton After Eagles' Thanksgiving Comeback Win",
+    "category": "Sports",
+    "excerpt": "Injured Eagles quarterback Jalen Hurts texted Joe Milton after the Thanksgiving win over Dallas, telling him to keep going.",
+    "url": "sports.html#jalen-hurts-texts-joe-milton",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Your 2027 Social Security COLA Notice Is Arriving in December",
+    "category": "Economic",
+    "excerpt": "Social Security's 3.6 per cent cost-of-living increase for 2027 is now showing up in the notices arriving in December.",
+    "url": "economic.html#social-security-cola-2027-notice",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "UN Advises Staff in Bangladesh to Limit Movements Amid Political Violence",
+    "category": "News",
+    "excerpt": "The United Nations has advised its staff in Bangladesh to limit movements and suspended non-essential activities in several districts amid political violence.",
+    "url": "news.html#un-bangladesh-staff-movements-advisory",
+    "date": "2026-12-04"
+  },
+  {
     "title": "OpenAI Reverses Decision to Cut Off Cursor",
     "category": "Trending",
     "excerpt": "OpenAI has reversed its decision to cut off the AI coding tool Cursor, after striking a new deal with SpaceX.",
