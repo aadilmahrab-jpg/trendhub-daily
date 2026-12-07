@@ -1,6 +1,146 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Eisenkot Forms New Israeli Government in Bid to Unseat Netanyahu",
+    "category": "Politics",
+    "excerpt": "Israeli opposition leader Gadi Eisenkot has told President Isaac Herzog he has formed a new government, in a move aimed at replacing Prime Minister Benjamin Netanyahu.",
+    "url": "politics.html#eisenkot-new-israeli-government",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "EF3 Tornado Tears Through Siloam Springs, Arkansas, Injuring 36",
+    "category": "News",
+    "excerpt": "An EF3 tornado tore through Siloam Springs, Arkansas, early on 6 December, injuring at least 36 people and damaging or destroying more than 200 buildings.",
+    "url": "news.html#ef3-tornado-siloam-springs",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Houthi Drone Strikes Riyadh's Faisaliah Tower",
+    "category": "News",
+    "excerpt": "A Houthi drone struck Riyadh's landmark Faisaliah Tower on 6 December, causing limited damage and no injuries, in the fifth strike on a Riyadh office tower since November.",
+    "url": "news.html#houthi-drone-faisaliah-tower",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Trump Demands 'Giant' Fed Rate Cut as Markets Price in a Hike",
+    "category": "Economic",
+    "excerpt": "President Donald Trump has demanded a \"giant\" interest rate cut, even as markets put a near-certain chance on the Federal Reserve raising rates at its 8-9 December meeting.",
+    "url": "economic.html#trump-demands-giant-fed-rate-cut",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Patriots Stop Josh Allen Twice at the Goal Line to Beat Bills 26-24",
+    "category": "Sports",
+    "excerpt": "New England stopped Buffalo quarterback Josh Allen on back-to-back sneaks at the goal line to seal a 26-24 win, the Patriots' first season sweep of the Bills since 2019.",
+    "url": "sports.html#patriots-beat-bills-26-24",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "India Sweep All 30 Golds at Commonwealth Wrestling Championships",
+    "category": "Sports",
+    "excerpt": "India won every senior gold medal on offer at the Commonwealth Wrestling Championships in Polokwane, finishing with 59 medals in total.",
+    "url": "sports.html#india-commonwealth-wrestling-30-golds",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Veteran Korean Actor Lee Ho-jae Dies at 85",
+    "category": "Entertainment",
+    "excerpt": "Veteran South Korean actor Lee Ho-jae has died at 85, a day after performing on stage, prompting tributes from across Korean theatre.",
+    "url": "entertainment.html#lee-ho-jae-dies-85",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Nathan Fillion Says Firefly Animated Reboot Still Moving Forward",
+    "category": "Entertainment",
+    "excerpt": "Nathan Fillion says an animated Firefly reboot is \"still moving forward\", more than two decades after the cult sci-fi series was cancelled.",
+    "url": "entertainment.html#firefly-animated-reboot-fillion",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Bangladesh Confirms First Mpox Case",
+    "category": "News",
+    "excerpt": "Bangladesh has confirmed its first mpox case, in a 50-year-old expatriate returnee, and issued health alerts at all ports including airports.",
+    "url": "news.html#bangladesh-first-mpox-case",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Australia's Social Media Ban Affected 1.5 Million Teen Accounts, Meta Says",
+    "category": "Trending",
+    "excerpt": "Meta says Australia's social media restrictions for young users affected about 1.5 million teenage accounts in the first year of the ban.",
+    "url": "trending.html#australia-social-media-ban-teen-accounts",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "China Tests Satellite Weapon in First Known Space Interception Attempt",
+    "category": "Trending",
+    "excerpt": "Reuters reports China tried to shoot down a missile launched from Earth with a weapon fired from an orbiting satellite, in the first publicly known test of its kind.",
+    "url": "trending.html#china-satellite-weapon-space-test",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Nidal Hasan Executed by Firing Squad at Fort Hood",
+    "category": "News",
+    "excerpt": "Former Army major Nidal Hasan was executed by firing squad at Fort Hood on 5 December, the first US military execution since 1961.",
+    "url": "news.html#nidal-hasan-executed-firing-squad",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Tunnel Fire in China Kills 26 People",
+    "category": "News",
+    "excerpt": "A truck fire inside a highway tunnel in China's Fujian province killed 26 people late on 4 December, state media report.",
+    "url": "news.html#china-fujian-tunnel-fire-kills-26",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Reko Diq Mine Attack Kills Eight as Barrick Suspends Operations",
+    "category": "News",
+    "excerpt": "Militants attacked Barrick's Reko Diq copper-gold project in Pakistan, killing eight workers and forcing the company to suspend all operations.",
+    "url": "news.html#reko-diq-mine-attack-eight-killed",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Bitcoin Falls Below $42,000 for First Time in Almost Three Years",
+    "category": "Economic",
+    "excerpt": "Bitcoin plunged below $42,000 on 4 December, its lowest level since January 2024, as a sell-off wiped out a quarter of its value in a week.",
+    "url": "economic.html#bitcoin-falls-below-42000",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "US Loses 6,000 Jobs in November as Hiring Stalls",
+    "category": "Economic",
+    "excerpt": "US employers cut 6,000 jobs in November, far below the 90,000 economists had expected, in the weakest jobs report of the year.",
+    "url": "economic.html#us-loses-6000-jobs-november",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Nvidia Delays Quarterly Filing Over Material Weaknesses in Controls",
+    "category": "Economic",
+    "excerpt": "Nvidia has delayed its quarterly report after finding material weaknesses in its financial controls, and its shares fell almost 8 per cent.",
+    "url": "economic.html#nvidia-delays-10-q-material-weaknesses",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Utah Stays Undefeated With Last-Second Win Over Texas Tech for Big 12 Title",
+    "category": "Sports",
+    "excerpt": "No. 2 Utah rallied from 19 points down to beat Texas Tech 34-33 and stay the only undefeated team in college football.",
+    "url": "sports.html#utah-beats-texas-tech-big-12-title",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Barcelona Beat Celta Vigo 4-1 as Raphinha Reaches 100 Goals",
+    "category": "Sports",
+    "excerpt": "Barcelona beat Celta Vigo 4-1 at Camp Nou on 5 December, with Raphinha scoring twice to reach 100 goals for the club.",
+    "url": "sports.html#barcelona-beat-celta-vigo-4-1-raphinha-100",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Emma Watson and Macaulay Culkin Honour Chris Columbus at Walk of Fame",
+    "category": "Entertainment",
+    "excerpt": "Emma Watson and Macaulay Culkin spoke at Chris Columbus's Hollywood Walk of Fame ceremony on 3 December, honouring the director who launched them as child stars.",
+    "url": "entertainment.html#watson-culkin-honour-chris-columbus-walk-of-fame",
+    "date": "2026-12-06"
+  },
+  {
     "title": "NSA Urges Immediate Move to Post-Quantum Cryptography",
     "category": "Trending",
     "excerpt": "The NSA has told national security system owners to speed up the switch to post-quantum cryptography after AI companies reported discoveries affecting some of today's encryption.",
