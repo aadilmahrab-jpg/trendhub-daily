@@ -1,6 +1,76 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Post Recalls Berry Cereals Nationwide Over Choking Risk",
+    "category": "News",
+    "excerpt": "Post Consumer Brands is recalling more than 20 berry cereals sold across the United States after reports of choking and dental injuries linked to hard, compressed clumps in the boxes.",
+    "url": "news.html#post-cereal-recall-choking-risk",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Bangladesh Says Nine Suspected Indian Drones Entered Its Airspace",
+    "category": "News",
+    "excerpt": "Bangladesh says nine suspected Indian drones entered its airspace on 7 December, and the United Nations has called on all countries to respect territorial integrity, including airspace.",
+    "url": "news.html#bangladesh-indian-drones-airspace-un",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Iran Says Four Tankers on Fire After Hitting Mines in Strait of Hormuz",
+    "category": "News",
+    "excerpt": "Iran says four tankers caught fire after striking mines in the Strait of Hormuz, one of the world's most important oil shipping routes.",
+    "url": "news.html#iran-tankers-fire-hormuz-mines",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "NASA's Roman Space Telescope Shares Its First Images of the Universe",
+    "category": "Trending",
+    "excerpt": "NASA has published the first images from its Nancy Grace Roman Space Telescope, including a view of the Carina Nebula complex described as a stellar melting pot.",
+    "url": "trending.html#nasa-roman-telescope-first-images",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Seahawks Rout Cowboys 36-10 on Monday Night Football",
+    "category": "Sports",
+    "excerpt": "The Seattle Seahawks ran for 208 yards and forced three turnovers as they routed the Dallas Cowboys 36-10 at Lumen Field on Monday night.",
+    "url": "sports.html#seahawks-rout-cowboys-36-10",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Stephen Curry Scores 47 in Return as Warriors Edge Pelicans 120-119",
+    "category": "Sports",
+    "excerpt": "Stephen Curry scored a season-high 47 points in his return from a nine-game absence, leading the Golden State Warriors to a 120-119 win over the New Orleans Pelicans.",
+    "url": "sports.html#curry-47-points-return-warriors-pelicans",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Gukesh Beats Sindarov in Game 11 to Cut World Chess Championship Deficit to 6-5",
+    "category": "Sports",
+    "excerpt": "India's D Gukesh won Game 11 of the World Chess Championship with the black pieces, beating Javokhir Sindarov to cut the deficit to 6-5 in Geneva.",
+    "url": "sports.html#gukesh-beats-sindarov-game-11",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Avengers: Doomsday Final Trailer Puts Doctor Doom Against Three Universes",
+    "category": "Entertainment",
+    "excerpt": "Marvel's final trailer for Avengers: Doomsday shows Robert Downey Jr. as Doctor Doom, with the Avengers, X-Men and Fantastic Four uniting ahead of the film's 18 December release.",
+    "url": "entertainment.html#avengers-doomsday-final-trailer-doctor-doom",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Trump Threatens to Pull US Troops From Asia, Europe and Africa and Halt Aid",
+    "category": "Politics",
+    "excerpt": "President Donald Trump has threatened to withdraw American troops from Asia, Europe and Africa and halt aid, in remarks reported on Monday.",
+    "url": "politics.html#trump-threatens-troop-pullout-asia-europe-africa",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Accenture Fires Americas Chief John Walsh Over Relationship With Employee",
+    "category": "Economic",
+    "excerpt": "Accenture has fired John Walsh, the chief executive of its business in the Americas, over a relationship with an employee, according to the Financial Times.",
+    "url": "economic.html#accenture-fires-americas-chief-john-walsh",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Eisenkot Forms New Israeli Government in Bid to Unseat Netanyahu",
     "category": "Politics",
     "excerpt": "Israeli opposition leader Gadi Eisenkot has told President Isaac Herzog he has formed a new government, in a move aimed at replacing Prime Minister Benjamin Netanyahu.",
