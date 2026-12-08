@@ -1,6 +1,41 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "US State Department Shuts Down Global Payment System After Cyber Breach",
+    "category": "News",
+    "excerpt": "The US State Department has shut down its global payment system, SHIFTS, after a cyber breach discovered about two weeks ago, NBC News reported on Monday.",
+    "url": "news.html#us-state-department-shifts-payment-breach",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Nigeria Declared Ebola-Free After 42 Days Without a New Case",
+    "category": "News",
+    "excerpt": "Nigeria has declared itself Ebola-free after 42 days without a new confirmed case, following the containment of a single imported infection in October.",
+    "url": "news.html#nigeria-declared-ebola-free-42-days",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Bangladesh Inflation Eases to 7.97% in November, Lowest in 52 Months",
+    "category": "Economic",
+    "excerpt": "Bangladesh's general inflation eased to 7.97% in November, the lowest in 52 months, as non-food prices slowed, official data showed on Tuesday.",
+    "url": "economic.html#bangladesh-inflation-eases-7-97-percent-november",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "India and EU to Sign Free Trade Agreement During Modi's Brussels Visit",
+    "category": "Economic",
+    "excerpt": "India and the European Union will sign a free trade agreement during Prime Minister Narendra Modi's visit to Brussels on 16–17 December.",
+    "url": "economic.html#india-eu-free-trade-agreement-december",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "The Odyssey Leads Golden Globe Nominations With Nine Nods",
+    "category": "Entertainment",
+    "excerpt": "Christopher Nolan's The Odyssey leads the 2027 Golden Globe nominations with nine nods, including best drama picture and best director.",
+    "url": "entertainment.html#odyssey-leads-golden-globe-nominations-nine",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Post Recalls Berry Cereals Nationwide Over Choking Risk",
     "category": "News",
     "excerpt": "Post Consumer Brands is recalling more than 20 berry cereals sold across the United States after reports of choking and dental injuries linked to hard, compressed clumps in the boxes.",
