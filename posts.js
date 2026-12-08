@@ -1,6 +1,118 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "South Africa Complete 2–0 Test Whitewash of Bangladesh",
+    "category": "Sports",
+    "excerpt": "South Africa completed a 2–0 Test series whitewash of Bangladesh.",
+    "url": "sports.html#south-africa-whitewash-bangladesh-tests-2-0",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "South Africa Sweep Bangladesh 3–0 in ODI Series",
+    "category": "Sports",
+    "excerpt": "South Africa swept Bangladesh 3–0 in the ODI series.",
+    "url": "sports.html#south-africa-sweep-bangladesh-odi-series-3-0",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Bangladesh Look to Save Tour in T20I Series Against South Africa",
+    "category": "Sports",
+    "excerpt": "Bangladesh's tour of South Africa reaches its final leg with a three-match T20I series.",
+    "url": "sports.html#bangladesh-t20i-series-south-africa-preview",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "U-17 World Cup Semi-Finals: Spain Face Senegal, France Meet Italy",
+    "category": "Sports",
+    "excerpt": "The FIFA U-17 World Cup semi-finals are set after a dramatic quarter-final round.",
+    "url": "sports.html#u17-world-cup-semi-finals-spain-senegal-france-italy",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Champions League Matchday 6: Barcelona Host Manchester City in Blockbuster",
+    "category": "Sports",
+    "excerpt": "Matchday 6 of the UEFA Champions League brings a blockbuster as Barcelona host Manchester City.",
+    "url": "sports.html#champions-league-matchday-6-barcelona-man-city",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Premier League Matchweek 15: Man City Host Chelsea as Title Race Heats Up",
+    "category": "Sports",
+    "excerpt": "Premier League Matchweek 15 is headlined by Manchester City against Chelsea.",
+    "url": "sports.html#premier-league-matchweek-15-man-city-chelsea",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "South Africa Crush India by 408 Runs in Guwahati",
+    "category": "Sports",
+    "excerpt": "South Africa produced one of the great away Test wins, beating India by 408 runs in Guwahati.",
+    "url": "sports.html#south-africa-beat-india-408-runs-guwahati",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "India and New Zealand Share Honours as Test Series Ends 0–0",
+    "category": "Sports",
+    "excerpt": "The Test series between India and New Zealand ended 0–0 after both matches were drawn.",
+    "url": "sports.html#india-new-zealand-test-series-drawn-0-0",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "NFL Week 14: Seahawks Run Over Cowboys 36–10 on Monday Night Football",
+    "category": "Sports",
+    "excerpt": "The Seattle Seahawks beat the Dallas Cowboys 36–10 on Monday Night Football.",
+    "url": "sports.html#nfl-week-14-seahawks-beat-cowboys-36-10",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Scottie Barnes Scores 54 as Raptors Edge Hornets",
+    "category": "Sports",
+    "excerpt": "Scottie Barnes scored 54 points as Toronto beat the Charlotte Hornets 117–111.",
+    "url": "sports.html#scottie-barnes-54-points-raptors-beat-hornets",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "NHL: Ten-Game Slate Lights Up Wednesday Morning",
+    "category": "Sports",
+    "excerpt": "The NHL serves up a ten-game slate on Wednesday morning Bangladesh time.",
+    "url": "sports.html#nhl-december-9-ten-game-slate",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Big Bash League Returns — and Opens in Chennai for the First Time",
+    "category": "Sports",
+    "excerpt": "The Big Bash League returns on Saturday 12 December — with its first match ever outside Australia.",
+    "url": "sports.html#big-bash-league-16-opens-chennai-december-12",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Kimi Antonelli Crowned 2026 Formula 1 World Champion",
+    "category": "Sports",
+    "excerpt": "Kimi Antonelli is the 2026 Formula 1 World Champion.",
+    "url": "sports.html#kimi-antonelli-2026-formula-1-world-champion",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Marc Márquez Wins Record-Equalling Eighth Title, Then Retires",
+    "category": "Sports",
+    "excerpt": "Marc Márquez closed his MotoGP career by winning a record-equalling eighth premier-class title.",
+    "url": "sports.html#marc-marquez-eighth-premier-class-title-retires",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "FIH Pro League 2026–27 Season Begins in Córdoba and Valencia",
+    "category": "Sports",
+    "excerpt": "The FIH Pro League 2026–27 season begins this week.",
+    "url": "sports.html#fih-pro-league-2026-27-season-begins",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Volleyball Club World Championships Take Centre Stage in December",
+    "category": "Sports",
+    "excerpt": "December belongs to club volleyball, with both Club World Championships taking place this month.",
+    "url": "sports.html#volleyball-club-world-championship-2026-preview",
+    "date": "2026-12-08"
+  },
+  {
     "title": "US State Department Shuts Down Global Payment System After Cyber Breach",
     "category": "News",
     "excerpt": "The US State Department has shut down its global payment system, SHIFTS, after a cyber breach discovered about two weeks ago, NBC News reported on Monday.",
