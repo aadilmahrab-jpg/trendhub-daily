@@ -1,6 +1,111 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Cyclone Kaani Heads for the Maldives as It Grows Into a Severe Storm",
+    "category": "News",
+    "excerpt": "Cyclone Kaani is set to strengthen into a severe cyclonic storm before crossing the Maldives on 11 December.",
+    "url": "news.html#cyclone-kaani-heads-for-maldives",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Bangladesh Summons Indian Envoy Over Alleged Drone Incursions",
+    "category": "News",
+    "excerpt": "Dhaka has formally protested after nine suspected Indian drones were reported in its airspace; Delhi says the radar signals were migratory birds.",
+    "url": "news.html#bangladesh-summons-indian-envoy-drone-row",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Bangladesh Confirms Second Mpox Case in Jeddah Returnee",
+    "category": "News",
+    "excerpt": "A man who flew home from Jeddah has become Bangladesh's second confirmed mpox case, days after the first.",
+    "url": "news.html#bangladesh-second-mpox-case-jeddah-returnee",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "UK Plans Social Media Ban for Children Under 16 From May 2027",
+    "category": "News",
+    "excerpt": "The UK is preparing restrictions on social media access for children below 16, aiming to strengthen online safety.",
+    "url": "news.html#uk-social-media-ban-under-16s-may-2027",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Steven Cheung to Leave White House as Communications Director",
+    "category": "Politics",
+    "excerpt": "White House Communications Director Steven Cheung will leave the Trump administration at the end of December for the private sector.",
+    "url": "politics.html#steven-cheung-leaves-white-house",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "US Senate Vote Stalls Bid to Block Saudi Nuclear Deal",
+    "category": "Politics",
+    "excerpt": "The US Senate voted 49-50 against taking up a resolution to block the civil nuclear agreement with Saudi Arabia.",
+    "url": "politics.html#senate-vote-stalls-saudi-nuclear-deal-block",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Dow Jones Tops 50,479 as Tech Rally Lifts US Stocks",
+    "category": "Economic",
+    "excerpt": "The Dow Jones passed 50,479 while the Nasdaq and S&P 500 also gained, helped by a rally in technology shares.",
+    "url": "economic.html#dow-jones-tops-50479-tech-rally",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Argentina Peso Hits Record Low as Milei Confirms Re-Election Bid",
+    "category": "Economic",
+    "excerpt": "Argentina's peso fell to a record low against the US dollar as President Javier Milei confirmed he will seek re-election in 2027.",
+    "url": "economic.html#argentina-peso-record-low-milei-re-election-bid",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Ganges Water Treaty Expires on 12 December With No New Deal in Sight",
+    "category": "Economic",
+    "excerpt": "Bangladesh says a fresh Ganges water-sharing pact with India is unlikely before the existing treaty expires on 12 December.",
+    "url": "economic.html#ganges-water-treaty-expires-december-12",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Claude Helps Spot a Possible Dwarf Planet Candidate",
+    "category": "Trending",
+    "excerpt": "A University of Toronto PhD student used Anthropic's Claude to spot a 700-900 km dwarf planet candidate.",
+    "url": "trending.html#claude-helps-spot-dwarf-planet-candidate",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "NASA Rover Perseverance Sets a New Distance Record on Mars",
+    "category": "Trending",
+    "excerpt": "Perseverance has become the farthest-travelled rover on another world at 45.22 km, while Curiosity climbs Mount Sharp.",
+    "url": "trending.html#perseverance-sets-mars-distance-record",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Anthropic Bars Claude From Helping to Break Encryption",
+    "category": "Trending",
+    "excerpt": "Anthropic has barred Claude from aiding work that breaks encryption, drawing a line around the security of private communications.",
+    "url": "trending.html#anthropic-bars-claude-encryption-breaking",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Frank Miller, Creator of Sin City and The Dark Knight Returns, Dies at 69",
+    "category": "Entertainment",
+    "excerpt": "Comic book legend Frank Miller has died aged 69, leaving behind Batman: The Dark Knight Returns, Sin City and 300.",
+    "url": "entertainment.html#frank-miller-dies-at-69",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Godzilla x Kong: Supernova Trailer Reveals SpaceGodzilla",
+    "category": "Entertainment",
+    "excerpt": "The new trailer for Godzilla x Kong: Supernova shows SpaceGodzilla and an infected Kong.",
+    "url": "entertainment.html#godzilla-x-kong-supernova-trailer-spacegodzilla",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Barcelona Beat Manchester City 2–1 as Slavia Stun Bayern 5–3",
+    "category": "Sports",
+    "excerpt": "Barcelona moved top of the Champions League standings by beating Manchester City 2-1, while Slavia Prague stunned Bayern Munich 5-3.",
+    "url": "sports.html#champions-league-barcelona-beat-man-city-slavia-stun-bayern",
+    "date": "2026-12-09"
+  },
+  {
     "title": "South Africa Complete 2–0 Test Whitewash of Bangladesh",
     "category": "Sports",
     "excerpt": "South Africa completed a 2–0 Test series whitewash of Bangladesh.",
