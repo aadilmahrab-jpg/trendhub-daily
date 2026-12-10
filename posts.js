@@ -1,6 +1,111 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Google's 2026 Year in Search: World Cup Tops US, GTA VI Leads Globally",
+    "category": "Trending",
+    "excerpt": "Google's 2026 Year in Search puts the FIFA World Cup at the top in the US, while GTA VI leads the global list.",
+    "url": "trending.html#google-year-in-search-2026-world-cup-gta-vi",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Fed Raises Rates to 4.00–4.25% as Trump Accuses It of Harming the Economy",
+    "category": "Economic",
+    "excerpt": "The Federal Reserve raised interest rates by a quarter point to 4.00–4.25%, its second hike of the year, and signalled more rises in 2027.",
+    "url": "economic.html#fed-raises-rates-4-percent-warsh-december",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "AfD Takes Power in Saxony-Anhalt in First Far-Right German State Government Since WWII",
+    "category": "Politics",
+    "excerpt": "Ulrich Siegmund of the AfD was elected state premier of Saxony-Anhalt, giving the far right control of a German regional government for the first time since the Second World War.",
+    "url": "politics.html#afd-takes-power-saxony-anhalt-first-far-right-government",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Bangladesh Proposes New Ganges Pact With Guarantee Clause as Treaty Nears Expiry",
+    "category": "News",
+    "excerpt": "Bangladesh has proposed a new Ganges water-sharing deal with a guarantee clause, instead of renewing the 30-year treaty that expires on 12 December.",
+    "url": "news.html#bangladesh-proposes-new-ganges-pact-guarantee-clause",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "New COVID Variant Perijove Spreads in 47 US States Ahead of the Holidays",
+    "category": "News",
+    "excerpt": "The Perijove variant, formally PJ.2.1, now accounts for about 20% of US COVID cases, but experts say there is no sign it causes worse illness.",
+    "url": "news.html#perijove-covid-variant-spreads-47-states",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Real Madrid Beat Arsenal 4–2 as Mbappé Scores Twice",
+    "category": "Sports",
+    "excerpt": "Kylian Mbappé scored twice as Real Madrid won 4–2 at Arsenal in a six-goal Champions League thriller at the Emirates.",
+    "url": "sports.html#real-madrid-beat-arsenal-4-2-mbappe-brace",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Gukesh Loses Game 12 as Sindarov Takes 7–5 Lead in World Chess Championship",
+    "category": "Sports",
+    "excerpt": "India's D. Gukesh lost Game 12 of the World Chess Championship to Javokhir Sindarov, who now leads 7–5 with two games left.",
+    "url": "sports.html#gukesh-loses-game-12-sindarov-leads-7-5",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Australia Reach 294 for 6 on Day One Against New Zealand as Debutant Clayton Hits Century",
+    "category": "Sports",
+    "excerpt": "Debutant Jack Clayton scored an unbeaten century as Australia finished day one of the Perth Test against New Zealand on 294 for 6.",
+    "url": "sports.html#australia-new-zealand-perth-test-day-one-clayton-century",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Erin and Javi Win The Amazing Race Season 39 and $1 Million",
+    "category": "Entertainment",
+    "excerpt": "Erin and Javi won the $1 million grand prize in the Season 39 finale of The Amazing Race, raced in Hawaii.",
+    "url": "entertainment.html#amazing-race-season-39-erin-javi-win",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Nicky Hilton's $55 Lobster Salad Story Sparks Etiquette Debate",
+    "category": "Entertainment",
+    "excerpt": "A $55 lobster salad ordered by a former nanny at The Ivy has sparked a fierce debate about etiquette and class, after Nicky Hilton told the story on her podcast.",
+    "url": "entertainment.html#nicky-hilton-lobster-salad-etiquette-debate",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Knesset to Vote Thursday on Installing Eisenkot Government",
+    "category": "Politics",
+    "excerpt": "Israel's parliament will vote on Thursday on installing a new government led by former military chief Gadi Eisenkot.",
+    "url": "politics.html#knesset-vote-eisenkot-government-thursday",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "US House Passes Stopgap Funding Bill to Avert Shutdown",
+    "category": "Politics",
+    "excerpt": "The Republican-controlled US House approved stopgap funding legislation to avert a weekend government shutdown, sending it to the Senate.",
+    "url": "politics.html#house-passes-stopgap-funding-bill-avert-shutdown",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Bank of Canada Raises Rates to 2.75%",
+    "category": "Economic",
+    "excerpt": "The Bank of Canada raised its key interest rate by 25 basis points to 2.75%.",
+    "url": "economic.html#bank-of-canada-raises-rates-2-75-percent",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Ukraine Says It Struck Two Russian Oil Depots, Sparking Large Fire",
+    "category": "News",
+    "excerpt": "Ukraine says its forces struck two Russian oil depots, sparking a large fire, in the latest long-range attack on Russian energy sites.",
+    "url": "news.html#ukraine-strikes-russian-oil-depots-large-fire",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "UK Summons Iran's Ambassador After Man Accused of Spying on Foreign Office Staff Arrested",
+    "category": "News",
+    "excerpt": "The UK has summoned Iran's ambassador after a man was arrested on suspicion of spying on Foreign Office staff.",
+    "url": "news.html#uk-summons-iran-ambassador-spying-arrest",
+    "date": "2026-12-10"
+  },
+  {
     "title": "Cyclone Kaani Heads for the Maldives as It Grows Into a Severe Storm",
     "category": "News",
     "excerpt": "Cyclone Kaani is set to strengthen into a severe cyclonic storm before crossing the Maldives on 11 December.",
