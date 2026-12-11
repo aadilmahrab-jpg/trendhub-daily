@@ -1,6 +1,111 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Eisenkot Sworn In as Israeli Prime Minister as Netanyahu Era Ends",
+    "category": "Politics",
+    "excerpt": "Gadi Eisenkot was sworn in as Israel's 15th prime minister after the Knesset backed his government 58-50, ending Benjamin Netanyahu's time in office.",
+    "url": "politics.html#eisenkot-sworn-in-israeli-prime-minister-netanyahu-ousted",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Tanzid's Maiden T20I Hundred in Vain as South Africa Win Kimberley Opener",
+    "category": "Sports",
+    "excerpt": "Tanzid Hasan struck a maiden T20I century, but South Africa chased down 209 to win the first T20I by seven wickets in Kimberley.",
+    "url": "sports.html#tanzid-hundred-in-vain-south-africa-beat-bangladesh-t20i",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Sindarov Crowned World Chess Champion After Game 13 Draw With Gukesh",
+    "category": "Sports",
+    "excerpt": "Javokhir Sindarov drew Game 13 with Gukesh in 69 moves to win the World Chess Championship 7.5-5.5 with a game to spare.",
+    "url": "sports.html#sindarov-crowned-world-chess-champion-game-13-draw",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Dwyane Wade's Son Zaire Charged With Attempted Murder and Animal Cruelty",
+    "category": "News",
+    "excerpt": "Zaire Wade, the 24-year-old son of NBA star Dwyane Wade, has been charged in Los Angeles with attempted murder and animal cruelty.",
+    "url": "news.html#zaire-wade-charged-attempted-murder-animal-cruelty",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Dow Plunges 1,587 Points as AI Funding Fears Meet Sticky Inflation",
+    "category": "Economic",
+    "excerpt": "The Dow fell 1,587 points on Thursday as doubts about funding for the AI build-out and stubborn inflation rattled Wall Street.",
+    "url": "economic.html#dow-plunges-1587-points-ai-funding-fears-inflation",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "TIME Names Anthropic Chief Dario Amodei Its 2026 Person of the Year",
+    "category": "Trending",
+    "excerpt": "TIME has named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role in shaping how AI will change the world.",
+    "url": "trending.html#time-person-of-the-year-2026-dario-amodei",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "South Korea Impeaches Chief Justice Jo Hee-de in Historic First",
+    "category": "Politics",
+    "excerpt": "South Korea's parliament voted 169-4 to impeach Supreme Court Chief Justice Jo Hee-de, the first time a chief justice has been impeached.",
+    "url": "politics.html#south-korea-impeaches-chief-justice-jo-hee-de",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "November Was the First Month More Than 2°C Above Pre-Industrial Levels",
+    "category": "Trending",
+    "excerpt": "November 2026 was the first month on record with global temperatures more than 2°C above pre-industrial levels, Copernicus said.",
+    "url": "trending.html#november-first-month-above-2c-pre-industrial",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "North Korea Fires Ballistic Missiles for a Second Straight Day",
+    "category": "News",
+    "excerpt": "North Korea fired several short-range ballistic missiles toward the East Sea for a second straight day, Seoul's military said.",
+    "url": "news.html#north-korea-fires-ballistic-missiles-second-day",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Nvidia to Keep Ownership of AI Chips Sold Abroad to Stop Smuggling",
+    "category": "Trending",
+    "excerpt": "Nvidia will keep ownership of the AI systems it sells to foreign cloud providers, CEO Jensen Huang told US lawmakers.",
+    "url": "trending.html#nvidia-keep-ownership-ai-chips-stop-smuggling",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Cruz Azul Come From Behind to Beat Chivas 2–1 in Liga MX Final First Leg",
+    "category": "Sports",
+    "excerpt": "Cruz Azul came from behind to beat Guadalajara 2-1 in the first leg of the Liga MX Apertura final at Estadio Banorte.",
+    "url": "sports.html#cruz-azul-beat-chivas-2-1-liga-mx-final-first-leg",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Google DeepMind Launches Gemini Transcribe Models and AlphaFold Kinome",
+    "category": "Trending",
+    "excerpt": "Google DeepMind launched two speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1, plus a new AlphaFold Kinome model.",
+    "url": "trending.html#google-deepmind-gemini-transcribe-alphafold-kinome",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Trump Says US Will Extend China Trade Truce Before G20 Meeting With Xi",
+    "category": "Economic",
+    "excerpt": "President Trump said the US will extend its trade truce with China, which is due to expire on 10 January, ahead of his G20 meeting with Xi Jinping.",
+    "url": "economic.html#trump-extend-china-trade-truce-g20-xi-meeting",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Salman Rushdie's Attacker Gets 10 More Years in Prison for Aiding Hezbollah",
+    "category": "News",
+    "excerpt": "Hadi Matar was sentenced to an extra 10 years in federal prison for aiding Hezbollah in his 2022 stabbing of author Salman Rushdie.",
+    "url": "news.html#rushdie-attacker-10-more-years-aiding-hezbollah",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Spain Face Italy in the Under-17 World Cup Final on Sunday",
+    "category": "Sports",
+    "excerpt": "Spain beat Senegal on penalties and Italy thrashed France 3-0 to set up Sunday's Under-17 World Cup final in Doha.",
+    "url": "sports.html#spain-italy-u17-world-cup-final-sunday",
+    "date": "2026-12-11"
+  },
+  {
     "title": "Google's 2026 Year in Search: World Cup Tops US, GTA VI Leads Globally",
     "category": "Trending",
     "excerpt": "Google's 2026 Year in Search puts the FIFA World Cup at the top in the US, while GTA VI leads the global list.",
