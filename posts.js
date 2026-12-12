@@ -1,6 +1,111 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Russia and Ukraine Agree Holiday Ceasefires and a 3,404-Prisoner Exchange",
+    "category": "Politics",
+    "excerpt": "Russia and Ukraine have agreed holiday ceasefires over New Year and Orthodox Christmas, alongside a prisoner exchange of 3,404 people.",
+    "url": "politics.html#russia-ukraine-holiday-ceasefires-prisoner-exchange",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Bangladesh and Malaysia Extend Worker Recruitment Pact Past 18 December",
+    "category": "News",
+    "excerpt": "Bangladesh and Malaysia have agreed to extend their 2021 worker recruitment deal, which was due to expire on 18 December, while a new agreement is drafted.",
+    "url": "news.html#bangladesh-malaysia-extend-worker-recruitment-pact",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Milwaukee Islamic Centre Shooting Declared a Targeted Attack",
+    "category": "News",
+    "excerpt": "A 19-year-old gunman targeted an Islamic centre in Milwaukee during Friday prayers, killing one person before being shot by an armed bystander.",
+    "url": "news.html#milwaukee-islamic-centre-shooting-targeted-attack",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI Launches GPT-6.3 Astra With Audio and Video Understanding",
+    "category": "Trending",
+    "excerpt": "OpenAI has released GPT-6.3 Astra, its new flagship model that understands audio and video directly and adds a 24-hour persistent mode.",
+    "url": "trending.html#openai-launches-gpt-6-3-astra-audio-video",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Anthropic Raises Risk Level Over Unreleased Model 7",
+    "category": "Trending",
+    "excerpt": "Anthropic has raised its risk assessment level, saying the capabilities of its unreleased internal Model 7 have grown substantially.",
+    "url": "trending.html#anthropic-raises-risk-level-model-7",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Oil Falls 6% as Brent Drops to $84.77 and WTI to $77.20",
+    "category": "Economic",
+    "excerpt": "Brent crude fell 6% to $84.77 a barrel and US WTI dropped to $77.20, the lowest since August, as Middle East risk eased.",
+    "url": "economic.html#oil-falls-6-percent-brent-84-77-wti-77-20",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Bangladesh Face Must-Win Second T20I Against South Africa in Benoni",
+    "category": "Sports",
+    "excerpt": "Bangladesh must beat South Africa in Benoni on Saturday to keep the T20I series alive after losing the Kimberley opener despite Tanzid Hasan's century.",
+    "url": "sports.html#bangladesh-must-win-second-t20i-south-africa-benoni",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Women's World Cup 2027 Draw Puts USA With Sweden and England With Morocco",
+    "category": "Sports",
+    "excerpt": "The 2027 Women's World Cup draw in Rio put the USA with Sweden and England with Morocco, with Brazil opening against New Zealand.",
+    "url": "sports.html#womens-world-cup-2027-draw-usa-sweden-england-morocco",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Ariana Grande Releases Eternal Sunshine Tour Live Album and Concert Film",
+    "category": "Entertainment",
+    "excerpt": "Ariana Grande's 23-song eternal sunshine tour live album arrives on 12 December, the same day Peacock premieres her concert special.",
+    "url": "entertainment.html#ariana-grande-eternal-sunshine-tour-live-album-film",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Cyclone Kaani Makes First Maldives Landfall Since 1878",
+    "category": "News",
+    "excerpt": "Cyclone Kaani made landfall near Kadhdhoo in the Maldives, the first such landfall since 1878, with more than 4,240 people relocated.",
+    "url": "news.html#cyclone-kaani-first-maldives-landfall-since-1878",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "US Senate Passes Stopgap Funding Bill to Avert Government Shutdown",
+    "category": "Politics",
+    "excerpt": "The US Senate passed a stopgap spending bill by 82-14, averting a government shutdown hours before the deadline and sending it to the president.",
+    "url": "politics.html#us-senate-passes-stopgap-funding-avert-shutdown",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Bangladesh Five-SIM Cap Would Put 45.9 Million Connections at Risk",
+    "category": "Economic",
+    "excerpt": "Bangladesh's telecom regulator plans to cut SIM cards per national ID from ten to five, a move that could affect 45.9 million connections.",
+    "url": "economic.html#bangladesh-five-sim-cap-45-9-million-connections",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Geminid Meteor Shower Peaks on 13-14 December With Up to 50 Meteors an Hour",
+    "category": "Trending",
+    "excerpt": "The Geminid meteor shower peaks on the night of 13-14 December, with up to 50 meteors an hour visible under dark skies.",
+    "url": "trending.html#geminid-meteor-shower-peaks-december-13-14",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Ryanair Says Data of About 500,000 Passengers Leaked in Payment Firm Breach",
+    "category": "News",
+    "excerpt": "Ryanair said personal data of about 500,000 passengers was leaked in a cybersecurity incident at payment service provider APEXX.",
+    "url": "news.html#ryanair-data-leak-500000-passengers-apexx-breach",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Hugo Lloris Retires From Football at 39 After 21-Year Career",
+    "category": "Sports",
+    "excerpt": "Former France and Tottenham goalkeeper Hugo Lloris has retired from professional football at 39 after a 21-year career.",
+    "url": "sports.html#hugo-lloris-retires-football-age-39",
+    "date": "2026-12-12"
+  },
+  {
     "title": "Eisenkot Sworn In as Israeli Prime Minister as Netanyahu Era Ends",
     "category": "Politics",
     "excerpt": "Gadi Eisenkot was sworn in as Israel's 15th prime minister after the Knesset backed his government 58-50, ending Benjamin Netanyahu's time in office.",
