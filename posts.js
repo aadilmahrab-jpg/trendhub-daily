@@ -1,6 +1,216 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Bangladesh Pays Tribute to Martyred Intellectuals on 14 December",
+    "category": "News",
+    "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman placed wreaths at the Martyred Intellectuals Memorial in Mirpur on Monday morning.",
+    "url": "news.html#bangladesh-pays-tribute-martyred-intellectuals-14-december",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Australia Marks One Year Since Bondi Beach Shooting",
+    "category": "News",
+    "excerpt": "Lifeguards raised their oars at Bondi Beach and flags flew at half-mast a year after a shooting at a Hanukkah celebration killed 16 people.",
+    "url": "news.html#australia-marks-one-year-bondi-beach-shooting",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Former Canadian Prime Minister Paul Martin Dies at 88",
+    "category": "Politics",
+    "excerpt": "Paul Martin, who eliminated Canada's federal deficit as finance minister and helped create the G20, has died at the age of 88.",
+    "url": "politics.html#former-canadian-prime-minister-paul-martin-dies-88",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
+    "category": "Politics",
+    "excerpt": "The Democratic National Committee chose Philadelphia for its 7-10 August 2028 convention at Xfinity Mobile Arena, ahead of Boston and Denver.",
+    "url": "politics.html#democrats-choose-philadelphia-2028-national-convention",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Bangladesh Considers Legal Curbs on Social Media Use by Under-16s",
+    "category": "Trending",
+    "excerpt": "Bangladesh is weighing legal restrictions on children under 16 using social media and has urged Meta and Google to open offices in Dhaka.",
+    "url": "trending.html#bangladesh-considers-legal-curbs-social-media-under-16s",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Asian Shares Rally as Nikkei Jumps 2% Ahead of Central Bank Week",
+    "category": "Economic",
+    "excerpt": "Japan's Nikkei rose 2.0% and South Korea's main index climbed 1.9% on Monday as investors awaited rate decisions from three major central banks.",
+    "url": "economic.html#asian-shares-rally-nikkei-jumps-2-percent-central-banks",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Real Madrid Rout Osasuna 5-0 as Mourinho Reaches 100 LaLiga Wins",
+    "category": "Sports",
+    "excerpt": "Five different scorers gave Real Madrid a 5-0 win over Osasuna at the Bernabeu, Jose Mourinho's 100th LaLiga victory in charge of the club.",
+    "url": "sports.html#real-madrid-rout-osasuna-5-0-mourinho-100-laliga-wins",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Mateta Double Sinks Manchester United as Palace Win Bottom Clash 2-1",
+    "category": "Sports",
+    "excerpt": "Jean-Philippe Mateta scored in each half as bottom club Crystal Palace beat Manchester United 2-1 at Selhurst Park to draw level on 11 points.",
+    "url": "sports.html#mateta-double-crystal-palace-beat-manchester-united-2-1",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Antonsen and Wang Zhiyi Win BWF World Tour Finals Singles Titles",
+    "category": "Sports",
+    "excerpt": "Anders Antonsen beat Alwi Farhan 21-9, 21-9 in Hangzhou, while Wang Zhiyi defeated Chen Yufei 21-19, 21-7 to win the women's singles title.",
+    "url": "sports.html#antonsen-wang-zhiyi-win-bwf-world-tour-finals-titles",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Carey and Cummins Stonewall as Perth Test Against New Zealand Ends in Draw",
+    "category": "Sports",
+    "excerpt": "Alex Carey finished 60 not out and Pat Cummins 16 not out from 151 balls as Australia reached 307 for 6 to draw the first Test in Perth.",
+    "url": "sports.html#carey-cummins-perth-test-australia-new-zealand-draw",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Search for Missing Flight MH370 Resumes in Southern Indian Ocean",
+    "category": "Trending",
+    "excerpt": "Ocean Infinity's vessel Armada 86-05 has resumed the seabed search for MH370, working intermittently over a cumulative 60 days.",
+    "url": "trending.html#search-missing-flight-mh370-resumes-southern-indian-ocean",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Zero A.D. Gives Angel Studios Its First Box Office Number One",
+    "category": "Entertainment",
+    "excerpt": "Zero A.D.: The Birth of Christ opened with an estimated $14 million in North America, narrowly ahead of The Hunger Games: Sunrise on the Reaping.",
+    "url": "entertainment.html#zero-ad-angel-studios-first-box-office-number-one",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Family and Farmer Cards Rolled Out to Hundreds of Thousands in Chattogram",
+    "category": "Economic",
+    "excerpt": "Prime Minister Tarique Rahman launched Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers across 45 districts.",
+    "url": "economic.html#family-farmer-cards-rolled-out-chattogram-hundreds-thousands",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "G20 Summit Opens in Miami With Putin by Video and Ukraine Not Invited",
+    "category": "Politics",
+    "excerpt": "Leaders gathered at Trump National Doral for the 14-15 December G20 summit, with Vladimir Putin joining by video and Volodymyr Zelenskyy not invited.",
+    "url": "politics.html#g20-summit-opens-miami-putin-video-ukraine-not-invited",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "IndiGo Cancels More Than 230 Flights After Microsoft Service Outage",
+    "category": "News",
+    "excerpt": "India's largest airline cancelled more than 230 flights and delayed about 870 on Monday after a global Microsoft outage hit its reservation system.",
+    "url": "news.html#indigo-cancels-230-flights-microsoft-service-outage",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Serbia Explosives Factory Blasts Kill 11 and Injure More Than 1,700",
+    "category": "News",
+    "excerpt": "Powerful blasts at the Prva Iskra explosives factory in Baric near Belgrade killed at least 11 people and injured more than 1,700, officials said.",
+    "url": "news.html#serbia-explosives-factory-blasts-kill-11-injure-1700",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Belgium's Government Resigns After Budget Talks Fail",
+    "category": "Politics",
+    "excerpt": "Belgian Prime Minister Bart De Wever resigned after his five-party coalition failed to agree a cost-cutting budget, and King Philippe accepted.",
+    "url": "politics.html#belgium-government-resigns-budget-talks-fail-de-wever",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Xi Jinping Heads to Miami G20 for Fourth Meeting With Trump This Year",
+    "category": "Politics",
+    "excerpt": "Chinese President Xi Jinping left Beijing on Sunday for the G20 summit in Miami, setting up a fourth in-person meeting with Donald Trump this year.",
+    "url": "politics.html#xi-jinping-miami-g20-fourth-meeting-trump",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Bangladesh Air Force Shoots Down Unidentified Object at 22,000 Feet",
+    "category": "News",
+    "excerpt": "The Bangladesh Air Force shot down an unidentified flying object detected at 22,000 feet inside the country's airspace, the ISPR said on Saturday.",
+    "url": "news.html#bangladesh-air-force-shoots-down-unidentified-object-22000-feet",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Ferreira's Century in Vain as Rain Washes Out Bangladesh T20I in Benoni",
+    "category": "Sports",
+    "excerpt": "Donovan Ferreira hit a maiden 49-ball century as South Africa made 215 for 4, but rain washed out the second T20I against Bangladesh in Benoni.",
+    "url": "sports.html#ferreira-century-rain-washes-out-bangladesh-t20i-benoni",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Mustafizur Rahman Becomes the Leading Fast Bowler in T20I Wickets",
+    "category": "Sports",
+    "excerpt": "Mustafizur Rahman took his 165th T20I wicket in Benoni, passing Tim Southee to become the most successful fast bowler in men's T20 internationals.",
+    "url": "sports.html#mustafizur-rahman-leading-fast-bowler-t20i-wickets-165",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Jeremiah Smith Wins the 2026 Heisman Trophy for Ohio State",
+    "category": "Sports",
+    "excerpt": "Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy in New York, the Buckeyes' first winner since Troy Smith in 2006.",
+    "url": "sports.html#jeremiah-smith-wins-2026-heisman-trophy-ohio-state",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Anthony Joshua Beats Tyson Fury to Become Three-Time Heavyweight Champion",
+    "category": "Sports",
+    "excerpt": "Anthony Joshua outpointed Tyson Fury by majority decision in Cardiff to win the vacant WBA super heavyweight title.",
+    "url": "sports.html#anthony-joshua-beats-tyson-fury-three-time-champion-cardiff",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Diego Lopes Knocks Out Charles Oliveira in 58 Seconds at UFC 335",
+    "category": "Sports",
+    "excerpt": "Diego Lopes knocked out Charles Oliveira in 58 seconds at UFC 335 in Las Vegas to win the BMF title in his lightweight debut.",
+    "url": "sports.html#diego-lopes-knocks-out-oliveira-58-seconds-ufc-335",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Iran Announces 24-Month Hormuz Ban for Ships Calling at Israeli Ports",
+    "category": "News",
+    "excerpt": "Iran says any vessel calling at an Israeli port from 1 January 2027 will be barred from transiting the Strait of Hormuz for 24 months.",
+    "url": "news.html#iran-24-month-hormuz-ban-ships-israeli-ports",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Modi Tells 30,000 in Toronto That India-Canada Trade Deal Is Near Final",
+    "category": "Economic",
+    "excerpt": "Prime Minister Narendra Modi told more than 30,000 people in Toronto that an India-Canada trade agreement is taking final shape.",
+    "url": "economic.html#modi-toronto-30000-india-canada-trade-deal-near-final",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Anthropic Joins the Nasdaq-100 as CoreWeave Drops Out",
+    "category": "Trending",
+    "excerpt": "Anthropic will join the Nasdaq-100 before markets open on 21 December, while AI cloud company CoreWeave is among five firms leaving the index.",
+    "url": "trending.html#anthropic-joins-nasdaq-100-coreweave-drops-out",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Puigdemont Returns to Spain After Nine Years in Exile",
+    "category": "Politics",
+    "excerpt": "Catalan separatist leader Carles Puigdemont returned to Barcelona on Saturday after nine years in exile, following an amnesty ruling.",
+    "url": "politics.html#puigdemont-returns-spain-nine-years-exile",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Prime Minister Tarique Rahman in Chattogram for Army Parade and Public Programme",
+    "category": "News",
+    "excerpt": "Prime Minister Tarique Rahman arrived in Chattogram on Sunday to attend the Army's President Parade and a public programme at the Outer Stadium.",
+    "url": "news.html#prime-minister-tarique-rahman-chattogram-army-parade",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Cameron Diaz Film Bad Day Tops Netflix US Movie List",
+    "category": "Entertainment",
+    "excerpt": "Bad Day, starring Cameron Diaz and Ed O'Neill, ranked number one on Netflix's US movie list on Saturday, ahead of The Grinch.",
+    "url": "entertainment.html#bad-day-cameron-diaz-tops-netflix-us-movie-list",
+    "date": "2026-12-13"
+  },
+  {
     "title": "Russia and Ukraine Agree Holiday Ceasefires and a 3,404-Prisoner Exchange",
     "category": "Politics",
     "excerpt": "Russia and Ukraine have agreed holiday ceasefires over New Year and Orthodox Christmas, alongside a prisoner exchange of 3,404 people.",
