@@ -1,6 +1,111 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Bangladesh Puts Elite Forces on High Alert Ahead of Hasina Return",
+    "category": "News",
+    "excerpt": "Bangladesh has placed elite security forces on nationwide high alert as tensions rise over former prime minister Sheikh Hasina's planned return this month.",
+    "url": "news.html#bangladesh-elite-forces-high-alert-hasina-return",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Bangladesh and EU Begin Exploratory Free Trade Talks in Brussels",
+    "category": "Economic",
+    "excerpt": "Bangladesh and the European Union begin three days of exploratory free trade discussions in Brussels on Tuesday to protect exports after LDC graduation.",
+    "url": "economic.html#bangladesh-eu-begin-exploratory-free-trade-talks-brussels",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "80,417 Freedom Fighters to Receive Tk 5,000 Victory Day Allowance Each",
+    "category": "News",
+    "excerpt": "A total of 80,417 living freedom fighters will receive a one-off Tk 5,000 allowance each for Victory Day 2026, paid directly into bank accounts.",
+    "url": "news.html#80417-freedom-fighters-tk-5000-victory-day-allowance",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Gansu Earthquake Kills at Least 62 as Search Largely Ends",
+    "category": "News",
+    "excerpt": "A shallow earthquake in China's Gansu province killed at least 62 people and injured more than 120, toppling stone houses in freezing weather.",
+    "url": "news.html#gansu-earthquake-kills-62-search-largely-ends",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Putin Tells G20 Ukraine War Is Not an Invasion as Leaders Push Back",
+    "category": "Politics",
+    "excerpt": "Vladimir Putin told the G20 summit in Miami by video that Russia's war in Ukraine is not an invasion, drawing sharp replies from European leaders.",
+    "url": "politics.html#putin-tells-g20-ukraine-war-not-invasion",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Trump Signs Trade Deals With Vietnam and India at G20",
+    "category": "Economic",
+    "excerpt": "Donald Trump signed trade agreements with Vietnam and India on the sidelines of the G20 summit in Miami, including large Boeing aircraft purchases.",
+    "url": "economic.html#trump-signs-trade-deals-vietnam-india-g20",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Meta Outage Disrupts Instagram, Facebook and WhatsApp Worldwide",
+    "category": "Trending",
+    "excerpt": "A Meta outage disrupted Instagram, Facebook and WhatsApp for users worldwide before services were restored, with Meta ruling out a cyberattack.",
+    "url": "trending.html#meta-outage-disrupts-instagram-facebook-whatsapp",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Oracle Sales Jump 38% as Cloud Growth Beats Expectations",
+    "category": "Economic",
+    "excerpt": "Oracle reported quarterly sales of $22.1 billion, up 38%, with cloud sales rising 80%, easing some worries about who pays for AI data centres.",
+    "url": "economic.html#oracle-sales-jump-38-percent-cloud-growth",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Israel Cabinet Approves State Inquiry Into October 7 Failures",
+    "category": "Politics",
+    "excerpt": "Israel's new government unanimously approved a state commission of inquiry into the failures around the October 7, 2023 attack and the war that followed.",
+    "url": "politics.html#israel-cabinet-approves-state-inquiry-october-7",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Allen Leads Bills Back From 17 Down to Beat Packers 40-37",
+    "category": "Sports",
+    "excerpt": "Josh Allen threw four touchdown passes and scored the winning rushing touchdown as Buffalo came back from 17 points down to beat Green Bay 40-37.",
+    "url": "sports.html#allen-bills-comeback-beat-packers-40-37",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Arsenal Beat Bournemouth 4-1 to Go Six Points Clear",
+    "category": "Sports",
+    "excerpt": "Martin Odegaard scored twice as Arsenal ended a six-game winless run by beating Bournemouth 4-1 and moving six points clear at the top.",
+    "url": "sports.html#arsenal-beat-bournemouth-4-1-six-points-clear",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Colwill Scores at Both Ends as Man City and Chelsea Draw 3-3",
+    "category": "Sports",
+    "excerpt": "Levi Colwill scored for Chelsea and then an own goal as Manchester City and Chelsea shared six goals in a 3-3 draw at the Etihad Stadium.",
+    "url": "sports.html#man-city-chelsea-draw-3-3-colwill-both-ends",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Italy Beat Spain 3-1 to Win First Under-17 World Cup",
+    "category": "Sports",
+    "excerpt": "Italy beat Spain 3-1 in Qatar to win the FIFA Under-17 World Cup for the first time, with goals from Landi, Perillo and Casagrande.",
+    "url": "sports.html#italy-beat-spain-3-1-first-u17-world-cup",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Avengers and Dune Eye Record $500 Million Dunesday Weekend",
+    "category": "Entertainment",
+    "excerpt": "Avengers: Doomsday and Dune: Part Three open on the same day this week, with forecasts pointing to a record $500 million domestic weekend.",
+    "url": "entertainment.html#avengers-dune-record-dunesday-box-office-weekend",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Taylor Swift Turns 37 and Shares Her Birthday Wish for Fans",
+    "category": "Entertainment",
+    "excerpt": "Taylor Swift marked her 37th birthday with a childhood photo and a wish that someone makes her fans feel as special as they made her feel.",
+    "url": "entertainment.html#taylor-swift-turns-37-birthday-wish-fans",
+    "date": "2026-12-15"
+  },
+  {
     "title": "Bangladesh Pays Tribute to Martyred Intellectuals on 14 December",
     "category": "News",
     "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman placed wreaths at the Martyred Intellectuals Memorial in Mirpur on Monday morning.",
