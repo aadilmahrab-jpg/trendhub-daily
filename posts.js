@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+    "title": "Bangladesh Marks Victory Day With Wreaths at Savar Memorial",
+    "category": "News",
+    "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman laid wreaths at the National Memorial in Savar as Bangladesh celebrated Victory Day.",
+    "url": "news.html#bangladesh-marks-victory-day-wreaths-savar-memorial",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&amp;q=80"
+  },
+  {
+    "title": "Hasina Shelves 16 December Return Plan, Saying No Flight Was Arranged",
+    "category": "Politics",
+    "excerpt": "Sheikh Hasina has shelved her announced plan to return to Bangladesh on 16 December after saying she was unable to secure a flight, reports say.",
+    "url": "politics.html#hasina-shelves-december-16-return-no-flight-arranged",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&amp;q=80"
+  },
+  {
+    "title": "Russia and Ukraine Swap 500 Prisoners Each in Largest Exchange",
+    "category": "Politics",
+    "excerpt": "Russia and Ukraine exchanged 500 prisoners each in Belarus on 15 December, the first stage of their largest prisoner swap of the war.",
+    "url": "politics.html#russia-ukraine-swap-500-prisoners-each-largest-exchange",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&amp;q=80"
+  },
+  {
+    "title": "G20 Summit Closes in Miami With Adoption of Doral Declaration",
+    "category": "Politics",
+    "excerpt": "G20 leaders adopted the Doral Declaration in Miami on 15 December as their summit closed, though Brazil was missing from the endorsers.",
+    "url": "politics.html#g20-summit-closes-miami-doral-declaration-adopted",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+  },
+  {
+    "title": "Kim Jong Un Inspects Nuclear Weapons Base, North Korea Says",
+    "category": "News",
+    "excerpt": "North Korea said Kim Jong Un inspected a nuclear weapons base on 14 December and ordered a revision of the country's nuclear build-up plans.",
+    "url": "news.html#kim-jong-un-inspects-nuclear-weapons-base-north-korea",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=800&amp;q=80"
+  },
+  {
+    "title": "Nvidia Halts Shipments of AI Chips to China, Reuters Reports",
+    "category": "Trending",
+    "excerpt": "Nvidia has told Chinese customers it is halting shipments of AI chips that comply with United States export rules, Reuters reported on 15 December.",
+    "url": "trending.html#nvidia-halts-ai-chip-shipments-to-china-reuters",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&amp;q=80"
+  },
+  {
+    "title": "Anthropic Says Its AI Agents Outnumber Employees Eight to One",
+    "category": "Trending",
+    "excerpt": "Anthropic says about 43,000 AI agents were running at once inside the company in October, compared with roughly 5,300 human employees.",
+    "url": "trending.html#anthropic-ai-agents-outnumber-employees-eight-to-one",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&amp;q=80"
+  },
+  {
+    "title": "Google Lyria 4 Builds Songs Around Your Own Recordings",
+    "category": "Trending",
+    "excerpt": "Google DeepMind's Lyria 4 music model plans a song first, then builds tracks of up to five minutes around a user's own recordings.",
+    "url": "trending.html#google-lyria-4-builds-songs-around-your-recordings",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&amp;q=80"
+  },
+  {
+    "title": "Metre-Long Scorpion Confirmed as Largest Ever Known",
+    "category": "Trending",
+    "excerpt": "Fossils of Praearcturus gigas, a metre-long scorpion from 415 million years ago, have been confirmed as the largest scorpion ever known.",
+    "url": "trending.html#metre-long-scorpion-confirmed-largest-ever-known",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&amp;q=80"
+  },
+  {
+    "title": "Dow Erases Its 2026 Gain as Wall Street Falls Again",
+    "category": "Economic",
+    "excerpt": "The Dow Jones fell 786 points on 15 December to erase its gains for 2026, as hot core inflation data revived fears of more rate rises.",
+    "url": "economic.html#dow-erases-2026-gain-wall-street-falls-again",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+  },
+  {
+    "title": "EU Parliament Votes to Soften 2035 Petrol and Diesel Car Rules",
+    "category": "Economic",
+    "excerpt": "European lawmakers voted to ease the 2035 phase-out of new petrol and diesel cars, backing an 87.5 per cent emissions cut instead of 100 per cent.",
+    "url": "economic.html#eu-parliament-votes-soften-2035-petrol-diesel-car-rules",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&amp;q=80"
+  },
+  {
+    "title": "New Zealand Women Sweep Bangladesh With 60-Run Win in Wellington",
+    "category": "Sports",
+    "excerpt": "New Zealand Women beat Bangladesh Women by 60 runs in Wellington to complete a 3-0 sweep of their T20 international series.",
+    "url": "sports.html#new-zealand-women-sweep-bangladesh-60-run-win-wellington",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&amp;q=80"
+  },
+  {
+    "title": "Hull City Stun Tottenham 2-0 in Premier League Upset",
+    "category": "Sports",
+    "excerpt": "Hull City produced one of the day's biggest football surprises by defeating Tottenham Hotspur 2-0 in the Premier League.",
+    "url": "sports.html#hull-city-stun-tottenham-2-0-premier-league-upset",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+  },
+  {
+    "title": "Army Beat Navy 27-24 in Thrilling 127th Army-Navy Game",
+    "category": "Sports",
+    "excerpt": "Army beat Navy 27-24 before 82,312 fans at MetLife Stadium in the highest-scoring Army-Navy game in 21 years.",
+    "url": "sports.html#army-beat-navy-27-24-127th-army-navy-game",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=800&amp;q=80"
+  },
+  {
+    "title": "Brad Pitt Cliff Booth Film Loses 187 Theatres Before Netflix Debut",
+    "category": "Entertainment",
+    "excerpt": "The Further Mis-Adventures of Cliff Booth has been pulled from 187 cinemas days before its Netflix debut on 23 December.",
+    "url": "entertainment.html#brad-pitt-cliff-booth-film-loses-187-theatres-netflix",
+    "date": "2026-12-16",
+    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&amp;q=80"
+  },
+  {
     "title": "Bangladesh Puts Elite Forces on High Alert Ahead of Hasina Return",
     "category": "News",
     "excerpt": "Bangladesh has placed elite security forces on nationwide high alert as tensions rise over former prime minister Sheikh Hasina's planned return this month.",
