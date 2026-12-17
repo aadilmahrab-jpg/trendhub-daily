@@ -109,3 +109,33 @@ img,iframe{max-width:100%}
  .doc{padding:14px}
  .hero h1{font-size:24px;line-height:1.25}
 }
+
+/* Mobile fixes (17 Dec 2026) */
+@media (max-width:900px){
+ /* side padding only, so header, menu and ticker keep their top/bottom spacing */
+ .wrap{padding-left:12px;padding-right:12px}
+ .bar{padding-top:10px;padding-bottom:10px}
+ .logo{margin-right:auto}
+ .search input{font-size:16px;min-height:44px} /* 16px stops iPhone zoom on focus */
+ .ib{width:44px;height:44px}
+ .cats a{padding:9px 14px}
+ .cats.open{flex-wrap:wrap}
+ .flinks a{display:inline-block;margin:0;padding:8px 9px}
+ /* 320px banner must not be squeezed; close button sits above it */
+ .anchor-ad{flex-direction:column-reverse;align-items:flex-end;gap:2px;bottom:4px}
+ .anchor-ad .ad{max-width:100vw}
+ .anchor-ad button{width:30px;height:30px}
+ body:has(#cookie:not([hidden])) .anchor-ad{bottom:104px} /* cookie bar no longer covers the ad */
+ #top{bottom:96px;right:10px}
+ body:has(#cookie:not([hidden])) #top{bottom:196px}
+}
+/* phones: wide slots carry a 300x250 unit instead */
+@media (max-width:767px){
+ .ad[data-slot="728x90"],.ad[data-slot="468x60"]{width:300px !important;height:250px;margin:12px auto}
+ .side .ad{margin:0 auto 16px}
+}
+@media (max-width:359px){
+ .wrap{padding-left:6px;padding-right:6px}
+ .doc{padding:3px}
+}
+main.wrap{padding-top:14px;padding-bottom:30px}

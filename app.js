@@ -19,7 +19,7 @@
   // Active nav link
   var here=location.pathname.split('/').pop()||'index.html';
   document.querySelectorAll('#nav a').forEach(function(a){
-    if(a.getAttribute('href')===here) a.classList.add('on');
+    if(a.getAttribute('href')===here){ a.classList.add('on'); if(nav) nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2; }
   });
   // Trending list
   var tl=$('trending');
