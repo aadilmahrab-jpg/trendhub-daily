@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+      "title": "Dhaka Airport Third Terminal Carries Its First 255 Passengers",
+      "category": "News",
+      "excerpt": "Dhaka's third airport terminal began partial operations as a Biman flight to Kuala Lumpur carried its first 255 passengers.",
+      "url": "news.html#dhaka-airport-third-terminal-first-255-passengers",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=800&amp;q=80"
+  },
+  {
+      "title": "Mild Cold Wave Sweeps Ten Districts as Tetulia Falls to 7.2 Degrees",
+      "category": "News",
+      "excerpt": "A mild cold wave is sweeping ten districts of Bangladesh, with Tetulia recording the season's lowest temperature at 7.2 degrees Celsius.",
+      "url": "news.html#mild-cold-wave-ten-districts-tetulia-7-2-degrees",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800&amp;q=80"
+  },
+  {
+      "title": "Bangladesh Parliament Fifth Session to Begin on 4 January",
+      "category": "Politics",
+      "excerpt": "President Mirza Fakhrul Islam Alamgir has summoned the fifth session of the 13th Jatiya Sangsad for 4 January at 4pm.",
+      "url": "politics.html#bangladesh-parliament-fifth-session-begin-january-4",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+  },
+  {
+      "title": "Bangladesh and IMF to Open Formal Talks on New Loan Programme on 18 January",
+      "category": "Economic",
+      "excerpt": "Bangladesh and the IMF will begin formal negotiations on a new loan programme on 18 January in Dhaka, finance ministry sources say.",
+      "url": "economic.html#bangladesh-imf-formal-talks-new-loan-january-18",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+  },
+  {
+      "title": "Meta Cleared to Run Its Own Network Hubs in Bangladesh",
+      "category": "Trending",
+      "excerpt": "The government has cleared Meta to build and run its own network hubs in Bangladesh without a conventional telecom licence.",
+      "url": "trending.html#meta-cleared-run-own-network-hubs-bangladesh",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&amp;q=80"
+  },
+  {
+      "title": "India and EU Sign Historic Free Trade Agreement in Brussels",
+      "category": "Economic",
+      "excerpt": "India and the European Union signed a free trade agreement in Brussels after almost two decades of negotiations.",
+      "url": "economic.html#india-eu-sign-historic-free-trade-agreement-brussels",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800&amp;q=80"
+  },
+  {
+      "title": "UN Security Council Holds 11th Poll for Secretary-General With Two Weeks to Deadline",
+      "category": "Politics",
+      "excerpt": "The UN Security Council held an 11th informal poll to choose a successor to Secretary-General Antonio Guterres, with two weeks left.",
+      "url": "politics.html#un-security-council-11th-poll-secretary-general-deadline",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&amp;q=80"
+  },
+  {
+      "title": "Militants Kill 10 Civilians and a Soldier in Balochistan Attack",
+      "category": "News",
+      "excerpt": "Militants killed 10 civilians and a soldier in Pakistan's Balochistan province, the army said, in the second major attack in under two weeks.",
+      "url": "news.html#militants-kill-10-civilians-soldier-balochistan-pasni",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800&amp;q=80"
+  },
+  {
+      "title": "Ukraine and Russia Complete Exchange of 1,002 Prisoners Each",
+      "category": "Politics",
+      "excerpt": "Ukraine and Russia completed the largest prisoner exchange of their war, returning 1,002 people to each side over two days.",
+      "url": "politics.html#ukraine-russia-complete-exchange-1002-prisoners-each",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&amp;q=80"
+  },
+  {
+      "title": "Google Gemini Titanium Cyber Model Helps Find Over 100 Zero-Days",
+      "category": "Trending",
+      "excerpt": "Google says five research groups found more than 100 previously unknown vulnerabilities in 48 hours with its Gemini Titanium model.",
+      "url": "trending.html#google-gemini-titanium-cyber-model-100-zero-days",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&amp;q=80"
+  },
+  {
+      "title": "Perplexity Releases Hydra 1 Flash Research Model With Coordinating Agents",
+      "category": "Trending",
+      "excerpt": "Perplexity has released Hydra 1 Flash, a 321-billion-parameter open-weight model whose agents can divide research work and check sources.",
+      "url": "trending.html#perplexity-hydra-1-flash-research-model-agents",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&amp;q=80"
+  },
+  {
+      "title": "Rohit Sharma Hits 179 as India Beat Sri Lanka by 96 Runs",
+      "category": "Sports",
+      "excerpt": "Rohit Sharma's 179 powered India to 397 for 8 and a 96-run win over Sri Lanka in Bengaluru, levelling the ODI series 1-1.",
+      "url": "sports.html#rohit-sharma-179-india-beat-sri-lanka-96-runs",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&amp;q=80"
+  },
+  {
+      "title": "Manchester City Beat Bradford City 5-0 in Carabao Cup Quarter-Final",
+      "category": "Sports",
+      "excerpt": "Holders Manchester City beat Bradford City 5-0 in the League Cup quarter-finals to reach the last four.",
+      "url": "sports.html#manchester-city-beat-bradford-city-5-0-carabao-cup",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+  },
+  {
+      "title": "Cummins and Hazlewood Ruled Out of Adelaide Test Against New Zealand",
+      "category": "Sports",
+      "excerpt": "Australia captain Pat Cummins and Josh Hazlewood have been ruled out of the second Test against New Zealand in Adelaide.",
+      "url": "sports.html#cummins-hazlewood-ruled-out-adelaide-test-new-zealand",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&amp;q=80"
+  },
+  {
+      "title": "Sharonda Cox Wins Survivor 51 With Unanimous Jury Vote",
+      "category": "Entertainment",
+      "excerpt": "Sharonda Cox won Survivor 51 and the 1 million dollar prize with a unanimous 9-0 jury vote in the season finale.",
+      "url": "entertainment.html#sharonda-cox-wins-survivor-51-unanimous-jury-vote",
+      "date": "2026-12-17",
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&amp;q=80"
+  },
+  {
     "title": "Bangladesh Marks Victory Day With Wreaths at Savar Memorial",
     "category": "News",
     "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman laid wreaths at the National Memorial in Savar as Bangladesh celebrated Victory Day.",

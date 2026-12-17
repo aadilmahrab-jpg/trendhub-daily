@@ -94,3 +94,18 @@ html,body{overflow-x:hidden;max-width:100%}
 .top,footer{width:100%}
 img,iframe{max-width:100%}
 .ad{overflow:hidden}
+
+/* Mobile overflow guard v2 (17 Dec 2026): hero headline cut off on right on phones.
+   Grid items default min-width:auto, so wide ad frames stretched the column. */
+.split>*,.grid>*,.doc,.hero,.card,.side{min-width:0;max-width:100%}
+.wrap,.doc,.hero{width:100%}
+.hero h1,.doc h1,.card h3,.hero p,.doc p,.card p{overflow-wrap:break-word;word-wrap:break-word;max-width:100%}
+.thumb,.thumb img{max-width:100%}
+.ad-row{max-width:100%;overflow:hidden}
+@media (max-width:900px){
+ .wrap{padding:0 12px}
+ .split{grid-template-columns:minmax(0,1fr)}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .doc{padding:14px}
+ .hero h1{font-size:24px;line-height:1.25}
+}
