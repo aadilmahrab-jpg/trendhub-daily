@@ -1,12 +1,132 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+      "title": "15 Injured in Jazira Clashes as Awami League Activists Try to Besiege Police Station",
+      "category": "News",
+      "excerpt": "At least 15 people, including five police officers, were injured in clashes in Jazira, Shariatpur, officials said on Friday.",
+      "url": "news.html#15-injured-jazira-clashes-awami-league-police-station-siege",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "ADB Signs $795 Million in Loans for Bangladesh Schools, Farms, Water and Rail",
+      "category": "Economic",
+      "excerpt": "The Asian Development Bank and Bangladesh signed four loan agreements worth $795.19 million in Dhaka on Thursday.",
+      "url": "economic.html#adb-signs-795-million-loans-bangladesh-schools-farms-water-rail",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80"
+  },
+  {
+      "title": "BGB Fires at Drone Entering Bangladesh Airspace From India Near Meherpur",
+      "category": "News",
+      "excerpt": "Border Guard Bangladesh fired at a drone that entered from Indian territory near the Gangni border in Meherpur on Thursday evening.",
+      "url": "news.html#bgb-fires-drone-entering-bangladesh-airspace-india-meherpur",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&q=80"
+  },
+  {
+      "title": "Dhaka and Delhi Discuss Possible Tarique Rahman Visit to India as Ganges Treaty Lapses",
+      "category": "Politics",
+      "excerpt": "Dhaka and New Delhi are discussing a visit to India by Prime Minister Tarique Rahman, along with the Ganges water-sharing treaty.",
+      "url": "politics.html#dhaka-delhi-discuss-tarique-rahman-india-visit-ganges-treaty",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
+  },
+  {
+      "title": "Philippines Vice President Sara Duterte Removed After Senate Conviction",
+      "category": "Politics",
+      "excerpt": "The Philippine Senate convicted Vice President Sara Duterte 15-4-1, removing her from office and barring her from public office for life.",
+      "url": "politics.html#philippines-vice-president-sara-duterte-removed-senate-conviction",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+      "title": "US Congress Overrides Trump Veto to Make Epstein Files Bill Law",
+      "category": "Politics",
+      "excerpt": "Congress overrode President Trump's veto of the Epstein Files Transparency Act II, with the House voting 415-5 and the Senate 98-1.",
+      "url": "politics.html#us-congress-overrides-trump-veto-epstein-files-bill-law",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800&q=80"
+  },
+  {
+      "title": "Iran Hits at Least Eight Oil Tankers in a Day as Brent Jumps to $89.66",
+      "category": "News",
+      "excerpt": "Iran hit at least eight oil tankers in 24 hours, the most in a single day since the war began, maritime security sources told Reuters.",
+      "url": "news.html#iran-hits-eight-oil-tankers-day-brent-89-66",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?w=800&q=80"
+  },
+  {
+      "title": "European Central Bank Raises Rates Again as Bank of England Holds at 4 Percent",
+      "category": "Economic",
+      "excerpt": "The European Central Bank raised interest rates for the third time this year, while the Bank of England held at 4 percent in a 5-4 vote.",
+      "url": "economic.html#european-central-bank-raises-rates-bank-of-england-holds-4-percent",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "EU Fines TikTok Record 1.91 Billion Euros Over Addictive Design",
+      "category": "Trending",
+      "excerpt": "The European Union fined TikTok a record 1.91 billion euros for the harmful impact of its addictive design, especially on children.",
+      "url": "trending.html#eu-fines-tiktok-record-1-91-billion-euros-addictive-design",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80"
+  },
+  {
+      "title": "Mistral and Nvidia Release Open-Weight Mistral 5 Nano and Flash AI Models",
+      "category": "Trending",
+      "excerpt": "Mistral AI released open-weight previews of Mistral 5 Nano and Mistral 5 Flash, built with Nvidia through the Nemotron Coalition.",
+      "url": "trending.html#mistral-nvidia-release-open-weight-mistral-5-nano-flash",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "Anthropic Offers $100 Million to Test AI-Generated Biology Discoveries",
+      "category": "Trending",
+      "excerpt": "Anthropic launched Claude Conjectures, a catalogue of hundreds of candidate biology discoveries, with up to $100 million in grants to test them.",
+      "url": "trending.html#anthropic-100-million-test-ai-biology-discoveries-claude-conjectures",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+      "title": "Mustafizur Rahman's Three Wickets Send Dubai Capitals Into ILT20 Qualifier",
+      "category": "Sports",
+      "excerpt": "Mustafizur Rahman took 3 for 37 as Dubai Capitals beat MI Emirates by five runs in the ILT20 Eliminator in Dubai.",
+      "url": "sports.html#mustafizur-rahman-three-wickets-dubai-capitals-ilt20-qualifier",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Plimmer Leads New Zealand Chase After Bangladesh Women Post 224 in Wellington",
+      "category": "Sports",
+      "excerpt": "Bangladesh Women made 224 for 7 in the first ODI in Wellington, with Nigar Sultana and Shorna Akter both scoring 56.",
+      "url": "sports.html#plimmer-leads-new-zealand-chase-bangladesh-women-224-wellington",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
+  },
+  {
+      "title": "Avengers Doomsday and Dune Part Three Open in Huge Dunesday Clash",
+      "category": "Entertainment",
+      "excerpt": "Avengers: Doomsday and Dune: Part Three both open in United States theatres on Friday in the clash fans call Dunesday.",
+      "url": "entertainment.html#avengers-doomsday-dune-part-three-open-dunesday-clash",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
+  {
+      "title": "Mariah Carey's Christmas Classic Adds 24th Week at Number One",
+      "category": "Entertainment",
+      "excerpt": "Mariah Carey's All I Want for Christmas Is You holds at number one on the Billboard Hot 100 for a 24th total week.",
+      "url": "entertainment.html#mariah-carey-christmas-classic-24th-week-number-one",
+      "date": "2026-12-18",
+      "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=800&q=80"
+  },
+  {
       "title": "Dhaka Airport Third Terminal Carries Its First 255 Passengers",
       "category": "News",
       "excerpt": "Dhaka's third airport terminal began partial operations as a Biman flight to Kuala Lumpur carried its first 255 passengers.",
       "url": "news.html#dhaka-airport-third-terminal-first-255-passengers",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=800&q=80"
   },
   {
       "title": "Mild Cold Wave Sweeps Ten Districts as Tetulia Falls to 7.2 Degrees",
@@ -14,7 +134,7 @@ var POSTS = [
       "excerpt": "A mild cold wave is sweeping ten districts of Bangladesh, with Tetulia recording the season's lowest temperature at 7.2 degrees Celsius.",
       "url": "news.html#mild-cold-wave-ten-districts-tetulia-7-2-degrees",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800&q=80"
   },
   {
       "title": "Bangladesh Parliament Fifth Session to Begin on 4 January",
@@ -22,7 +142,7 @@ var POSTS = [
       "excerpt": "President Mirza Fakhrul Islam Alamgir has summoned the fifth session of the 13th Jatiya Sangsad for 4 January at 4pm.",
       "url": "politics.html#bangladesh-parliament-fifth-session-begin-january-4",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
   },
   {
       "title": "Bangladesh and IMF to Open Formal Talks on New Loan Programme on 18 January",
@@ -30,7 +150,7 @@ var POSTS = [
       "excerpt": "Bangladesh and the IMF will begin formal negotiations on a new loan programme on 18 January in Dhaka, finance ministry sources say.",
       "url": "economic.html#bangladesh-imf-formal-talks-new-loan-january-18",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
   },
   {
       "title": "Meta Cleared to Run Its Own Network Hubs in Bangladesh",
@@ -38,7 +158,7 @@ var POSTS = [
       "excerpt": "The government has cleared Meta to build and run its own network hubs in Bangladesh without a conventional telecom licence.",
       "url": "trending.html#meta-cleared-run-own-network-hubs-bangladesh",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80"
   },
   {
       "title": "India and EU Sign Historic Free Trade Agreement in Brussels",
@@ -46,7 +166,7 @@ var POSTS = [
       "excerpt": "India and the European Union signed a free trade agreement in Brussels after almost two decades of negotiations.",
       "url": "economic.html#india-eu-sign-historic-free-trade-agreement-brussels",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800&q=80"
   },
   {
       "title": "UN Security Council Holds 11th Poll for Secretary-General With Two Weeks to Deadline",
@@ -54,7 +174,7 @@ var POSTS = [
       "excerpt": "The UN Security Council held an 11th informal poll to choose a successor to Secretary-General Antonio Guterres, with two weeks left.",
       "url": "politics.html#un-security-council-11th-poll-secretary-general-deadline",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
   },
   {
       "title": "Militants Kill 10 Civilians and a Soldier in Balochistan Attack",
@@ -62,7 +182,7 @@ var POSTS = [
       "excerpt": "Militants killed 10 civilians and a soldier in Pakistan's Balochistan province, the army said, in the second major attack in under two weeks.",
       "url": "news.html#militants-kill-10-civilians-soldier-balochistan-pasni",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800&q=80"
   },
   {
       "title": "Ukraine and Russia Complete Exchange of 1,002 Prisoners Each",
@@ -70,7 +190,7 @@ var POSTS = [
       "excerpt": "Ukraine and Russia completed the largest prisoner exchange of their war, returning 1,002 people to each side over two days.",
       "url": "politics.html#ukraine-russia-complete-exchange-1002-prisoners-each",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
   },
   {
       "title": "Google Gemini Titanium Cyber Model Helps Find Over 100 Zero-Days",
@@ -78,7 +198,7 @@ var POSTS = [
       "excerpt": "Google says five research groups found more than 100 previously unknown vulnerabilities in 48 hours with its Gemini Titanium model.",
       "url": "trending.html#google-gemini-titanium-cyber-model-100-zero-days",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
   },
   {
       "title": "Perplexity Releases Hydra 1 Flash Research Model With Coordinating Agents",
@@ -86,7 +206,7 @@ var POSTS = [
       "excerpt": "Perplexity has released Hydra 1 Flash, a 321-billion-parameter open-weight model whose agents can divide research work and check sources.",
       "url": "trending.html#perplexity-hydra-1-flash-research-model-agents",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
   },
   {
       "title": "Rohit Sharma Hits 179 as India Beat Sri Lanka by 96 Runs",
@@ -94,7 +214,7 @@ var POSTS = [
       "excerpt": "Rohit Sharma's 179 powered India to 397 for 8 and a 96-run win over Sri Lanka in Bengaluru, levelling the ODI series 1-1.",
       "url": "sports.html#rohit-sharma-179-india-beat-sri-lanka-96-runs",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
   },
   {
       "title": "Manchester City Beat Bradford City 5-0 in Carabao Cup Quarter-Final",
@@ -102,7 +222,7 @@ var POSTS = [
       "excerpt": "Holders Manchester City beat Bradford City 5-0 in the League Cup quarter-finals to reach the last four.",
       "url": "sports.html#manchester-city-beat-bradford-city-5-0-carabao-cup",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
   },
   {
       "title": "Cummins and Hazlewood Ruled Out of Adelaide Test Against New Zealand",
@@ -110,7 +230,7 @@ var POSTS = [
       "excerpt": "Australia captain Pat Cummins and Josh Hazlewood have been ruled out of the second Test against New Zealand in Adelaide.",
       "url": "sports.html#cummins-hazlewood-ruled-out-adelaide-test-new-zealand",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
   },
   {
       "title": "Sharonda Cox Wins Survivor 51 With Unanimous Jury Vote",
@@ -118,7 +238,7 @@ var POSTS = [
       "excerpt": "Sharonda Cox won Survivor 51 and the 1 million dollar prize with a unanimous 9-0 jury vote in the season finale.",
       "url": "entertainment.html#sharonda-cox-wins-survivor-51-unanimous-jury-vote",
       "date": "2026-12-17",
-      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&amp;q=80"
+      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80"
   },
   {
     "title": "Bangladesh Marks Victory Day With Wreaths at Savar Memorial",
@@ -126,7 +246,7 @@ var POSTS = [
     "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman laid wreaths at the National Memorial in Savar as Bangladesh celebrated Victory Day.",
     "url": "news.html#bangladesh-marks-victory-day-wreaths-savar-memorial",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
   },
   {
     "title": "Hasina Shelves 16 December Return Plan, Saying No Flight Was Arranged",
@@ -134,7 +254,7 @@ var POSTS = [
     "excerpt": "Sheikh Hasina has shelved her announced plan to return to Bangladesh on 16 December after saying she was unable to secure a flight, reports say.",
     "url": "politics.html#hasina-shelves-december-16-return-no-flight-arranged",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
   },
   {
     "title": "Russia and Ukraine Swap 500 Prisoners Each in Largest Exchange",
@@ -142,7 +262,7 @@ var POSTS = [
     "excerpt": "Russia and Ukraine exchanged 500 prisoners each in Belarus on 15 December, the first stage of their largest prisoner swap of the war.",
     "url": "politics.html#russia-ukraine-swap-500-prisoners-each-largest-exchange",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
   },
   {
     "title": "G20 Summit Closes in Miami With Adoption of Doral Declaration",
@@ -150,7 +270,7 @@ var POSTS = [
     "excerpt": "G20 leaders adopted the Doral Declaration in Miami on 15 December as their summit closed, though Brazil was missing from the endorsers.",
     "url": "politics.html#g20-summit-closes-miami-doral-declaration-adopted",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
   },
   {
     "title": "Kim Jong Un Inspects Nuclear Weapons Base, North Korea Says",
@@ -158,7 +278,7 @@ var POSTS = [
     "excerpt": "North Korea said Kim Jong Un inspected a nuclear weapons base on 14 December and ordered a revision of the country's nuclear build-up plans.",
     "url": "news.html#kim-jong-un-inspects-nuclear-weapons-base-north-korea",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=800&q=80"
   },
   {
     "title": "Nvidia Halts Shipments of AI Chips to China, Reuters Reports",
@@ -166,7 +286,7 @@ var POSTS = [
     "excerpt": "Nvidia has told Chinese customers it is halting shipments of AI chips that comply with United States export rules, Reuters reported on 15 December.",
     "url": "trending.html#nvidia-halts-ai-chip-shipments-to-china-reuters",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
   },
   {
     "title": "Anthropic Says Its AI Agents Outnumber Employees Eight to One",
@@ -174,7 +294,7 @@ var POSTS = [
     "excerpt": "Anthropic says about 43,000 AI agents were running at once inside the company in October, compared with roughly 5,300 human employees.",
     "url": "trending.html#anthropic-ai-agents-outnumber-employees-eight-to-one",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
   },
   {
     "title": "Google Lyria 4 Builds Songs Around Your Own Recordings",
@@ -182,7 +302,7 @@ var POSTS = [
     "excerpt": "Google DeepMind's Lyria 4 music model plans a song first, then builds tracks of up to five minutes around a user's own recordings.",
     "url": "trending.html#google-lyria-4-builds-songs-around-your-recordings",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80"
   },
   {
     "title": "Metre-Long Scorpion Confirmed as Largest Ever Known",
@@ -190,7 +310,7 @@ var POSTS = [
     "excerpt": "Fossils of Praearcturus gigas, a metre-long scorpion from 415 million years ago, have been confirmed as the largest scorpion ever known.",
     "url": "trending.html#metre-long-scorpion-confirmed-largest-ever-known",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80"
   },
   {
     "title": "Dow Erases Its 2026 Gain as Wall Street Falls Again",
@@ -198,7 +318,7 @@ var POSTS = [
     "excerpt": "The Dow Jones fell 786 points on 15 December to erase its gains for 2026, as hot core inflation data revived fears of more rate rises.",
     "url": "economic.html#dow-erases-2026-gain-wall-street-falls-again",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
   },
   {
     "title": "EU Parliament Votes to Soften 2035 Petrol and Diesel Car Rules",
@@ -206,7 +326,7 @@ var POSTS = [
     "excerpt": "European lawmakers voted to ease the 2035 phase-out of new petrol and diesel cars, backing an 87.5 per cent emissions cut instead of 100 per cent.",
     "url": "economic.html#eu-parliament-votes-soften-2035-petrol-diesel-car-rules",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&q=80"
   },
   {
     "title": "New Zealand Women Sweep Bangladesh With 60-Run Win in Wellington",
@@ -214,7 +334,7 @@ var POSTS = [
     "excerpt": "New Zealand Women beat Bangladesh Women by 60 runs in Wellington to complete a 3-0 sweep of their T20 international series.",
     "url": "sports.html#new-zealand-women-sweep-bangladesh-60-run-win-wellington",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
   },
   {
     "title": "Hull City Stun Tottenham 2-0 in Premier League Upset",
@@ -222,7 +342,7 @@ var POSTS = [
     "excerpt": "Hull City produced one of the day's biggest football surprises by defeating Tottenham Hotspur 2-0 in the Premier League.",
     "url": "sports.html#hull-city-stun-tottenham-2-0-premier-league-upset",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
   },
   {
     "title": "Army Beat Navy 27-24 in Thrilling 127th Army-Navy Game",
@@ -230,7 +350,7 @@ var POSTS = [
     "excerpt": "Army beat Navy 27-24 before 82,312 fans at MetLife Stadium in the highest-scoring Army-Navy game in 21 years.",
     "url": "sports.html#army-beat-navy-27-24-127th-army-navy-game",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=800&q=80"
   },
   {
     "title": "Brad Pitt Cliff Booth Film Loses 187 Theatres Before Netflix Debut",
@@ -238,7 +358,7 @@ var POSTS = [
     "excerpt": "The Further Mis-Adventures of Cliff Booth has been pulled from 187 cinemas days before its Netflix debut on 23 December.",
     "url": "entertainment.html#brad-pitt-cliff-booth-film-loses-187-theatres-netflix",
     "date": "2026-12-16",
-    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
   },
   {
     "title": "Bangladesh Puts Elite Forces on High Alert Ahead of Hasina Return",
@@ -246,7 +366,7 @@ var POSTS = [
     "excerpt": "Bangladesh has placed elite security forces on nationwide high alert as tensions rise over former prime minister Sheikh Hasina's planned return this month.",
     "url": "news.html#bangladesh-elite-forces-high-alert-hasina-return",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
   },
   {
     "title": "Bangladesh and EU Begin Exploratory Free Trade Talks in Brussels",
@@ -254,7 +374,7 @@ var POSTS = [
     "excerpt": "Bangladesh and the European Union begin three days of exploratory free trade discussions in Brussels on Tuesday to protect exports after LDC graduation.",
     "url": "economic.html#bangladesh-eu-begin-exploratory-free-trade-talks-brussels",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
   },
   {
     "title": "80,417 Freedom Fighters to Receive Tk 5,000 Victory Day Allowance Each",
@@ -262,7 +382,7 @@ var POSTS = [
     "excerpt": "A total of 80,417 living freedom fighters will receive a one-off Tk 5,000 allowance each for Victory Day 2026, paid directly into bank accounts.",
     "url": "news.html#80417-freedom-fighters-tk-5000-victory-day-allowance",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
   },
   {
     "title": "Gansu Earthquake Kills at Least 62 as Search Largely Ends",
@@ -270,7 +390,7 @@ var POSTS = [
     "excerpt": "A shallow earthquake in China's Gansu province killed at least 62 people and injured more than 120, toppling stone houses in freezing weather.",
     "url": "news.html#gansu-earthquake-kills-62-search-largely-ends",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&q=80"
   },
   {
     "title": "Putin Tells G20 Ukraine War Is Not an Invasion as Leaders Push Back",
@@ -278,7 +398,7 @@ var POSTS = [
     "excerpt": "Vladimir Putin told the G20 summit in Miami by video that Russia's war in Ukraine is not an invasion, drawing sharp replies from European leaders.",
     "url": "politics.html#putin-tells-g20-ukraine-war-not-invasion",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
   },
   {
     "title": "Trump Signs Trade Deals With Vietnam and India at G20",
@@ -286,7 +406,7 @@ var POSTS = [
     "excerpt": "Donald Trump signed trade agreements with Vietnam and India on the sidelines of the G20 summit in Miami, including large Boeing aircraft purchases.",
     "url": "economic.html#trump-signs-trade-deals-vietnam-india-g20",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
   },
   {
     "title": "Meta Outage Disrupts Instagram, Facebook and WhatsApp Worldwide",
@@ -294,7 +414,7 @@ var POSTS = [
     "excerpt": "A Meta outage disrupted Instagram, Facebook and WhatsApp for users worldwide before services were restored, with Meta ruling out a cyberattack.",
     "url": "trending.html#meta-outage-disrupts-instagram-facebook-whatsapp",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
   },
   {
     "title": "Oracle Sales Jump 38% as Cloud Growth Beats Expectations",
@@ -302,7 +422,7 @@ var POSTS = [
     "excerpt": "Oracle reported quarterly sales of $22.1 billion, up 38%, with cloud sales rising 80%, easing some worries about who pays for AI data centres.",
     "url": "economic.html#oracle-sales-jump-38-percent-cloud-growth",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
   },
   {
     "title": "Israel Cabinet Approves State Inquiry Into October 7 Failures",
@@ -310,7 +430,7 @@ var POSTS = [
     "excerpt": "Israel's new government unanimously approved a state commission of inquiry into the failures around the October 7, 2023 attack and the war that followed.",
     "url": "politics.html#israel-cabinet-approves-state-inquiry-october-7",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
   },
   {
     "title": "Allen Leads Bills Back From 17 Down to Beat Packers 40-37",
@@ -318,7 +438,7 @@ var POSTS = [
     "excerpt": "Josh Allen threw four touchdown passes and scored the winning rushing touchdown as Buffalo came back from 17 points down to beat Green Bay 40-37.",
     "url": "sports.html#allen-bills-comeback-beat-packers-40-37",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800&q=80"
   },
   {
     "title": "Arsenal Beat Bournemouth 4-1 to Go Six Points Clear",
@@ -326,7 +446,7 @@ var POSTS = [
     "excerpt": "Martin Odegaard scored twice as Arsenal ended a six-game winless run by beating Bournemouth 4-1 and moving six points clear at the top.",
     "url": "sports.html#arsenal-beat-bournemouth-4-1-six-points-clear",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
   },
   {
     "title": "Colwill Scores at Both Ends as Man City and Chelsea Draw 3-3",
@@ -334,7 +454,7 @@ var POSTS = [
     "excerpt": "Levi Colwill scored for Chelsea and then an own goal as Manchester City and Chelsea shared six goals in a 3-3 draw at the Etihad Stadium.",
     "url": "sports.html#man-city-chelsea-draw-3-3-colwill-both-ends",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
   },
   {
     "title": "Italy Beat Spain 3-1 to Win First Under-17 World Cup",
@@ -342,7 +462,7 @@ var POSTS = [
     "excerpt": "Italy beat Spain 3-1 in Qatar to win the FIFA Under-17 World Cup for the first time, with goals from Landi, Perillo and Casagrande.",
     "url": "sports.html#italy-beat-spain-3-1-first-u17-world-cup",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800&q=80"
   },
   {
     "title": "Avengers and Dune Eye Record $500 Million Dunesday Weekend",
@@ -350,7 +470,7 @@ var POSTS = [
     "excerpt": "Avengers: Doomsday and Dune: Part Three open on the same day this week, with forecasts pointing to a record $500 million domestic weekend.",
     "url": "entertainment.html#avengers-dune-record-dunesday-box-office-weekend",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
   },
   {
     "title": "Taylor Swift Turns 37 and Shares Her Birthday Wish for Fans",
@@ -358,7 +478,7 @@ var POSTS = [
     "excerpt": "Taylor Swift marked her 37th birthday with a childhood photo and a wish that someone makes her fans feel as special as they made her feel.",
     "url": "entertainment.html#taylor-swift-turns-37-birthday-wish-fans",
     "date": "2026-12-15",
-    "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80"
   },
   {
     "title": "Bangladesh Pays Tribute to Martyred Intellectuals on 14 December",
@@ -366,7 +486,7 @@ var POSTS = [
     "excerpt": "President Mirza Fakhrul Islam Alamgir and Prime Minister Tarique Rahman placed wreaths at the Martyred Intellectuals Memorial in Mirpur on Monday morning.",
     "url": "news.html#bangladesh-pays-tribute-martyred-intellectuals-14-december",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
   },
   {
     "title": "Australia Marks One Year Since Bondi Beach Shooting",
@@ -374,7 +494,7 @@ var POSTS = [
     "excerpt": "Lifeguards raised their oars at Bondi Beach and flags flew at half-mast a year after a shooting at a Hanukkah celebration killed 16 people.",
     "url": "news.html#australia-marks-one-year-bondi-beach-shooting",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80"
   },
   {
     "title": "Former Canadian Prime Minister Paul Martin Dies at 88",
@@ -382,7 +502,7 @@ var POSTS = [
     "excerpt": "Paul Martin, who eliminated Canada's federal deficit as finance minister and helped create the G20, has died at the age of 88.",
     "url": "politics.html#former-canadian-prime-minister-paul-martin-dies-88",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
   },
   {
     "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
@@ -390,7 +510,7 @@ var POSTS = [
     "excerpt": "The Democratic National Committee chose Philadelphia for its 7-10 August 2028 convention at Xfinity Mobile Arena, ahead of Boston and Denver.",
     "url": "politics.html#democrats-choose-philadelphia-2028-national-convention",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
   },
   {
     "title": "Bangladesh Considers Legal Curbs on Social Media Use by Under-16s",
@@ -398,7 +518,7 @@ var POSTS = [
     "excerpt": "Bangladesh is weighing legal restrictions on children under 16 using social media and has urged Meta and Google to open offices in Dhaka.",
     "url": "trending.html#bangladesh-considers-legal-curbs-social-media-under-16s",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
   },
   {
     "title": "Asian Shares Rally as Nikkei Jumps 2% Ahead of Central Bank Week",
@@ -406,7 +526,7 @@ var POSTS = [
     "excerpt": "Japan's Nikkei rose 2.0% and South Korea's main index climbed 1.9% on Monday as investors awaited rate decisions from three major central banks.",
     "url": "economic.html#asian-shares-rally-nikkei-jumps-2-percent-central-banks",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
   },
   {
     "title": "Real Madrid Rout Osasuna 5-0 as Mourinho Reaches 100 LaLiga Wins",
@@ -414,7 +534,7 @@ var POSTS = [
     "excerpt": "Five different scorers gave Real Madrid a 5-0 win over Osasuna at the Bernabeu, Jose Mourinho's 100th LaLiga victory in charge of the club.",
     "url": "sports.html#real-madrid-rout-osasuna-5-0-mourinho-100-laliga-wins",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
   },
   {
     "title": "Mateta Double Sinks Manchester United as Palace Win Bottom Clash 2-1",
@@ -422,7 +542,7 @@ var POSTS = [
     "excerpt": "Jean-Philippe Mateta scored in each half as bottom club Crystal Palace beat Manchester United 2-1 at Selhurst Park to draw level on 11 points.",
     "url": "sports.html#mateta-double-crystal-palace-beat-manchester-united-2-1",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
   },
   {
     "title": "Antonsen and Wang Zhiyi Win BWF World Tour Finals Singles Titles",
@@ -430,7 +550,7 @@ var POSTS = [
     "excerpt": "Anders Antonsen beat Alwi Farhan 21-9, 21-9 in Hangzhou, while Wang Zhiyi defeated Chen Yufei 21-19, 21-7 to win the women's singles title.",
     "url": "sports.html#antonsen-wang-zhiyi-win-bwf-world-tour-finals-titles",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=800&q=80"
   },
   {
     "title": "Carey and Cummins Stonewall as Perth Test Against New Zealand Ends in Draw",
@@ -438,7 +558,7 @@ var POSTS = [
     "excerpt": "Alex Carey finished 60 not out and Pat Cummins 16 not out from 151 balls as Australia reached 307 for 6 to draw the first Test in Perth.",
     "url": "sports.html#carey-cummins-perth-test-australia-new-zealand-draw",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
   },
   {
     "title": "Search for Missing Flight MH370 Resumes in Southern Indian Ocean",
@@ -446,7 +566,7 @@ var POSTS = [
     "excerpt": "Ocean Infinity's vessel Armada 86-05 has resumed the seabed search for MH370, working intermittently over a cumulative 60 days.",
     "url": "trending.html#search-missing-flight-mh370-resumes-southern-indian-ocean",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
   },
   {
     "title": "Zero A.D. Gives Angel Studios Its First Box Office Number One",
@@ -454,7 +574,7 @@ var POSTS = [
     "excerpt": "Zero A.D.: The Birth of Christ opened with an estimated $14 million in North America, narrowly ahead of The Hunger Games: Sunrise on the Reaping.",
     "url": "entertainment.html#zero-ad-angel-studios-first-box-office-number-one",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
   },
   {
     "title": "Family and Farmer Cards Rolled Out to Hundreds of Thousands in Chattogram",
@@ -462,7 +582,7 @@ var POSTS = [
     "excerpt": "Prime Minister Tarique Rahman launched Family Cards for around one lakh women and Farmers' Cards for nearly 2.17 lakh farmers across 45 districts.",
     "url": "economic.html#family-farmer-cards-rolled-out-chattogram-hundreds-thousands",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
   },
   {
     "title": "G20 Summit Opens in Miami With Putin by Video and Ukraine Not Invited",
@@ -470,7 +590,7 @@ var POSTS = [
     "excerpt": "Leaders gathered at Trump National Doral for the 14-15 December G20 summit, with Vladimir Putin joining by video and Volodymyr Zelenskyy not invited.",
     "url": "politics.html#g20-summit-opens-miami-putin-video-ukraine-not-invited",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
   },
   {
     "title": "IndiGo Cancels More Than 230 Flights After Microsoft Service Outage",
@@ -478,7 +598,7 @@ var POSTS = [
     "excerpt": "India's largest airline cancelled more than 230 flights and delayed about 870 on Monday after a global Microsoft outage hit its reservation system.",
     "url": "news.html#indigo-cancels-230-flights-microsoft-service-outage",
     "date": "2026-12-14",
-    "img": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&amp;q=80"
+    "img": "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80"
   },
   {
     "title": "Serbia Explosives Factory Blasts Kill 11 and Injure More Than 1,700",
