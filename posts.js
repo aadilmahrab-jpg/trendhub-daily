@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+      "title": "Police Patrol Van Torched in Ishwarganj Attack Amid 'Joy Bangla' Slogans",
+      "category": "News",
+      "excerpt": "A police patrol pickup van was attacked and set on fire in Ishwarganj, Mymensingh, early on Saturday, police said.",
+      "url": "news.html#police-patrol-van-torched-ishwarganj-attack-joy-bangla-slogans",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh and Haiti Sign Deal for Over 1,500 Personnel in Gang Suppression Force",
+      "category": "News",
+      "excerpt": "Bangladesh and Haiti signed a Status of Forces Agreement in New York to facilitate the Gang Suppression Force in Haiti.",
+      "url": "news.html#bangladesh-haiti-deal-1500-personnel-gang-suppression-force",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Dissolves Padma Bank Board and Takes Direct Control",
+      "category": "Economic",
+      "excerpt": "Bangladesh Bank dissolved Padma Bank's board and named its executive director Muksuduzzaman as administrator, chairman and chief executive.",
+      "url": "economic.html#bangladesh-bank-dissolves-padma-bank-board-direct-control",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Pushes Banks to Expand SME and Retail Lending",
+      "category": "Economic",
+      "excerpt": "The central bank is pressing commercial banks to lend more to small businesses and consumers and submit time-bound action plans.",
+      "url": "economic.html#bangladesh-bank-pushes-banks-expand-sme-retail-lending",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Measles Death Toll Reaches 1,468 as Five More Children Die",
+      "category": "News",
+      "excerpt": "Five more children died with measles symptoms in 24 hours, taking Bangladesh's combined toll this year to 1,468, DGHS figures show.",
+      "url": "news.html#bangladesh-measles-death-toll-1468-five-more-children-die",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+  },
+  {
+      "title": "Japan Sets Record $410 Billion Five-Year Defence Plan",
+      "category": "Politics",
+      "excerpt": "Japan will spend 66.3 trillion yen, about $410 billion, on defence over five years from fiscal 2027, up 54 percent on the current plan.",
+      "url": "politics.html#japan-record-410-billion-five-year-defence-plan",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+  },
+  {
+      "title": "India Coal Mine Explosion Death Toll Rises to 42 in West Bengal",
+      "category": "News",
+      "excerpt": "Rescuers recovered six more bodies on Friday from the Chinakuri No. 3 colliery near Asansol, taking the death toll to 42.",
+      "url": "news.html#india-coal-mine-explosion-death-toll-42-west-bengal",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80"
+  },
+  {
+      "title": "At Least 15 Migrants Die as Dinghy Hits Rocks off Lampedusa",
+      "category": "News",
+      "excerpt": "Eight women and seven children died after a dinghy from Libya struck rocks off Lampedusa, Italy's coast guard said, while 32 people survived.",
+      "url": "news.html#at-least-15-migrants-die-dinghy-rocks-lampedusa",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80"
+  },
+  {
+      "title": "Luigi Mangione Sentenced to Over 35 Years for Healthcare CEO Killing",
+      "category": "Politics",
+      "excerpt": "A federal judge in New York sentenced Luigi Mangione to 425 months in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "url": "politics.html#luigi-mangione-sentenced-over-35-years-healthcare-ceo-killing",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80"
+  },
+  {
+      "title": "Google Launches Gemini Helium AI Model for High-Volume Work",
+      "category": "Trending",
+      "excerpt": "Google released Gemini Helium to general availability in AI Studio and the Gemini API, priced at $1.50 per million input tokens.",
+      "url": "trending.html#google-launches-gemini-helium-ai-model-high-volume-work",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT Voice",
+      "category": "Trending",
+      "excerpt": "OpenAI launched GPT-Live-1.2 with native full-duplex video, letting its voice model watch a camera or shared screen while it talks.",
+      "url": "trending.html#openai-gpt-live-1-2-live-video-chatgpt-voice",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
+  },
+  {
+      "title": "Meta Releases Muse Glimmer 1.5 AI Model That Runs Locally",
+      "category": "Trending",
+      "excerpt": "Meta released Muse Glimmer 1.5, a 30-billion-parameter multimodal model under Apache 2.0 that runs on a single consumer graphics card.",
+      "url": "trending.html#meta-releases-muse-glimmer-1-5-ai-model-runs-locally",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+  },
+  {
+      "title": "Bayern Munich Beat Werder Bremen 2-0 in Bundesliga",
+      "category": "Sports",
+      "excerpt": "Bayern Munich beat Werder Bremen 2-0 on Friday, having started the match fourth in the Bundesliga, four points behind leaders Dortmund.",
+      "url": "sports.html#bayern-munich-beat-werder-bremen-2-0-bundesliga",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "India Under-19 Women Beat Bangladesh by 55 Runs in Asia Cup",
+      "category": "Sports",
+      "excerpt": "India Under-19 Women made 141 for 4 and bowled Bangladesh Under-19 out for 86 to win by 55 runs in the T20 Asia Cup.",
+      "url": "sports.html#india-under-19-women-beat-bangladesh-55-runs-asia-cup",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Avengers Doomsday Takes 82 Percent of India's Friday Box Office",
+      "category": "Entertainment",
+      "excerpt": "Avengers: Doomsday collected Rs 68.29 crore on Friday, about 82 percent of India's entire box office, Bollywood Hungama reported.",
+      "url": "entertainment.html#avengers-doomsday-82-percent-india-friday-box-office",
+      "date": "2026-12-19",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
+  {
       "title": "15 Injured in Jazira Clashes as Awami League Activists Try to Besiege Police Station",
       "category": "News",
       "excerpt": "At least 15 people, including five police officers, were injured in clashes in Jazira, Shariatpur, officials said on Friday.",
