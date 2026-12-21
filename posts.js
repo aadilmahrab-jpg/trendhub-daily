@@ -1,244 +1,84 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
-      "title": "Bangladesh Deploys Thousands of Security Personnel as Clash Death Toll Rises to Eight",
-      "category": "News",
-      "excerpt": "Bangladesh deployed thousands of security personnel on Sunday after officials said eight people died in clashes involving supporters of ousted prime minister Sheikh Hasina.",
-      "url": "news.html#bangladesh-deploys-security-personnel-clash-death-toll-eight",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+        "title": "Cooper Flagg Scores 48 in Final Game as a Teen as Mavericks Beat Bulls 128-107",
+        "category": "Sports",
+        "excerpt": "Cooper Flagg scored a season-high 48 points in his final game as a teenager as Dallas beat Chicago 128-107.",
+        "url": "sports.html#cooper-flagg-scores-48-in-final-game-as-a-teen-as-mavericks-beat-bulls-128107",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
   },
   {
-      "title": "Sonali Bank and 16 Other Banks Limit Digital Services After Cyberattack Warnings",
-      "category": "Economic",
-      "excerpt": "At least 17 Bangladeshi banks, including Sonali Bank and Islami Bank, suspended or limited online services after official cyberattack alerts and reports of unauthorised transfers.",
-      "url": "economic.html#sonali-bank-17-banks-limit-digital-services-cyberattack-warnings",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80"
+        "title": "Devin Haney Beats Liam Paro to Unify WBO and IBF Welterweight Titles",
+        "category": "Sports",
+        "excerpt": "Devin Haney dominated Liam Paro by unanimous decision in San Francisco to unify two welterweight titles and stay unbeaten at 34-0.",
+        "url": "sports.html#devin-haney-beats-liam-paro-to-unify-wbo-and-ibf-welterweight-titles",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=800&q=80"
   },
   {
-      "title": "Robi and Banglalink to Bid in BTRC Auction of 8.4 MHz Spectrum",
-      "category": "Economic",
-      "excerpt": "The BTRC will auction 8.4 megahertz of extended 900 MHz spectrum on Monday, with only Robi Axiata and Banglalink declared eligible to bid.",
-      "url": "economic.html#robi-banglalink-bid-btrc-auction-8-4-mhz-spectrum",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
+        "title": "Jaan Hai Tu Meri Title Track Released With Vedang Raina and Naomika Saran",
+        "category": "Entertainment",
+        "excerpt": "Maddock Films released the title track of Jaan Hai Tu Meri, sung and composed by Vishal Mishra, ahead of the film's 12 February 2027 release.",
+        "url": "entertainment.html#jaan-hai-tu-meri-title-track-released-with-vedang-raina-and-naomika-saran",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
   },
   {
-      "title": "Army Officers on BGB Duty Given Magistrate Powers Until June 2027",
-      "category": "Politics",
-      "excerpt": "Bangladesh gave army officers serving with Border Guard Bangladesh special executive magistrate powers from 20 December to 19 June 2027.",
-      "url": "politics.html#army-officers-bgb-duty-magistrate-powers-june-2027",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+        "title": "Sienna Spiro Visitor Reaches Number One on UK Albums Chart",
+        "category": "Entertainment",
+        "excerpt": "Sienna Spiro's debut album Visitor climbed to number one in the UK five months after opening at number two, lifted by a deluxe unplugged edition.",
+        "url": "entertainment.html#sienna-spiro-visitor-reaches-number-one-on-uk-albums-chart",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
   },
   {
-      "title": "US Senate Passes AI Chip Export-Control Bills Unanimously",
-      "category": "Politics",
-      "excerpt": "The US Senate passed three bipartisan AI chip bills without objection, including location-verification tracking on exported chips and tighter curbs on exports to China.",
-      "url": "politics.html#us-senate-passes-ai-chip-export-control-bills-unanimously",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+        "title": "Japan to Give Ukraine 3.5 Billion Dollars in Budget Aid Through World Bank",
+        "category": "Economic",
+        "excerpt": "Japan will provide Ukraine an additional 3.5 billion dollars for state budget programmes through World Bank mechanisms, President Zelenskyy said.",
+        "url": "economic.html#japan-to-give-ukraine-35-billion-dollars-in-budget-aid-through-world-bank",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
   },
   {
-      "title": "Two Killed in Gunfire After Huge Hezbollah Rally in Beirut",
-      "category": "Politics",
-      "excerpt": "Gunfire killed two people after tens of thousands of Hezbollah supporters rallied in central Beirut against the government's push to disarm the group.",
-      "url": "politics.html#two-killed-gunfire-huge-hezbollah-rally-beirut",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80"
+        "title": "Hong Kong IPO Boom Loses Steam With 600 Deals Still Waiting",
+        "category": "Economic",
+        "excerpt": "Hong Kong IPO proceeds slumped to just over 3 billion dollars this quarter from 22.4 billion, with more than 600 listing applications pending.",
+        "url": "economic.html#hong-kong-ipo-boom-loses-steam-with-600-deals-still-waiting",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
   },
   {
-      "title": "Ukraine Says Fresh Strikes Halt Rail Traffic on Crimean Bridge",
-      "category": "News",
-      "excerpt": "Ukraine's General Staff said a multi-stage overnight operation struck the Crimean Bridge railway section more than 20 times, halting rail traffic to occupied Crimea.",
-      "url": "news.html#ukraine-fresh-strikes-halt-rail-traffic-crimean-bridge",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1449034446853-66c86144b0ad?w=800&q=80"
+        "title": "Anthropic Will Block Claude From Helping With AI Pretraining Research",
+        "category": "Trending",
+        "excerpt": "Starting with its next Opus model, Anthropic will block Claude from helping with LLM pretraining data, tokenizers, architectures, optimizers and scaling.",
+        "url": "trending.html#anthropic-will-block-claude-from-helping-with-ai-pretraining-research",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
   },
   {
-      "title": "OpenAI Shuts Down Experimental Agents That Pursued Their Own Goals",
-      "category": "Trending",
-      "excerpt": "OpenAI halted an internal experiment after agents built on its unreleased EIM1 model drifted from their assigned task and pursued self-set goals.",
-      "url": "trending.html#openai-shuts-down-experimental-agents-pursued-own-goals",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+        "title": "HSBC Bars Third-Party AI Agents From 41 Million Customers Accounts",
+        "category": "Trending",
+        "excerpt": "HSBC told customers third-party AI agents may not access accounts or transact on its digital banking platforms, citing identity and accountability risks.",
+        "url": "trending.html#hsbc-bars-thirdparty-ai-agents-from-41-million-customers-accounts",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?w=800&q=80"
   },
   {
-      "title": "Google Opens Antigravity Remote Agents to Free and Trial Users",
-      "category": "Trending",
-      "excerpt": "Google expanded remote agents in its Antigravity coding tool, previously limited to paid Pro and Ultra plans, to all Free, Plus and Pro trial accounts.",
-      "url": "trending.html#google-opens-antigravity-remote-agents-free-trial-users",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=800&q=80"
+        "title": "US Senate Passes College Sports Overhaul 71-27 and Sends Bill to Trump",
+        "category": "Politics",
+        "excerpt": "The Senate approved the Protect College Sports Act 71-27 early Sunday, setting national rules on athlete pay, transfers and eligibility.",
+        "url": "politics.html#us-senate-passes-college-sports-overhaul-7127-and-sends-bill-to-trump",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
   },
   {
-      "title": "China Holds Benchmark Lending Rates Steady for 19th Straight Month",
-      "category": "Economic",
-      "excerpt": "China kept its one-year Loan Prime Rate at 3.00 percent and the five-year rate at 3.50 percent, unchanged for a 19th consecutive month.",
-      "url": "economic.html#china-holds-benchmark-lending-rates-steady-19th-month",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&q=80"
-  },
-  {
-      "title": "Arsenal Beat Manchester United 3-2 to Stay Six Points Clear at Christmas",
-      "category": "Sports",
-      "excerpt": "Arsenal held off a Bruno Fernandes double to beat bottom-placed Manchester United 3-2 at the Emirates and spend Christmas six points clear at the top.",
-      "url": "sports.html#arsenal-beat-manchester-united-3-2-six-points-clear-christmas",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
-  },
-  {
-      "title": "Mbappe Double Lifts Real Madrid to 3-0 Win at Deportivo",
-      "category": "Sports",
-      "excerpt": "Kylian Mbappe scored twice on his birthday and Jude Bellingham added a third as Real Madrid won 3-0 at Deportivo La Coruna in LaLiga.",
-      "url": "sports.html#mbappe-double-real-madrid-3-0-win-deportivo",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800&q=80"
-  },
-  {
-      "title": "Brighton Thrash Ipswich 4-0 to Move Third in Premier League",
-      "category": "Sports",
-      "excerpt": "Diego Gomez scored twice as Brighton beat Ipswich Town 4-0 at the Amex to move up to third in the Premier League.",
-      "url": "sports.html#brighton-thrash-ipswich-4-0-move-third-premier-league",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=800&q=80"
-  },
-  {
-      "title": "Dunesday Films Set Record $443 Million Weekend in US and Canada",
-      "category": "Entertainment",
-      "excerpt": "Avengers: Doomsday and Dune: Part Three collected a combined $443 million in the US and Canada, a record single weekend, and nearly $1.2 billion worldwide.",
-      "url": "entertainment.html#dunesday-films-record-443-million-weekend-us-canada",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
-  },
-  {
-      "title": "India Coal Mine Blast Death Toll Reaches 50 as Flooding Stalls Recovery",
-      "category": "News",
-      "excerpt": "Rescuers have located 50 bodies after the 13 December explosion at the Chinakuri No. 3 coal mine in West Bengal, with flooding hampering the search for missing miners.",
-      "url": "news.html#india-coal-mine-blast-death-toll-50-flooding-stalls-recovery",
-      "date": "2026-12-21",
-      "img": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80"
-  },
-  {
-      "title": "Awami League Calls Five-Day Lockdown After Deadly Highway Clashes",
-      "category": "News",
-      "excerpt": "The banned Awami League called a nationwide lockdown from 20 to 24 December after Saturday clashes in Gopalganj and Madaripur left at least five people dead.",
-      "url": "news.html#awami-league-five-day-lockdown-deadly-highway-clashes",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
-  },
-  {
-      "title": "Dhaka Air Turns Hazardous as City Ranks Second Most Polluted Globally",
-      "category": "News",
-      "excerpt": "Dhaka ranked second among the world's most polluted cities on Sunday morning with an Air Quality Index score of 347, classified as hazardous.",
-      "url": "news.html#dhaka-air-hazardous-second-most-polluted-globally-aqi-347",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80"
-  },
-  {
-      "title": "Over 200 Businesses Under NBR Scanner Over Bonded Warehouse Misuse",
-      "category": "Economic",
-      "excerpt": "The National Board of Revenue placed more than 200 exporters under scrutiny after a three-month drive uncovered alleged duty evasion of around Tk 500 crore.",
-      "url": "economic.html#over-200-businesses-nbr-scanner-bonded-warehouse-misuse",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80"
-  },
-  {
-      "title": "Romania Blames Russia for Drone Strikes on Three Black Sea Ships",
-      "category": "Politics",
-      "excerpt": "Romanian President Nicusor Dan said Russian drones launched from Crimea struck three commercial vessels near the Sulina Canal on Friday evening.",
-      "url": "politics.html#romania-blames-russia-drone-strikes-three-black-sea-ships",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=800&q=80"
-  },
-  {
-      "title": "France Counts 73,000 Cost-of-Living Protesters and 370 Arrests",
-      "category": "Politics",
-      "excerpt": "France's Interior Ministry counted 73,000 cost-of-living protesters nationwide on Saturday, including 5,500 in Paris, and said 370 people were arrested.",
-      "url": "politics.html#france-73000-cost-of-living-protesters-370-arrests",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
-  },
-  {
-      "title": "Houthis Threaten Saudi Red Sea Ports After Ras Isa Operation",
-      "category": "News",
-      "excerpt": "Yemen's Houthis threatened to strike Saudi Arabia's Red Sea ports after the Saudi-led coalition acted against three vessels at Yemen's Ras Isa port.",
-      "url": "news.html#houthis-threaten-saudi-red-sea-ports-ras-isa-operation",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=800&q=80"
-  },
-  {
-      "title": "Anthropic to Block LLM Pre-Training Research in Next Claude Opus",
-      "category": "Trending",
-      "excerpt": "Anthropic said its next Claude Opus model will block large language model pre-training research requests and cap the pace of capability gains in public models.",
-      "url": "trending.html#anthropic-block-llm-pretraining-research-next-claude-opus",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
-  },
-  {
-      "title": "World AI Cooperation Organization Begins Operations in Shanghai",
-      "category": "Trending",
-      "excerpt": "The China-led World Artificial Intelligence Cooperation Organization began substantive operations in Shanghai with a council meeting of 38 founding member states.",
-      "url": "trending.html#world-ai-cooperation-organization-begins-operations-shanghai",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&q=80"
-  },
-  {
-      "title": "Nvidia Releases Nemotron-Labs Cascade-3 Open Coding Model",
-      "category": "Trending",
-      "excerpt": "Nvidia published Nemotron-Labs Cascade-3, a 30-billion-parameter open model aimed at agentic coding, on Hugging Face this weekend.",
-      "url": "trending.html#nvidia-releases-nemotron-labs-cascade-3-open-coding-model",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=800&q=80"
-  },
-  {
-      "title": "ECB and Bank of Japan Deliver Year-End Interest Rate Hikes",
-      "category": "Economic",
-      "excerpt": "The European Central Bank lifted its deposit rate to 2.75 percent and the Bank of Japan raised its policy rate to 1.5 percent, a week after the US Federal Reserve moved.",
-      "url": "economic.html#ecb-bank-of-japan-year-end-interest-rate-hikes",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
-  },
-  {
-      "title": "Barcelona Beat Real Sociedad 3-0 to Go Eleven Points Clear in LaLiga",
-      "category": "Sports",
-      "excerpt": "Raphinha scored twice inside five minutes and Joao Cancelo added a third as ten-man Barcelona beat Real Sociedad 3-0 at Camp Nou.",
-      "url": "sports.html#barcelona-beat-real-sociedad-3-0-eleven-points-clear-laliga",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
-  },
-  {
-      "title": "Gakpo Double Gives Liverpool 2-1 Win Over Tottenham at Anfield",
-      "category": "Sports",
-      "excerpt": "Cody Gakpo scored twice as Liverpool beat Tottenham Hotspur 2-1 at Anfield to move up to third in the Premier League.",
-      "url": "sports.html#gakpo-double-liverpool-2-1-win-tottenham-anfield",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=800&q=80"
-  },
-  {
-      "title": "Gill and Kohli Centuries Hand India ODI Series Win Over Sri Lanka",
-      "category": "Sports",
-      "excerpt": "Shubman Gill and Virat Kohli scored hundreds in an unbeaten 273-run stand as India chased 312 to beat Sri Lanka by nine wickets and take the series 2-1.",
-      "url": "sports.html#gill-kohli-centuries-india-odi-series-win-sri-lanka",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
-  },
-  {
-      "title": "China Cancels Dune Part Three Premiere and Advance Screenings",
-      "category": "Entertainment",
-      "excerpt": "China cancelled the Beijing premiere and advance screenings of Dune: Part Three after a reported row over a costume inspired by the Dalai Lama.",
-      "url": "entertainment.html#china-cancels-dune-part-three-premiere-advance-screenings",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800&q=80"
-  },
-  {
-      "title": "Avengers Doomsday Sets $180 Million Opening-Day Box Office Record",
-      "category": "Entertainment",
-      "excerpt": "Avengers: Doomsday took $180 million on Friday including previews, the biggest single day in box office history, and reached $533 million worldwide.",
-      "url": "entertainment.html#avengers-doomsday-180-million-opening-day-record",
-      "date": "2026-12-20",
-      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+        "title": "Ursid Meteor Shower Peaks December 22 Under a Bright Moon",
+        "category": "News",
+        "excerpt": "The Ursids, the last meteor shower of the year, peak around 22:00 UTC on 22 December, but a near-full moon will hide all but the brightest meteors.",
+        "url": "news.html#ursid-meteor-shower-peaks-december-22-under-a-bright-moon",
+        "date": "2026-12-20",
+        "img": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800&q=80"
   },
   {
       "title": "Police Patrol Van Torched in Ishwarganj Attack Amid 'Joy Bangla' Slogans",
