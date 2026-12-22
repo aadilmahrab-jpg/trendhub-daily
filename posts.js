@@ -1,15 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [   
-  {"title": "Roberto Martinez Named US Mens National Team Head Coach Through 2030", "category": "Sports", "excerpt": "The former Belgium and Portugal manager succeeds Mauricio Pochettino and will lead the USA through the 2030 World Cup.", "url": "sports.html#roberto-martinez-named-us-mens-national-team-head-coach-through-2030", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"},   
-  {"title": "Lions Beat Vikings 27-24 to Tie Bears Atop NFC North", "category": "Sports", "excerpt": "Jahmyr Gibbs ran for 133 yards and two touchdowns as Detroit tied Chicago for first place in the NFC North.", "url": "sports.html#lions-beat-vikings-27-24-to-tie-bears-atop-nfc-north", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800&q=80"},   
-  {"title": "Tabby Stoecker Wins Strictly Come Dancing After Olympic Gold", "category": "Entertainment", "excerpt": "The Olympic skeleton champion lifted the Glitterball Trophy after a three-way tie on judges scores.", "url": "entertainment.html#tabby-stoecker-wins-strictly-come-dancing-after-olympic-gold", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&q=80"},   
-  {"title": "GTA 6 Banned in Iran and Iraq as Jordan Considers Restrictions", "category": "Trending", "excerpt": "Iran followed Iraq in banning GTA 6 sales over adult content, and Jordan may be next.", "url": "trending.html#gta-6-banned-in-iran-and-iraq-as-jordan-considers-restrictions", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80"},   
-  {"title": "Winter Storm Arabella Cuts Power to Over 500,000 on US West Coast", "category": "Trending", "excerpt": "Seattle set a daily snowfall record as storms disrupted Christmas-week travel across the Pacific Northwest.", "url": "trending.html#winter-storm-arabella-cuts-power-to-over-500000-on-us-west-coast", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800&q=80"},   
-  {"title": "Nvidia Shareholders Push for Boardroom Changes and Lobbying Transparency", "category": "Economic", "excerpt": "Activist investors want directors easier to remove and fuller disclosure of Nvidia lobbying spending.", "url": "economic.html#nvidia-shareholders-push-for-boardroom-changes-and-lobbying-transparency", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"},   
-  {"title": "OpenAI Lenders Demand Shorter Chip-Backed Loans, Reports Say", "category": "Economic", "excerpt": "Lenders reportedly want three-year terms instead of five as concerns grow over OpenAI creditworthiness.", "url": "economic.html#openai-lenders-demand-shorter-chip-backed-loans-reports-say", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"},   
-  {"title": "Eurostar Warns Passengers After Cyber Attack Exposes Travel Details", "category": "News", "excerpt": "Names, emails and journey details may have been accessed through a supplier app before Christmas.", "url": "news.html#eurostar-warns-passengers-after-cyber-attack-exposes-travel-details", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80"},   
-  {"title": "Bread Recall: 36 Products Recalled Over Possible Aluminium Fragments", "category": "News", "excerpt": "Daves Killer Bread and Natures Own are among the brands recalled across 12 US states.", "url": "news.html#bread-recall-36-products-recalled-over-possible-aluminium-fragments", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"},   
-  {"title": "QantasLink Pilot Action Cancels Dozens of Christmas-Week Flights", "category": "News", "excerpt": "About 250 A220 pilots began eight days of action running through 27 December.", "url": "news.html#qantaslink-pilot-action-cancels-dozens-of-christmas-week-flights", "date": "2026-12-21", "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"},
+var POSTS = [
+  {
+      "title": "Hasina Says She Could Return to Bangladesh Between 25 and 27 December",
+      "category": "Politics",
+      "excerpt": "Former prime minister Sheikh Hasina said she will return to Bangladesh any day from 25 to 27 December, narrowing her earlier timetable, The Business Standard reported.",
+      "url": "politics.html#hasina-could-return-bangladesh-december-25-27",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Petrol Bombs and Arson Reported in Seven Districts as Lockdown Enters Second Day",
+      "category": "News",
+      "excerpt": "Petrol-bomb attacks, arson and highway blockades were reported across seven Bangladesh districts from Sunday night into Monday, with no casualties reported.",
+      "url": "news.html#petrol-bombs-arson-seven-districts-lockdown-second-day",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Freezes Accounts With Unverified IDs as Cyber Thefts Surface",
+      "category": "Economic",
+      "excerpt": "Bangladesh Bank ordered banks to suspend transactions in accounts not verified through national ID and biometrics, as a Krishi Bank official disclosed cyber thefts.",
+      "url": "economic.html#bangladesh-bank-freezes-unverified-accounts-cyber-thefts",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80"
+  },
+  {
+      "title": "Robi and Banglalink Buy Half of Offered 900 MHz Spectrum for $20.5 Million",
+      "category": "Economic",
+      "excerpt": "Bangladesh's telecom regulator sold 4.4 MHz of the 8.4 MHz offered in Monday's 900 MHz auction, raising Tk 2.57 billion, The Business Standard reported.",
+      "url": "economic.html#robi-banglalink-buy-half-900-mhz-spectrum-20-5-million",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
+  },
+  {
+      "title": "US House Passes AI Chip Export Controls 331-0 and Sends Bill to Trump",
+      "category": "Politics",
+      "excerpt": "The US House voted 331-0 on Monday to pass the Export Controls Modernization Act, sending tighter AI chip export controls to President Donald Trump.",
+      "url": "politics.html#us-house-passes-ai-chip-export-controls-331-0-trump",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+  },
+  {
+      "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 at Unchanged Prices",
+      "category": "Trending",
+      "excerpt": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Monday at the same per-token prices as their predecessors, making Sonnet 5.6 the free-plan default.",
+      "url": "trending.html#anthropic-releases-claude-opus-5-6-sonnet-5-6",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "OpenAI Launches Voyager Programme Giving Select Partners Access to GPT-Ada",
+      "category": "Trending",
+      "excerpt": "OpenAI announced Voyager on Monday, giving a small group of companies and research organisations access to unreleased models starting with GPT-Ada.",
+      "url": "trending.html#openai-launches-voyager-programme-gpt-ada-access",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800&q=80"
+  },
+  {
+      "title": "WHO Chief Warns Violence Could Prolong Record Congo Ebola Outbreak",
+      "category": "News",
+      "excerpt": "WHO chief Tedros Adhanom Ghebreyesus warned violence in eastern Congo has fuelled the fastest-growing Ebola outbreak on record, with 13,566 cases reported.",
+      "url": "news.html#who-chief-warns-violence-prolong-congo-ebola-outbreak",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+  },
+  {
+      "title": "S&P 500 Gains for Fourth Day as Oil Rises and Bitcoin Slips Near $45,000",
+      "category": "Economic",
+      "excerpt": "The S&P 500 rose 0.66 percent to 7,349.16 on Monday, its fourth straight gain, while Brent crude settled at $90.61 and Bitcoin fell near $45,000.",
+      "url": "economic.html#sp-500-gains-fourth-day-oil-rises-bitcoin-slips-45000",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Alysson Double Gives Ten-Man Aston Villa 2-0 Win at Chelsea",
+      "category": "Sports",
+      "excerpt": "Alysson scored twice in the first half as ten-man Aston Villa beat Chelsea 2-0 at Stamford Bridge to make it 12 Premier League matches unbeaten.",
+      "url": "sports.html#alysson-double-ten-man-aston-villa-beat-chelsea-2-0",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Ten-Man Athletic Bilbao Come Back to Beat Real Betis 2-1 in LaLiga",
+      "category": "Sports",
+      "excerpt": "Athletic Bilbao came from behind with ten men to beat Real Betis 2-1 at San Mames, with Robert Navarro and Nico Williams scoring after the break.",
+      "url": "sports.html#ten-man-athletic-bilbao-come-back-beat-real-betis-2-1",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=800&q=80"
+  },
+  {
+      "title": "New Zealand Beat Australia by 77 Runs in Adelaide for First Test Win There Since 2011",
+      "category": "Sports",
+      "excerpt": "Matthew Fisher took four wickets as New Zealand bowled Australia out for 273 in Adelaide, winning by 77 runs for their first Test victory in Australia in 15 years.",
+      "url": "sports.html#new-zealand-beat-australia-77-runs-adelaide-first-win-since-2011",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Al Hilal Beat Al Riyadh 4-0 in Saudi Pro League",
+      "category": "Sports",
+      "excerpt": "Mohamed Kanno, Gabriel Martinelli, Ollie Watkins and Theo Hernandez scored as Al Hilal won 4-0 away at Al Riyadh in the Saudi Pro League on Monday.",
+      "url": "sports.html#al-hilal-beat-al-riyadh-4-0-saudi-pro-league",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=800&q=80"
+  },
+  {
+      "title": "Frankie Valli, Four Seasons Frontman Behind Sherry, Dies Aged 92",
+      "category": "Entertainment",
+      "excerpt": "Frankie Valli, lead singer of The Four Seasons and the voice behind Sherry and Big Girls Don't Cry, died at home on Sunday aged 92, his family confirmed.",
+      "url": "entertainment.html#frankie-valli-four-seasons-frontman-dies-aged-92",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+  },
+  {
+      "title": "IMAX Posts $88 Million Global Dunesday, Second-Biggest Weekend in Its History",
+      "category": "Entertainment",
+      "excerpt": "IMAX generated $88 million worldwide over Dunesday weekend, combining $59 million from Dune: Part Three outside China with $29 million from Avengers: Doomsday in China.",
+      "url": "entertainment.html#imax-posts-88-million-global-dunesday-second-biggest-weekend",
+      "date": "2026-12-22",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
   {
       "title": "Bangladesh Deploys Thousands of Security Personnel as Clash Death Toll Rises to Eight",
       "category": "News",
