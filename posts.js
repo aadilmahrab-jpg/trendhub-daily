@@ -1,5 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [{"title":"Neymar Extends Santos Contract Through December 2027","category":"Sports","excerpt":"Neymar has signed a new Santos deal running to 31 December 2027, staying at his boyhood club for their Copa Libertadores return.","url":"sports.html#neymar-extends-santos-contract-through-december-2027","date":"2026-12-22","img":"https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"},{"title":"Fraser-McGurk Smashes Fastest Big Bash Century in 32 Balls","category":"Sports","excerpt":"Jake Fraser-McGurk hit 136 off 50 balls as Melbourne Renegades beat Sydney Sixers by 25 runs at the SCG.","url":"sports.html#frasermcgurk-smashes-fastest-big-bash-century-in-32-balls","date":"2026-12-22","img":"https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"},{"title":"Wise Music Sues Suno and Anthropic Seeking Over 1 Billion Dollars","category":"Entertainment","excerpt":"Wise Music alleges Suno copied 3,071 songs and Anthropic trained Claude on 2,764 lyrics, in two US copyright lawsuits.","url":"entertainment.html#wise-music-sues-suno-and-anthropic-seeking-over-1-billion-dollars","date":"2026-12-22","img":"https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"},{"title":"SpaceX Catches Starship Booster on Flight 16, Ship Return Next","category":"Trending","excerpt":"SpaceX caught the Super Heavy booster with its tower arms and deployed 24 Starlink satellites, with the ship catch attempt following.","url":"trending.html#spacex-catches-starship-booster-on-flight-16-ship-return-next","date":"2026-12-22","img":"https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"},{"title":"Samsung Unveils 2nm Exynos 2700 Chip for Galaxy S27","category":"Trending","excerpt":"Samsung says its Exynos 2700 is in mass production, with up to 33 percent faster graphics than its predecessor.","url":"trending.html#samsung-unveils-2nm-exynos-2700-chip-for-galaxy-s27","date":"2026-12-22","img":"https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"},{"title":"UK Borrowing Falls to 8.7 Billion Pounds in November","category":"Economic","excerpt":"UK public sector borrowing came in below forecasts in November, though the debt interest bill hit a November record.","url":"economic.html#uk-borrowing-falls-to-87-billion-pounds-in-november","date":"2026-12-22","img":"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"},{"title":"Bangladesh Development Spending Falls to Record Low 9.65 Percent","category":"Economic","excerpt":"Ministries spent just 9.65 percent of the annual development budget in July to November, the slowest pace in years.","url":"economic.html#bangladesh-development-spending-falls-to-record-low-965-percent","date":"2026-12-22","img":"https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80"},{"title":"EU Transfers Nearly 10 Billion Euros to Ukraine","category":"News","excerpt":"The European Commission disbursed 8.37 billion euros for defence and 1.45 billion euros in budget support to Ukraine.","url":"news.html#eu-transfers-nearly-10-billion-euros-to-ukraine","date":"2026-12-22","img":"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"},{"title":"Serbia Explosives Blast Death Toll Rises to 20, Russia Denies Role","category":"News","excerpt":"Serbia's acting interior minister said the toll from the 12 December plant blasts rose to 20 as Russia denied involvement.","url":"news.html#serbia-explosives-blast-death-toll-rises-to-20-russia-denies-role","date":"2026-12-22","img":"https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"},{"title":"UK Prime Minister Orders Probe Into Briefing Against King Charles","category":"Politics","excerpt":"Andy Burnham ordered an investigation after an anonymous source briefed against the king over House of Lords reform plans.","url":"politics.html#uk-prime-minister-orders-probe-into-briefing-against-king-charles","date":"2026-12-22","img":"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"},
+var POSTS = [
+  {
+      "title": "India Says Hasina Needs Dhaka Travel Papers as About 1,000 Passports Voided",
+      "category": "Politics",
+      "excerpt": "India said Sheikh Hasina must obtain a travel document from the Bangladesh High Commission in New Delhi to return home, while Dhaka has revoked about 1,000 allies' passports.",
+      "url": "politics.html#india-says-hasina-needs-dhaka-travel-papers-1000-passports-voided",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Ecnec Approves 14 Projects Worth $1.1 Billion Led by Roads and Water Works",
+      "category": "Economic",
+      "excerpt": "Prime Minister Tarique Rahman chaired an Ecnec meeting that approved 14 projects costing Tk 140.3 billion, with roads, drainage and water works leading the package.",
+      "url": "economic.html#ecnec-approves-14-projects-1-1-billion-roads-water",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Starts Publishing Cash Dollar Rates With Complaint Hotline",
+      "category": "Economic",
+      "excerpt": "Bangladesh Bank began publishing cash dollar selling rates on its website so customers can compare banks and money changers, with hotline 16236 for complaints.",
+      "url": "economic.html#bangladesh-bank-publishing-cash-dollar-rates-hotline-16236",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "NCP Demands Arrests After Attacks on Homes of Rizwana Hasan and Shafiqul Alam",
+      "category": "News",
+      "excerpt": "The National Citizen Party demanded swift arrests after a petrol bomb attack on former adviser Syeda Rizwana Hasan's Dhaka home and arson at Shafiqul Alam's Magura home.",
+      "url": "news.html#ncp-demands-arrests-attacks-homes-rizwana-hasan-shafiqul-alam",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Trump Says No Immediate Plan for Iran Strikes After First Eisenkot Meeting",
+      "category": "Politics",
+      "excerpt": "President Donald Trump said there is no immediate plan for new military action against Iran after meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago.",
+      "url": "politics.html#trump-no-immediate-plan-iran-strikes-first-eisenkot-meeting",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?w=800&q=80"
+  },
+  {
+      "title": "SpaceX Catches Both Starship Stages in First Full Recovery of an Orbital Rocket",
+      "category": "Trending",
+      "excerpt": "SpaceX caught Starship's Super Heavy booster and then its upper stage with the same launch tower, the first full recovery of an orbital rocket in history.",
+      "url": "trending.html#spacex-catches-both-starship-stages-first-full-orbital-recovery",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80"
+  },
+  {
+      "title": "Ukraine Says Its FP-7 Ballistic Missile Hit a Russian Target in First Full Success",
+      "category": "News",
+      "excerpt": "President Volodymyr Zelenskyy said Ukraine's home-built FP-7 ballistic missile struck a Russian military target in its first fully effective strike, a claim not independently verified.",
+      "url": "news.html#ukraine-fp-7-ballistic-missile-first-fully-successful-strike",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+      "title": "Moonshot Releases Kimi K3.2 Flash With 1M Context at $0.30 per Million Tokens",
+      "category": "Trending",
+      "excerpt": "Moonshot AI released Kimi K3.2 Flash, its first Flash model, with a 1M-token context, image and video input, and scheduled API pricing of $0.30 per million input tokens.",
+      "url": "trending.html#moonshot-kimi-k3-2-flash-1m-context-30-cents-million-tokens",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "FTC and Two States Sue Roblox Over Child Safety and Privacy Claims",
+      "category": "Trending",
+      "excerpt": "The FTC, Pennsylvania and Utah sued Roblox and its CEO, alleging the gaming service misled parents about safety protections and violated children's privacy rules.",
+      "url": "trending.html#ftc-two-states-sue-roblox-child-safety-privacy-claims",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80"
+  },
+  {
+      "title": "Chip Selloff Ends Wall Street Rally as Oil Jumps and Bitcoin Surges",
+      "category": "Economic",
+      "excerpt": "The S&P 500 fell 0.42 percent and the Nasdaq lost 1.08 percent on Tuesday as chip stocks sank, while Brent crude settled up 3.6 percent at $93.90 and Bitcoin surged.",
+      "url": "economic.html#chip-selloff-ends-wall-street-rally-oil-jumps-bitcoin-surges",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&q=80"
+  },
+  {
+      "title": "Axar Patel Four Wickets Lead India to Five-Wicket T20 Win Over Sri Lanka",
+      "category": "Sports",
+      "excerpt": "Axar Patel took four wickets as India chased 169 to beat Sri Lanka by five wickets in Rajkot and take a 1-0 lead in the three-match T20 series.",
+      "url": "sports.html#axar-patel-four-wickets-india-five-wicket-t20-win-sri-lanka",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Shafali Verma Century and Four Wickets Seal India Women 3-0 Sweep of South Africa",
+      "category": "Sports",
+      "excerpt": "Shafali Verma scored her maiden ODI century and took four wickets as India Women beat South Africa by 154 runs to complete a 3-0 series sweep in Bloemfontein.",
+      "url": "sports.html#shafali-verma-century-four-wickets-india-women-sweep-south-africa",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
+  },
+  {
+      "title": "Roberto Martinez Named USA Head Coach Through the 2030 World Cup",
+      "category": "Sports",
+      "excerpt": "Former Belgium and Portugal manager Roberto Martinez will lead the United States men's national team on a contract running through the end of the 2030 World Cup.",
+      "url": "sports.html#roberto-martinez-named-usa-head-coach-through-2030-world-cup",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Avengers Doomsday Crosses $1 Billion Worldwide on Its First Monday",
+      "category": "Entertainment",
+      "excerpt": "Marvel's Avengers: Doomsday surged past $1 billion at the global box office on Monday after its record $365 million domestic and $977.2 million worldwide opening.",
+      "url": "entertainment.html#avengers-doomsday-crosses-1-billion-worldwide-first-monday",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
+  {
+      "title": "Domestic Box Office Crosses $10 Billion for First Time Since 2019",
+      "category": "Entertainment",
+      "excerpt": "The United States and Canada box office crossed $10 billion on Tuesday for the first time since 2019, powered by a record December weekend and a record summer.",
+      "url": "entertainment.html#domestic-box-office-crosses-10-billion-first-time-since-2019",
+      "date": "2026-12-23",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
   {
       "title": "Hasina Says She Could Return to Bangladesh Between 25 and 27 December",
       "category": "Politics",
