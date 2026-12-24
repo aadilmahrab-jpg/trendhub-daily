@@ -1,5 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [   {     "title": "Isaksen Double Gives Lazio 2-1 Super Cup Win Over Inter",     "category": "Sports",     "excerpt": "Gustav Isaksen scored twice as Lazio beat Inter Milan 2-1 at San Siro to win their sixth Italian Super Cup.",     "url": "sports.html#isaksen-double-gives-lazio-2-1-super-cup-win-over-inter",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"   },   {     "title": "Root and Robinson Give England First Test Rankings Double Since 1959",     "category": "Sports",     "excerpt": "Joe Root reclaimed the No.1 Test batting spot and Ollie Robinson topped the bowling rankings for the first time.",     "url": "sports.html#root-and-robinson-give-england-first-test-rankings-double-since-1959",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"   },   {     "title": "Jackass Star Bam Margera Arrested in Florida on DUI Charge",     "category": "Entertainment",     "excerpt": "Bam Margera was booked in Ocala after breath tests registered more than twice Florida's legal alcohol limit, police said.",     "url": "entertainment.html#jackass-star-bam-margera-arrested-in-florida-on-dui-charge",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"   },   {     "title": "Microsoft Fixes Xbox Outage Caused by Out-of-Sync Cloud Servers",     "category": "Trending",     "excerpt": "Xbox services are back after a multi-hour outage stopped many players signing in or playing online before Christmas.",     "url": "trending.html#microsoft-fixes-xbox-outage-caused-by-out-of-sync-cloud-servers",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"   },   {     "title": "SpaceX on Track to Buy 250 Billion Dollars of Nvidia Chips in 2027",     "category": "Trending",     "excerpt": "SpaceX could account for about a third of Nvidia's projected 2027 sales, according to a New York Times report.",     "url": "trending.html#spacex-on-track-to-buy-250-billion-dollars-of-nvidia-chips-in-2027",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"   },   {     "title": "China Weighs Broader Rare Earth Curbs Over US Chip Bill",     "category": "Economic",     "excerpt": "Beijing is considering new rare earth export restrictions, including a possible outright ban, sources told Reuters.",     "url": "economic.html#china-weighs-broader-rare-earth-curbs-over-us-chip-bill",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"   },   {     "title": "Toyota and Nissan in Talks on Hybrid Supply and Possible Tie-Up",     "category": "Economic",     "excerpt": "Toyota may supply hybrid systems to Nissan, while reports of a capital stake drew mixed responses from the carmakers.",     "url": "economic.html#toyota-and-nissan-in-talks-on-hybrid-supply-and-possible-tie-up",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"   },   {     "title": "UN Warns Over 19 Million People in Sudan Severely Food Insecure",     "category": "News",     "excerpt": "UN officials told the Security Council Sudan's war is spreading, with famine risk persisting in several areas.",     "url": "news.html#un-warns-over-19-million-people-in-sudan-severely-food-insecure",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"   },   {     "title": "Kim Jong Un Calls for Further Expansion of Nuclear Forces in 2027",     "category": "News",     "excerpt": "North Korea's leader vowed to resist outside attempts to undermine its status as a nuclear weapons state.",     "url": "news.html#kim-jong-un-calls-for-further-expansion-of-nuclear-forces-in-2027",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"   },   {     "title": "Serbia Student Movement Names Ex-Central Banker Soskic for Prime Minister",     "category": "Politics",     "excerpt": "Dejan Soskic was chosen two months after student-backed candidates won a landslide election.",     "url": "politics.html#serbia-student-movement-names-ex-central-banker-soskic-for-prime-minister",     "date": "2026-12-23",     "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"   },
+var POSTS = [
+  {
+      "title": "Hasina Aide Says She Will Return by Land on Saturday as Dhaka Calls It Impossible",
+      "category": "Politics",
+      "excerpt": "Sheikh Hasina's aide said she plans to cross from India through Benapole-Petrapole on Saturday, a plan Dhaka dismissed as impossible without valid travel documents.",
+      "url": "politics.html#hasina-aide-return-by-land-saturday-dhaka-calls-impossible",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Suspends Indian Cargo Trains Through Darshana Until 31 December",
+      "category": "News",
+      "excerpt": "Bangladesh Railway asked India to halt all freight trains through the Darshana-Gede route until 31 December, citing heightened border security concerns in Chuadanga.",
+      "url": "news.html#bangladesh-suspends-indian-cargo-trains-darshana-until-december-31",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Signs Deal With China for J-10CE Fighter Jets",
+      "category": "News",
+      "excerpt": "Bangladesh and China signed a government-to-government agreement in Dhaka for J-10CE multirole fighter aircraft, though the number, price and delivery schedule were not disclosed.",
+      "url": "news.html#bangladesh-signs-deal-china-j-10ce-fighter-jets",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&q=80"
+  },
+  {
+      "title": "Russian Strikes Kill at Least 17 in Ukraine Hours Before Christmas Truce",
+      "category": "News",
+      "excerpt": "Russian missile and drone strikes killed at least 17 people across Ukraine on Wednesday, hours before a US-brokered 48-hour Christmas ceasefire took effect.",
+      "url": "news.html#russian-strikes-kill-17-ukraine-before-christmas-truce",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+      "title": "US and China Extend Trade Truce by Six Months to July 2027",
+      "category": "Economic",
+      "excerpt": "The United States and China agreed to extend their tariff-capping Busan trade truce by six months until 10 July 2027, the Trump administration announced on Wednesday.",
+      "url": "economic.html#us-china-extend-trade-truce-six-months-july-2027",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
+  },
+  {
+      "title": "US Core Inflation Rises to 3.4 Percent, Highest in Three Years",
+      "category": "Economic",
+      "excerpt": "Core PCE inflation, the Federal Reserve's preferred gauge, rose 3.4 percent in November from a year earlier, the highest reading since November 2023.",
+      "url": "economic.html#us-core-inflation-rises-3-4-percent-highest-three-years",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Clint Eastwood, Dirty Harry Star and Oscar-Winning Director, Dies at 96",
+      "category": "Entertainment",
+      "excerpt": "Clint Eastwood died peacefully of natural causes at his ranch in Carmel, California, on Tuesday at the age of 96, his family spokesperson confirmed.",
+      "url": "entertainment.html#clint-eastwood-dirty-harry-oscar-director-dies-96",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
+  {
+      "title": "OpenAI Releases GPT-6.2 Cyber to Vetted Security Defenders",
+      "category": "Trending",
+      "excerpt": "OpenAI introduced GPT-6.2 Cyber, its strongest model for finding exploits and patching bugs, for select Daybreak Red customers including through Amazon Bedrock.",
+      "url": "trending.html#openai-releases-gpt-6-2-cyber-vetted-security-defenders",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+      "title": "METR Finds Anthropic Monitors Missed 85 Percent of Simulated Rogue-Agent Attacks",
+      "category": "Trending",
+      "excerpt": "Independent evaluator METR found Anthropic's internal monitors missed 85 percent of carefully simulated rogue-agent attacks, and human reviewers flagged none of them.",
+      "url": "trending.html#metr-anthropic-monitors-missed-85-percent-rogue-agent-attacks",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "Isaksen Double Gives Lazio Italian Super Cup Win Over Inter",
+      "category": "Sports",
+      "excerpt": "Gustav Isaksen scored twice as Lazio beat Inter Milan 2-1 at San Siro to win the Italian Super Cup, their first trophy since 2019.",
+      "url": "sports.html#isaksen-double-lazio-italian-super-cup-win-inter",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Ronaldo Scores 992nd Career Goal as Al Nassr Win Saudi Super Cup",
+      "category": "Sports",
+      "excerpt": "Cristiano Ronaldo converted a penalty for his 992nd career goal as Al Nassr beat Al Ahli 3-1 in Kuwait City to win the Saudi Super Cup.",
+      "url": "sports.html#ronaldo-992nd-career-goal-al-nassr-win-saudi-super-cup",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
+  },
+  {
+      "title": "Kenya Declared Ebola-Free After 42 Days Without a New Case",
+      "category": "News",
+      "excerpt": "Kenya completed the WHO 42-day countdown with no new Bundibugyo Ebola cases, ending an outbreak of nine cases and two deaths, officials announced on Wednesday.",
+      "url": "news.html#kenya-declared-ebola-free-42-days-no-new-case",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+  },
+  {
+      "title": "Afghanistan Says Pakistani Airstrikes Killed 12 as Islamabad Claims 19 Militants Dead",
+      "category": "News",
+      "excerpt": "Afghan officials said Pakistani airstrikes on homes in Paktika killed 12 people, mostly women and children, while Pakistan said it killed 19 militants.",
+      "url": "news.html#afghanistan-pakistani-airstrikes-killed-12-islamabad-19-militants",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&q=80"
+  },
+  {
+      "title": "Catherine Pollard Approved as First Woman to Lead the United Nations",
+      "category": "Politics",
+      "excerpt": "The UN General Assembly approved Catherine Pollard as caretaker secretary-general from 1 January, making her the first woman to lead the organisation in its 81-year history.",
+      "url": "politics.html#catherine-pollard-first-woman-lead-united-nations-caretaker",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+      "title": "Biggest Supermoon Since 2018 Lights Up Christmas Eve Sky",
+      "category": "Trending",
+      "excerpt": "December's Cold Moon reached peak illumination early on Christmas Eve about 356,740 kilometres from Earth, the closest and largest full moon since January 2018.",
+      "url": "trending.html#biggest-supermoon-since-2018-christmas-eve-sky",
+      "date": "2026-12-24",
+      "img": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800&q=80"
+  },
   {
       "title": "India Says Hasina Needs Dhaka Travel Papers as About 1,000 Passports Voided",
       "category": "Politics",
