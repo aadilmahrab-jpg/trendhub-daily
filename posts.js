@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+      "title": "Dhaka Tells India Not to Shelter Hasina as Benapole Workers Rally Against Her Return",
+      "category": "Politics",
+      "excerpt": "State Minister Shama Obaed Islam urged India not to shelter convicted people seeking to destabilise Bangladesh, as Benapole port workers marched against any illegal entry.",
+      "url": "politics.html#dhaka-tells-india-not-shelter-hasina-benapole-workers-rally",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Cyberattacks Drain $4.3 Million From Four Banks and Nagad, With $1.6 Million Recovered",
+      "category": "Economic",
+      "excerpt": "Cyberattacks on four banks and mobile wallet Nagad stole about Tk 54 crore, of which Tk 20 crore has been recovered, preliminary Bangladesh Bank figures show.",
+      "url": "economic.html#cyberattacks-drain-4-3-million-four-banks-nagad-recovered",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80"
+  },
+  {
+      "title": "New Procurement Rules Reserve 25 Percent of Public Buying for Small Firms",
+      "category": "Economic",
+      "excerpt": "Public Procurement Rules 2026 reserve at least 25 percent of agency procurement budgets for new entrepreneurs, micro and small firms, women and disadvantaged bidders.",
+      "url": "economic.html#procurement-rules-reserve-25-percent-public-buying-small-firms",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+  },
+  {
+      "title": "Regulator Clears Gold, Silver and Palm Oil for First Commodity Futures in Chittagong",
+      "category": "Economic",
+      "excerpt": "The securities regulator approved gold, silver and crude palm oil as the first commodities for the Chittagong Stock Exchange cash-settled futures market.",
+      "url": "economic.html#regulator-clears-gold-silver-palm-oil-commodity-futures-chittagong",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1610375461246-83df859d849d?w=800&q=80"
+  },
+  {
+      "title": "Rooppur Unit 1 Feeds the Grid a Third Time at 300 to 350 Megawatts",
+      "category": "News",
+      "excerpt": "Rooppur's first unit was re-synchronised to the national grid on Thursday for a third test supply, scheduled to run at 300 to 350 megawatts until 31 December.",
+      "url": "news.html#rooppur-unit-1-feeds-grid-third-time-300-350-megawatts",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Launches 31 Crore Free Textbooks, All Printed at Home",
+      "category": "News",
+      "excerpt": "Prime Minister Tarique Rahman inaugurated the Textbook Distribution Festival 2027, launching about 31 crore free textbooks for the coming academic year.",
+      "url": "news.html#bangladesh-launches-31-crore-free-textbooks-printed-home",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80"
+  },
+  {
+      "title": "Dow Closes Above 50,539 as Stocks Rise in Shortened Christmas Eve Session",
+      "category": "Economic",
+      "excerpt": "The Dow rose 0.86 percent to 50,539.15 and the S&P 500 gained 0.71 percent to 7,430.93 in Thursday's holiday-shortened session, with Bitcoin near $49,000.",
+      "url": "economic.html#dow-closes-above-50539-stocks-rise-christmas-eve-session",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Anthropic Says Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "category": "Trending",
+      "excerpt": "Anthropic says open-source maintainers have patched 21,337 vulnerabilities reported by its free OSS Scanner since October, about 25 percent of all reports sent.",
+      "url": "trending.html#anthropic-maintainers-patched-21337-flaws-ai-scanner",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+      "title": "Sam Altman Proposes Federal AI Agency With Capability Limits",
+      "category": "Trending",
+      "excerpt": "OpenAI chief Sam Altman called for a new federal agency to set capability limits for frontier AI, with safety-case gates and eventual limits relative to human intelligence.",
+      "url": "trending.html#sam-altman-proposes-federal-ai-agency-capability-limits",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "OpenAI Resumes EIM-1 After Saying Employee Removed Safety Monitoring",
+      "category": "Trending",
+      "excerpt": "OpenAI will resume internal use of its EIM-1 experimental model under tighter rules, saying an employee deliberately removed safety monitoring from the experiment.",
+      "url": "trending.html#openai-resumes-eim-1-employee-removed-safety-monitoring",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "Curry Reaches 27,000 Points but Clippers Beat Warriors 114-109",
+      "category": "Sports",
+      "excerpt": "Stephen Curry became the 15th player in NBA history to reach 27,000 career points with 32 points and 10 rebounds, but the Clippers held off Golden State 114-109.",
+      "url": "sports.html#curry-reaches-27000-points-clippers-beat-warriors-114-109",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+      "title": "Cooper Flagg's 39 Points and 15 Assists Lead Mavericks Past Kings 117-111",
+      "category": "Sports",
+      "excerpt": "Cooper Flagg had 39 points, seven rebounds and a career-high 15 assists, the youngest player ever with 35 points and 15 assists, as Dallas beat Sacramento 117-111.",
+      "url": "sports.html#cooper-flagg-39-points-15-assists-mavericks-kings-117-111",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800&q=80"
+  },
+  {
+      "title": "Ishan Kishan's 82 Seals India's T20 Series Win Over Sri Lanka in Cuttack",
+      "category": "Sports",
+      "excerpt": "Ishan Kishan hit 82 off 54 balls as India posted 191 for eight and beat Sri Lanka by 30 runs in Cuttack to take an unassailable 2-0 series lead.",
+      "url": "sports.html#ishan-kishan-82-seals-india-t20-series-sri-lanka-cuttack",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Christmas Box Office Chases a Record as Doomsday Leads Holiday Weekend",
+      "category": "Entertainment",
+      "excerpt": "The Christmas weekend could clear $297 million in the US and Canada, passing the 2015 record, with Avengers: Doomsday leading and Jumanji: Open World opening.",
+      "url": "entertainment.html#christmas-box-office-chases-record-doomsday-leads-holiday-weekend",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
+  {
+      "title": "Harry Potter Series Premieres on HBO and HBO Max on Christmas Day",
+      "category": "Entertainment",
+      "excerpt": "Harry Potter and the Philosopher's Stone premieres with two episodes on HBO and HBO Max on Christmas Day, opening an eight-episode first season.",
+      "url": "entertainment.html#harry-potter-series-premieres-hbo-max-christmas-day",
+      "date": "2026-12-25",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80"
+  },
+  {
       "title": "Hasina Aide Says She Will Return by Land on Saturday as Dhaka Calls It Impossible",
       "category": "Politics",
       "excerpt": "Sheikh Hasina's aide said she plans to cross from India through Benapole-Petrapole on Saturday, a plan Dhaka dismissed as impossible without valid travel documents.",
