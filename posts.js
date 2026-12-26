@@ -1,5 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [{"title":"Knicks Lock Up Karl-Anthony Towns With 220 Million Dollar Extension","category":"Sports","excerpt":"Towns agreed a four-year deal through 2030-31, taking about 50 million dollars less than his maximum.","url":"sports.html#knicks-lock-up-karl-anthony-towns-with-220-million-dollar-extension","date":"2026-12-25","img":"https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"},{"title":"Jack Draper Pulls Out of Australian Open to Protect Comeback","category":"Sports","excerpt":"The former world number four will start his 2027 season in Europe in mid to late January instead.","url":"sports.html#jack-draper-pulls-out-of-australian-open-to-protect-comeback","date":"2026-12-25","img":"https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"},{"title":"Asa Tribe Ruled Out of South Africa Series After Eye Surgery","category":"Sports","excerpt":"England's debutant had surgery in Johannesburg on Christmas Eve and will miss the Boxing Day Test.","url":"sports.html#asa-tribe-ruled-out-of-south-africa-series-after-eye-surgery","date":"2026-12-25","img":"https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"},{"title":"Robert Eggers Werwulf Opens in Cinemas on Christmas Day","category":"Entertainment","excerpt":"Aaron Taylor-Johnson leads the medieval werewolf film, shot partly for 35mm screenings.","url":"entertainment.html#robert-eggers-werwulf-opens-in-cinemas-on-christmas-day","date":"2026-12-25","img":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"},{"title":"Travis Scott GTA VI Video Stars Lucia Actor Manni L. Perez","category":"Entertainment","excerpt":"The live-action video for his Grand Theft Auto VI album track was released on 23 December.","url":"entertainment.html#travis-scott-gta-vi-video-stars-lucia-actor-manni-l-perez","date":"2026-12-25","img":"https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"},{"title":"Bitcoin Briefly Tops 50,000 Dollars Before Record Options Expiry","category":"Economic","excerpt":"About 195,000 bitcoin options worth roughly 9.6 billion dollars expired on Christmas morning.","url":"economic.html#bitcoin-briefly-tops-50-000-dollars-before-record-options-expiry","date":"2026-12-25","img":"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"},{"title":"Goldman Sachs to Take Control of South Korea TMAP Mobility","category":"Economic","excerpt":"The 600 billion won deal gives Goldman an 81.5 percent stake in the country's most-used navigation app.","url":"economic.html#goldman-sachs-to-take-control-of-south-korea-tmap-mobility","date":"2026-12-25","img":"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"},{"title":"China Tells US to End Cuba Military Threats as Trump Weighs Action","category":"Politics","excerpt":"Trump said he would decide within weeks whether military operations against Cuba are necessary.","url":"politics.html#china-tells-us-to-end-cuba-military-threats-as-trump-weighs-action","date":"2026-12-25","img":"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"},{"title":"Two Tankers Collide Off South Korea, Spilling Bunker Fuel","category":"News","excerpt":"Strong winds and high waves hampered efforts to contain the spill off Jindo county on Christmas Day.","url":"news.html#two-tankers-collide-off-south-korea-spilling-bunker-fuel","date":"2026-12-25","img":"https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"},{"title":"Ford Recall Warning Widens as Carbon Monoxide Risk Reaches Driving","category":"Trending","excerpt":"Ford now warns fumes from cracked converters can enter 704,152 SUVs while moving, not only while idling.","url":"trending.html#ford-recall-warning-widens-as-carbon-monoxide-risk-reaches-driving","date":"2026-12-25","img":"https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"},
+var POSTS = [
+  {
+      "title": "Awami League Says Hasina Will Return Monday as Dhaka Calls Plan a Hoax",
+      "category": "Politics",
+      "excerpt": "The Awami League says Sheikh Hasina will cross at Benapole on 28 December, while Dhaka calls the plan a hoax and deploys 135 BGB platoons across 11 districts.",
+      "url": "politics.html#awami-league-hasina-return-monday-dhaka-calls-plan-hoax",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "BNP Activist Killed in Shariatpur Clashes as Return Violence Toll Reaches 10",
+      "category": "News",
+      "excerpt": "BNP activist Babul Majumdar, 50, died in rival processions at Bhojeshwar Bazar in Naria, taking deaths linked to Hasina's planned return to 10.",
+      "url": "news.html#bnp-activist-killed-shariatpur-clashes-return-violence-toll-10",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Russian Missiles Hit Kyiv Within an Hour of Christmas Truce Expiring",
+      "category": "News",
+      "excerpt": "Russian missiles targeted Kyiv shortly after a 48-hour US-brokered Christmas ceasefire expired, the city's mayor said, urging residents to shelter.",
+      "url": "news.html#russian-missiles-hit-kyiv-hour-christmas-truce-expiring",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80"
+  },
+  {
+      "title": "Finland Says Object Shot Down in Its Airspace Was Likely a Russian Cruise Missile",
+      "category": "News",
+      "excerpt": "Finnish jets shot down an object President Alexander Stubb said was likely a Russian Kh-101 cruise missile carrying explosives.",
+      "url": "news.html#finland-object-shot-down-airspace-likely-russian-cruise-missile",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&q=80"
+  },
+  {
+      "title": "Kinshasa Floods Kill at Least 115 and Affect More Than 5,000 Households",
+      "category": "News",
+      "excerpt": "Days of flooding in the Congolese capital Kinshasa have killed at least 115 people and affected more than 5,000 households.",
+      "url": "news.html#kinshasa-floods-kill-115-affect-5000-households",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&q=80"
+  },
+  {
+      "title": "Stampede at Nigeria Christmas Charity Event Kills at Least 19",
+      "category": "News",
+      "excerpt": "At least 19 people were killed in a crush at a Christmas charity gathering in Calabar, in Nigeria's Cross River State, on 25 December.",
+      "url": "news.html#stampede-nigeria-christmas-charity-event-kills-19",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Private Investment Falls to 21.53 Percent of GDP, Lowest in Over a Decade",
+      "category": "Economic",
+      "excerpt": "Private investment fell for a fourth straight year to an estimated 21.53 percent of GDP in 2025-26, well short of the 24.3 percent target.",
+      "url": "economic.html#bangladesh-private-investment-21-53-percent-gdp-decade-low",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Cuts Policy Rate to 9 Percent to Revive Lending",
+      "category": "Economic",
+      "excerpt": "Bangladesh Bank cut its policy rate by half a point to 9 percent from 3 January, its second cut in five months, as inflation eased to 7.97 percent.",
+      "url": "economic.html#bangladesh-bank-cuts-policy-rate-9-percent-revive-lending",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80"
+  },
+  {
+      "title": "Bitcoin Pushes Above $50,000 as ETF Inflows Hit $281.7 Million",
+      "category": "Economic",
+      "excerpt": "Bitcoin reached about $50,705 in thin Christmas trading after US spot bitcoin funds took in $281.7 million on Thursday, the most since 8 December.",
+      "url": "economic.html#bitcoin-above-50000-etf-inflows-281-7-million",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=800&q=80"
+  },
+  {
+      "title": "Japan Approves Record Defence Budget Up Nearly 50 Percent",
+      "category": "Politics",
+      "excerpt": "Japan's cabinet approved a record draft defence budget of over 13.4 trillion yen, nearly 50 percent up on 2026, focused on drones and stealth strike.",
+      "url": "politics.html#japan-approves-record-defence-budget-up-nearly-50-percent",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+  },
+  {
+      "title": "Dutch Court Orders Meta to Stop Selling AI Smart Glasses Over Privacy",
+      "category": "Trending",
+      "excerpt": "A Dutch court ordered Meta to immediately stop selling its AI smart glasses in the Netherlands and barred using recordings for AI training.",
+      "url": "trending.html#dutch-court-meta-stop-selling-ai-smart-glasses-privacy",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80"
+  },
+  {
+      "title": "Top AI Agents Fail Nearly a Third of Everyday Tasks in DeepMind Test",
+      "category": "Trending",
+      "excerpt": "Google DeepMind's MultiVerse benchmark found even top AI agents failed about 30 percent of everyday tool-delegation tasks.",
+      "url": "trending.html#top-ai-agents-fail-third-everyday-tasks-deepmind-test",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "LeBron Faces Son Bronny for First Time as 76ers Beat Lakers 126-104",
+      "category": "Sports",
+      "excerpt": "LeBron James had 24 points, 12 rebounds and six assists in his Christmas return to Los Angeles, facing Bronny as Philadelphia won 126-104.",
+      "url": "sports.html#lebron-faces-son-bronny-first-time-76ers-beat-lakers-126-104",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+      "title": "Wembanyama Scores 41 as Spurs Edge Knicks 93-91 in Christmas Rematch",
+      "category": "Sports",
+      "excerpt": "Victor Wembanyama scored 41 points with 13 rebounds as San Antonio held off the champion New York Knicks 93-91 at Madison Square Garden.",
+      "url": "sports.html#wembanyama-41-spurs-edge-knicks-93-91-christmas-rematch",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800&q=80"
+  },
+  {
+      "title": "Jumanji Open World Earns $5.6 Million in Previews Ahead of Christmas Debut",
+      "category": "Entertainment",
+      "excerpt": "Sony's Jumanji: Open World earned $5.6 million from preview screenings at 3,308 theatres, with a $45-55 million opening weekend projected.",
+      "url": "entertainment.html#jumanji-open-world-5-6-million-previews-christmas-debut",
+      "date": "2026-12-26",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
   {
       "title": "Dhaka Tells India Not to Shelter Hasina as Benapole Workers Rally Against Her Return",
       "category": "Politics",
