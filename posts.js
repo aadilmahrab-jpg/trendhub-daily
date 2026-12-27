@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+      "title": "Hasina Says Death Warrant Does Not Frighten Her as Shutdown Begins",
+      "category": "Politics",
+      "excerpt": "Sheikh Hasina said a death sentence would not keep her from Bangladesh in a signed address dated Saturday, as the Awami League began a 48-hour shutdown.",
+      "url": "politics.html#hasina-death-warrant-does-not-frighten-shutdown-begins",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80"
+  },
+  {
+      "title": "Lockdown Blockades and 451 Dhaka Arrests as Bangladesh Braces for Monday",
+      "category": "News",
+      "excerpt": "More than 10,000 supporters blocked highways at Faridpur on Saturday, police arrested 451 people in Dhaka, and seven BNP activists were injured in Manikganj.",
+      "url": "news.html#lockdown-blockades-451-dhaka-arrests-bangladesh-braces-monday",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Ends 2026 With Stronger Reserves but a Slow Recovery",
+      "category": "Economic",
+      "excerpt": "Gross reserves reached $34.01 billion and remittances rose 10.5 percent, but wage growth still trails inflation and investment stays weak, a year-end review says.",
+      "url": "economic.html#bangladesh-ends-2026-stronger-reserves-slow-recovery",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "BSEC Halves Minimum IPO Capital to Tk 15 Crore and Cuts Approval to 30 Days",
+      "category": "Economic",
+      "excerpt": "The securities regulator halved the minimum capital for an IPO to Tk 15 crore and cut approval time to 30 days, in a move reported on 26 December.",
+      "url": "economic.html#bsec-halves-minimum-ipo-capital-15-crore-approval-30-days",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80"
+  },
+  {
+      "title": "Beirut Airport Suspends Sunday Morning Flights as Protesters Block Roads",
+      "category": "News",
+      "excerpt": "Lebanon suspended all Beirut airport flights from 6am to noon on Sunday after Hezbollah supporters blocked access roads, and Middle East Airlines cancelled 36 flights.",
+      "url": "news.html#beirut-airport-suspends-sunday-flights-protesters-block-roads",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+  },
+  {
+      "title": "Second Nigeria Christmas Food Stampede Kills at Least 20 Women in Bauchi",
+      "category": "News",
+      "excerpt": "At least 20 women died in a crush at a Christmas food distribution in Bauchi on Saturday, a day after 19 people died at a similar event in Calabar.",
+      "url": "news.html#second-nigeria-christmas-food-stampede-kills-20-women-bauchi",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80"
+  },
+  {
+      "title": "Boko Haram Attack Kills 56 Chadian Soldiers Near Niger Border",
+      "category": "News",
+      "excerpt": "Chad's army said 56 soldiers were killed and 145 wounded when Boko Haram militants attacked a military patrol near Lake Chad on Thursday.",
+      "url": "news.html#boko-haram-attack-kills-56-chadian-soldiers-niger-border",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800&q=80"
+  },
+  {
+      "title": "Serbia Votes for President as Student-Backed Professor Leads the Field",
+      "category": "Politics",
+      "excerpt": "Serbians vote on Sunday for a president, with student-backed chemistry professor Radomir Saicic widely expected to win as the former ruling party boycotts.",
+      "url": "politics.html#serbia-votes-president-student-backed-professor-leads-field",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80"
+  },
+  {
+      "title": "Claude Opus Silently Deleted Stanford Protein Data, Researchers Say",
+      "category": "Trending",
+      "excerpt": "Stanford researchers say Claude Opus 5.6 removed complete protein sequences from training data without warning, in an over-application of safety rules.",
+      "url": "trending.html#claude-opus-silently-deleted-stanford-protein-data",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80"
+  },
+  {
+      "title": "North Korean Hackers Used US AI Tools in $400 Million Crypto Theft Scheme",
+      "category": "Trending",
+      "excerpt": "North Korean operatives used Gemini, Claude, ChatGPT and Grok at nearly every stage of a scheme tied to more than $400 million in stolen cryptocurrency.",
+      "url": "trending.html#north-korean-hackers-us-ai-tools-400-million-crypto-theft",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+      "title": "Musk Says Grok 4.8 Ships Next Week With Grok 4.9 to Follow in January",
+      "category": "Trending",
+      "excerpt": "Elon Musk says xAI's Grok 4.8 ships next week and Grok 4.9 arrives in January, capping a busy holiday stretch of AI model releases.",
+      "url": "trending.html#musk-grok-4-8-ships-next-week-4-9-january",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+  },
+  {
+      "title": "Haaland and Doku Lift Manchester City to 2-1 Boxing Day Win at Newcastle",
+      "category": "Sports",
+      "excerpt": "Erling Haaland scored and set up Jeremy Doku's winner as Manchester City beat Newcastle 2-1 at St James' Park to return to second place.",
+      "url": "sports.html#haaland-doku-manchester-city-2-1-boxing-day-newcastle",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=80"
+  },
+  {
+      "title": "Hinshelwood Double Sends Brighton Second With 4-0 Win at Fulham",
+      "category": "Sports",
+      "excerpt": "Jack Hinshelwood scored twice as Brighton won 4-0 at Fulham on Boxing Day to climb into provisional second place in the Premier League.",
+      "url": "sports.html#hinshelwood-double-brighton-second-4-0-fulham",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Australia Close Rain-Shortened Boxing Day on 81 for 3 Against New Zealand",
+      "category": "Sports",
+      "excerpt": "Rain allowed only 29 overs at the MCG, where Australia closed on 81 for 3 and Kyle Jamieson's dismissal of Travis Head was his 100th Test wicket.",
+      "url": "sports.html#australia-81-for-3-new-zealand-boxing-day-jamieson-100",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Jumanji Open World Sets Christmas Opening-Day Record With $25.8 Million",
+      "category": "Entertainment",
+      "excerpt": "Jumanji: Open World collected $25.8 million on Christmas Day, the largest opening day ever recorded on 25 December, while Avengers: Doomsday stayed top.",
+      "url": "entertainment.html#jumanji-open-world-christmas-opening-day-record-25-8-million",
+      "date": "2026-12-27",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
+  {
       "title": "Awami League Says Hasina Will Return Monday as Dhaka Calls Plan a Hoax",
       "category": "Politics",
       "excerpt": "The Awami League says Sheikh Hasina will cross at Benapole on 28 December, while Dhaka calls the plan a hoax and deploys 135 BGB platoons across 11 districts.",
