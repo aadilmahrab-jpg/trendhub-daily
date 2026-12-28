@@ -1,5 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [ {         "title": "Joao Pedro Hat-Trick on Return Sinks Coventry 3-1 for Chelsea",         "category": "Sports",         "excerpt": "The Brazilian scored in the 7th, 56th and 62nd minutes in his first start since October.",         "url": "sports.html#joao-pedro-hat-trick-on-return-sinks-coventry-3-1-for-chelsea",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Liverpool Furious as Hull Equalise While Gomez Waits Off Pitch",         "category": "Sports",         "excerpt": "Liverpool were held 1-1 at Hull City after John Egan equalised while defender Joe Gomez was waiting to return to the field.",         "url": "sports.html#liverpool-furious-as-hull-equalise-while-gomez-waits-off-pitch",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Verstappen Says He Seriously Considered Quitting F1 in 2026",         "category": "Sports",         "excerpt": "Max Verstappen revealed he told those closest to him that 2026 might be his final Formula 1 season before signing a new Red Bull contract.",         "url": "sports.html#verstappen-says-he-seriously-considered-quitting-f1-in-2026",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Doja Cat Surprise-Releases 20-Track GIRLJUNK MIXTAPE",         "category": "Entertainment",         "excerpt": "Doja Cat released the surprise 20-track GIRLJUNK MIXTAPE on 26 December, and it reached No. 2 on Apple Music's US Top Albums chart a day later.",         "url": "entertainment.html#doja-cat-surprise-releases-20-track-girljunk-mixtape",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "IU Gives White Blackberry a Second Video in Robot-Suit Teaser",         "category": "Entertainment",         "excerpt": "IU released a Side B teaser for White Blackberry on 26 December, giving the opening track of her next album two contrasting music videos.",         "url": "entertainment.html#iu-gives-white-blackberry-a-second-video-in-robot-suit-teaser",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "Bitcoin Slips Below $50,000 Again After Brief Christmas Rally",         "category": "Economic",         "excerpt": "Bitcoin traded at $48,900 on 26 December after failing to hold above $50,000, leaving it about 44 percent down for 2026.",         "url": "economic.html#bitcoin-slips-below-50-000-again-after-brief-christmas-rally",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "Gold Heads for Steepest Annual Fall Since 2013 Near $3,639",         "category": "Economic",         "excerpt": "Spot gold closed Christmas week near $3,639 an ounce, with futures down about 16 percent in 2026 and four US sessions left.",         "url": "economic.html#gold-heads-for-steepest-annual-fall-since-2013-near-3-639",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "Zelenskyy Accuses Russia of Firing North Korean Missiles at Kyiv Plant",         "category": "Politics",         "excerpt": "Ukraine accused Russia of using North Korean ballistic missiles against a Kyiv power plant hours after a Christmas ceasefire expired.",         "url": "politics.html#zelenskyy-accuses-russia-of-firing-north-korean-missiles-at-kyiv-plant",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80" }, {         "title": "At Least 20 Killed in Bauchi Christmas Crowd Crush in Nigeria",         "category": "News",         "excerpt": "At least 20 people were killed in Bauchi state on Saturday when a crowd surged through a gate at a Christmas gift event.",         "url": "news.html#at-least-20-killed-in-bauchi-christmas-crowd-crush-in-nigeria",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80" }, {         "title": "Astronauts Begin Second Spacewalk to Replace ISS Cooling Pump",         "category": "Trending",         "excerpt": "Anil Menon and Joshua Kutryk began a second spacewalk on 27 December to replace a failed cooling pump module on the International Space Station.",         "url": "trending.html#astronauts-begin-second-spacewalk-to-replace-iss-cooling-pump",         "date": "2026-12-27",         "img": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80" },
+var POSTS = [
+  {
+      "title": "Hasina Heads for Benapole Border as Crude Bombs Explode on Bangladesh Side",
+      "category": "Politics",
+      "excerpt": "Sheikh Hasina landed in Kolkata on Monday and set off towards the Petrapole-Benapole crossing, as three crude bombs exploded on the Bangladeshi side and Dhaka warned she faces arrest on entry.",
+      "url": "politics.html#hasina-heads-benapole-border-crude-bombs-bangladesh-side",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
+  },
+  {
+      "title": "Cold Wave Likely as New Year Starts, With Temperatures Set to Fall up to 3 Degrees",
+      "category": "News",
+      "excerpt": "Day and night temperatures across Bangladesh may fall by 1 to 3 degrees Celsius from the last day of the year, with a cold wave likely over the west and north-west and dense fog in river basins.",
+      "url": "news.html#cold-wave-likely-new-year-temperatures-fall-3-degrees-bangladesh",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800&q=80"
+  },
+  {
+      "title": "Dollar Crosses Tk 125 in Interbank Trade for the First Time as Imports Surge",
+      "category": "Economic",
+      "excerpt": "The US dollar crossed Tk 125 in Bangladesh's interbank market for the first time on Sunday, while banking-channel remittance rates passed Tk 126.30 and cash dollars crossed Tk 132 in the open market.",
+      "url": "economic.html#dollar-crosses-tk125-interbank-first-time-imports-surge",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80"
+  },
+  {
+      "title": "Trump Lets AI Chip Export Bill Become Law Without His Signature",
+      "category": "Trending",
+      "excerpt": "President Donald Trump says he will neither sign nor veto the Export Controls Modernization Act, so the AI chip export restrictions become law on 1 January without his signature.",
+      "url": "trending.html#trump-lets-ai-chip-export-bill-become-law-without-signature",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+  },
+  {
+      "title": "Student-Backed Professor Saicic Wins Serbia Presidency in Landslide",
+      "category": "Politics",
+      "excerpt": "Chemistry professor Radomir Saicic, backed by Serbia's student movement, won Sunday's presidential election with about 84 percent of the vote on a low turnout of roughly 33 percent.",
+      "url": "politics.html#student-backed-professor-saicic-wins-serbia-presidency-landslide",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80"
+  },
+  {
+      "title": "At Least 21 Killed in Crush Before Tiakola Concert in Cameroon Capital",
+      "category": "News",
+      "excerpt": "At least 21 people died and 31 were injured in a crowd crush at the Ngoa-Ekelle military stadium in Yaounde on Saturday night, before French rapper Tiakola was due to perform.",
+      "url": "news.html#21-killed-crush-before-tiakola-concert-cameroon-capital",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80"
+  },
+  {
+      "title": "Hezbollah Confirms Military Chief Abu Issa Killed in Israeli Strike Near Beirut",
+      "category": "News",
+      "excerpt": "Hezbollah confirmed its military chief of staff Abu Issa was killed in an Israeli airstrike south of Beirut on Saturday, the closest attack on the capital since the June ceasefire.",
+      "url": "news.html#hezbollah-confirms-military-chief-abu-issa-killed-israeli-strike-beirut",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Russian Strikes Kill at Least 12 Across Ukraine as Airspace Breaches Reported",
+      "category": "News",
+      "excerpt": "Russian strikes killed at least 12 people across Ukraine on Sunday, officials said, as neighbouring countries reported airspace incursions and Kyiv warned of a possible massive attack before New Year.",
+      "url": "news.html#russian-strikes-kill-12-across-ukraine-airspace-breaches",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+      "title": "Ebola Deaths in DR Congo Pass 7,000 as WHO Pleads for Truce",
+      "category": "News",
+      "excerpt": "More than 7,000 people have died in the Ebola epidemic in the Democratic Republic of the Congo, with 7,066 deaths among 14,001 confirmed cases in the latest official figures.",
+      "url": "news.html#ebola-deaths-dr-congo-pass-7000-who-pleads-truce",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=800&q=80"
+  },
+  {
+      "title": "OpenAI Says Its AI Proved a Millennium Prize Maths Problem, Awaiting Review",
+      "category": "Trending",
+      "excerpt": "OpenAI says its internal AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems, in manuscripts now awaiting independent review.",
+      "url": "trending.html#openai-says-ai-proved-millennium-prize-maths-problem-awaiting-review",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=80"
+  },
+  {
+      "title": "DeepMind Adds Cryptanalysis Safeguards to Gemini to Protect Encryption",
+      "category": "Trending",
+      "excerpt": "Google DeepMind is rolling out dedicated safeguards on its Gemini Carbon and Neon models to stop them being used to break widely used encryption schemes.",
+      "url": "trending.html#deepmind-adds-cryptanalysis-safeguards-gemini-protect-encryption",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+      "title": "Disasi Header Earns Crystal Palace 1-1 Draw With Leaders Arsenal",
+      "category": "Sports",
+      "excerpt": "Axel Disasi headed in Daichi Kamada's free kick nine minutes after Kai Havertz's opener as Crystal Palace drew 1-1 with Premier League leaders Arsenal at Selhurst Park.",
+      "url": "sports.html#disasi-header-crystal-palace-1-1-draw-leaders-arsenal",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=80"
+  },
+  {
+      "title": "Rashford Scores as Manchester United Beat Forest 2-0 to Escape Drop Zone",
+      "category": "Sports",
+      "excerpt": "Youri Tielemans and Marcus Rashford scored four minutes apart after half-time as Manchester United beat Nottingham Forest 2-0 at Old Trafford and climbed out of the relegation zone.",
+      "url": "sports.html#rashford-scores-manchester-united-beat-forest-2-0-escape-drop-zone",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Sooryavanshi 66 Powers India to 3-0 T20 Sweep of Sri Lanka in Pune Thriller",
+      "category": "Sports",
+      "excerpt": "Vaibhav Sooryavanshi smashed 66 off 25 balls as India posted 259 for 6 and held off Dasun Shanaka's 76 off 29 to beat Sri Lanka by 17 runs and complete a 3-0 T20 series sweep.",
+      "url": "sports.html#sooryavanshi-66-india-3-0-t20-sweep-sri-lanka-pune",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Harry Potter Series Hits 82 Percent With Audiences, Tying the 2001 Film",
+      "category": "Entertainment",
+      "excerpt": "HBO's Harry Potter series reached an 82 percent Rotten Tomatoes audience score from more than 2,500 ratings on Sunday, exactly tying the 2001 film, with critics at 81 percent.",
+      "url": "entertainment.html#harry-potter-series-82-percent-audiences-tying-2001-film",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
   {
       "title": "Hasina Says Death Warrant Does Not Frighten Her as Shutdown Begins",
       "category": "Politics",
