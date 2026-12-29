@@ -139,3 +139,14 @@ img,iframe{max-width:100%}
  .doc{padding:3px}
 }
 main.wrap{padding-top:14px;padding-bottom:30px}
+
+/* Smooth touch scroll fix (29 Dec 2026): user reported scroll feels stuck/low sensitivity on phone.
+   Remove smooth-scroll lag, let vertical touch pass through horizontal menu and ad frames. */
+html{scroll-behavior:auto !important;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip;touch-action:pan-y;overscroll-behavior-y:auto}
+body{-webkit-overflow-scrolling:touch}
+.cats{touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
+.ad,.ad-row,.anchor-ad{touch-action:pan-y}
+iframe{max-width:100%;touch-action:pan-y}
+img{max-width:100%;height:auto}
+*{ -webkit-tap-highlight-color:transparent }
