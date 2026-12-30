@@ -1,5 +1,325 @@
 /* TrendHub Daily — all articles */
-var POSTS = [ {         "title": "Disasi Header Holds Leaders Arsenal to 1-1 Draw at Crystal Palace",         "category": "Sports",         "excerpt": "Axel Disasi headed a late equaliser as Crystal Palace drew 1-1 with Premier League leaders Arsenal at Selhurst Park.",         "url": "sports.html#disasi-header-holds-leaders-arsenal-to-1-1-draw-at-crystal-palace",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Rashford Ends Two-Year United Drought in 2-0 Win Over Forest",         "category": "Sports",         "excerpt": "Marcus Rashford scored his first Manchester United goal in 756 days as United beat Nottingham Forest 2-0 at Old Trafford.",         "url": "sports.html#rashford-ends-two-year-united-drought-in-2-0-win-over-forest",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Bedingham Hits 182 as South Africa Build 385-Run Lead Over England",         "category": "Sports",         "excerpt": "David Bedingham scored 182 as South Africa reached 405 for nine and a 385-run lead over England at Centurion.",         "url": "sports.html#bedingham-hits-182-as-south-africa-build-385-run-lead-over-england",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80" }, {         "title": "Frank Ocean Returns With First New Song in Years on Instagram",         "category": "Entertainment",         "excerpt": "Frank Ocean posted an untitled Christmas-themed song on Instagram, his first new music since 2021.",         "url": "entertainment.html#frank-ocean-returns-with-first-new-song-in-years-on-instagram",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "Bing Crosby Tops Billboard 200 Again After Nearly 69 Years",         "category": "Entertainment",         "excerpt": "Bing Crosby's Ultimate Christmas reached No. 1 on the Billboard 200, his first chart-topper since 1958.",         "url": "entertainment.html#bing-crosby-tops-billboard-200-again-after-nearly-69-years",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "Trump Calls Federal Reserve America's Most Dangerous Enemy",         "category": "Economic",         "excerpt": "President Donald Trump attacked the Federal Reserve as the country's biggest enemy and demanded the lowest interest rates in the world.",         "url": "economic.html#trump-calls-federal-reserve-america-s-most-dangerous-enemy",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "Hong Kong Exports Jump 43.3 Percent in November on AI Demand",         "category": "Economic",         "excerpt": "Hong Kong exports rose 43.3 percent year on year in November as AI-related electronics shipments kept flowing.",         "url": "economic.html#hong-kong-exports-jump-43-3-percent-in-november-on-ai-demand",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "Student-Backed Professor Saicic Wins Serbia Presidential Election",         "category": "Politics",         "excerpt": "Radomir Saicic won Serbia's presidential election with about 84.7 percent of the vote, early official results show.",         "url": "politics.html#student-backed-professor-saicic-wins-serbia-presidential-election",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80" }, {         "title": "Ukraine Says It Hit Russia With Only Its Own Ballistic Missiles",         "category": "News",         "excerpt": "Ukraine said it struck a Russian missile-components plant using only domestically built missiles for the first time.",         "url": "news.html#ukraine-says-it-hit-russia-with-only-its-own-ballistic-missiles",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80" }, {         "title": "Beau Greaves Makes History as First Woman in Darts Last 16",         "category": "Trending",         "excerpt": "Beau Greaves beat Jack Drayton 4-2 to become the first woman to reach the PDC World Championship last 16.",         "url": "trending.html#beau-greaves-makes-history-as-first-woman-in-darts-last-16",         "date": "2026-12-28",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" },
+var POSTS = [
+  {
+      "title": "Bangladesh Death Toll Rises to 17 as Mashrafe Gets Six-Day Remand",
+      "category": "Politics",
+      "excerpt": "The death toll from violence around Sheikh Hasina's failed return rose to at least 17, authorities said, with more than 200 arrested in Dhaka and former captain Mashrafe Mortaza placed on six-day remand.",
+      "url": "politics.html#bangladesh-death-toll-rises-17-mashrafe-six-day-remand",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "India Rejects Dhaka Allegations Over Hasina Border Bid, Citing Her Safety",
+      "category": "Politics",
+      "excerpt": "India completely rejected Bangladesh's allegations over the Petrapole crossing, saying Sheikh Hasina decided of her own free will to return, informed Delhi on 24 December, and turned back over safety concerns.",
+      "url": "politics.html#india-rejects-dhaka-allegations-hasina-border-bid-safety",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+      "title": "UN Security Council Ends Cuba Session Without Action After Guterres Condemnation",
+      "category": "News",
+      "excerpt": "The UN Security Council ended its emergency session on the US strike on Cuba without a vote or joint statement, after Secretary-General Antonio Guterres condemned the attack as a violation of international law.",
+      "url": "news.html#un-security-council-ends-cuba-session-without-action-guterres",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+      "title": "Russia and Ukraine to Swap 1,400 Prisoners in War's Largest Exchange Finale",
+      "category": "News",
+      "excerpt": "Russia and Ukraine will exchange 1,400 prisoners of war over 30 and 31 December, 700 from each side in Belarus, completing an agreed swap of about 3,400 people, the largest of the nearly five-year war.",
+      "url": "news.html#russia-ukraine-swap-1400-prisoners-largest-exchange-finale",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80"
+  },
+  {
+      "title": "Russian Missiles Hit Kyiv Hours Before New Year Truce, Killing One Near Capital",
+      "category": "News",
+      "excerpt": "Russian ballistic missiles struck Kyiv just after midnight on Wednesday, injuring three people in the capital and killing one person in Boryspil, less than a day before a 48-hour New Year truce is due to begin.",
+      "url": "news.html#russian-missiles-hit-kyiv-hours-before-new-year-truce-killing-one",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80"
+  },
+  {
+      "title": "Houthis Claim Attacks on Saudi Energy Sites as Mocha Toll Rises to 37",
+      "category": "News",
+      "excerpt": "Yemen's Houthis claimed four attacks on Saudi energy facilities and Abha airport and ordered seven Red Sea ports evacuated, claims Riyadh has not confirmed, while the Mocha strike toll rose to 37, Houthi officials said.",
+      "url": "news.html#houthis-claim-attacks-saudi-energy-sites-mocha-toll-37",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80"
+  },
+  {
+      "title": "Mongolia Enthrones 11-Year-Old Buddhist Leader as China Urges No Interference",
+      "category": "News",
+      "excerpt": "Mongolia enthroned an 11-year-old boy as the 10th Jebtsundamba Khutuktu, its top Buddhist leader, in a Dalai Lama-backed ceremony in Ulaanbaatar that drew a warning from Beijing over outside interference.",
+      "url": "news.html#mongolia-enthrones-11-year-old-buddhist-leader-china-no-interference",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Bank Disburses Tk 30,177 Crore, Half of Incentive Package, in Seven Months",
+      "category": "Economic",
+      "excerpt": "Bangladesh Bank has disbursed Tk 30,177.10 crore, just over half of its Tk 60,000 crore incentive package, in seven months through 15 schemes to revive closed factories and support struggling businesses.",
+      "url": "economic.html#bangladesh-bank-disburses-tk30177-crore-half-incentive-package",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Wall Street Falls for Second Day as Tech Slides and 10-Year Yield Tops 5 Percent",
+      "category": "Economic",
+      "excerpt": "US stocks closed lower for a second session on Tuesday as big technology and chip shares slid, with the S&P 500 down 0.34 percent to 7,393.40 and the 10-year Treasury yield rising to about 5.06 percent.",
+      "url": "economic.html#wall-street-falls-second-day-tech-slides-10-year-yield-5-percent",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80"
+  },
+  {
+      "title": "Google Says Hacker Copied Code From Two Gemini Models in Christmas Intrusion",
+      "category": "Trending",
+      "excerpt": "Google said an attacker exploited an employee credential vulnerability on 24 and 25 December to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment.",
+      "url": "trending.html#google-hacker-copied-code-two-gemini-models-christmas-intrusion",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "SpaceX Seeks Approval for 605-Satellite Lunarlink Network Around the Moon",
+      "category": "Trending",
+      "excerpt": "SpaceX has asked the US Federal Communications Commission to approve Lunarlink, a proposed 605-satellite network for communications, navigation and imaging on the Moon and for spacecraft travelling there.",
+      "url": "trending.html#spacex-seeks-approval-605-satellite-lunarlink-network-moon",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80"
+  },
+  {
+      "title": "Leeds Thrash Hull 5-0 to Go Fourth as Manchester City Held at Everton",
+      "category": "Sports",
+      "excerpt": "Leeds United thrashed Hull City 5-0 to climb into the Premier League top four on Tuesday, while Everton held Manchester City 0-0 and Brighton drew 1-1 at Tottenham.",
+      "url": "sports.html#leeds-thrash-hull-5-0-fourth-manchester-city-held-everton",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Kapp 71 and Tryon Five-For Level South Africa Women's T20 Series With India",
+      "category": "Sports",
+      "excerpt": "Marizanne Kapp made 71 off 39 balls and Chloe Tryon took a career-best 5 for 16 as South Africa beat India by 29 runs in Potchefstroom to level the women's T20 series 1-1 and end India's 12-match winning run.",
+      "url": "sports.html#kapp-71-tryon-five-for-level-south-africa-women-t20-series-india",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Pritchard Scores 28 as Celtics Beat Cavaliers 134-120 for 12th Straight Win",
+      "category": "Sports",
+      "excerpt": "Payton Pritchard scored 28 points with seven three-pointers off the bench as the Boston Celtics beat the Cleveland Cavaliers 134-120 on Monday night for their 12th straight win.",
+      "url": "sports.html#pritchard-scores-28-celtics-beat-cavaliers-134-120-12th-straight",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+      "title": "Broadway Christmas Week Box Office Hits $56.3 Million, Best in Eight Years",
+      "category": "Entertainment",
+      "excerpt": "Broadway's 38 productions grossed $56,348,571 in the week ending 27 December, up 12.5 percent on the prior week and the industry's biggest Christmas week in eight years, led by Hamilton.",
+      "url": "entertainment.html#broadway-christmas-week-box-office-56-3-million-best-eight-years",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
+  {
+      "title": "Hasina Turned Back at Benapole and Vows to Try Again as Violence Kills at Least 14",
+      "category": "Politics",
+      "excerpt": "Sheikh Hasina reached the Petrapole checkpoint on Monday but turned back without entering Bangladesh, saying she would try again next month, while clashes across the country killed at least 14 people.",
+      "url": "politics.html#hasina-turned-back-benapole-vows-try-again-violence-kills-14",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+      "title": "Former Captain Mashrafe Mortaza Arrested in Dhaka as Police Seek 10-Day Remand",
+      "category": "News",
+      "excerpt": "Former Bangladesh cricket captain Mashrafe Bin Mortaza and his father were arrested in Mirpur on Monday night, with detectives alleging he financed and organised recent violence, allegations not yet tested in court.",
+      "url": "news.html#mashrafe-mortaza-arrested-dhaka-police-seek-10-day-remand",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "NCP Activists Demolish Awami League Headquarters in Dhaka After Failed Return",
+      "category": "Politics",
+      "excerpt": "National Citizen Party activists began demolishing the banned Awami League's central office in Gulistan on Monday afternoon, hours after Sheikh Hasina turned back from the border, and the Jatiya Party office was later set on fire.",
+      "url": "politics.html#ncp-activists-demolish-awami-league-headquarters-dhaka",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80"
+  },
+  {
+      "title": "44 Parties Condemn India Over Hasina Border Bid as Embassy Siege Planned for December 31",
+      "category": "Politics",
+      "excerpt": "Forty-four political parties condemned what they alleged was India's administrative help for Sheikh Hasina's attempted entry, while Islami Andolan Bangladesh announced a siege of the Indian High Commission on 31 December.",
+      "url": "politics.html#44-parties-condemn-india-hasina-border-bid-embassy-siege-december-31",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "US Strikes Havana Port as Cuba Cuts Ties and UN Security Council Meets Tuesday",
+      "category": "News",
+      "excerpt": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, Cuba severed diplomatic relations, and the UN Security Council is due to hold an emergency meeting on Tuesday.",
+      "url": "news.html#us-strikes-havana-port-cuba-cuts-ties-un-security-council-tuesday",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80"
+  },
+  {
+      "title": "Putin Apologises to Finland After Admitting Russian Missile Entered Its Airspace",
+      "category": "News",
+      "excerpt": "Vladimir Putin admitted the cruise missile shot down over Finland last week was Russian, blamed a technical malfunction and apologised to President Alexander Stubb in a 45-minute phone call on Monday.",
+      "url": "news.html#putin-apologises-finland-admitting-russian-missile-entered-airspace",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1541185934-01b600ea069c?w=800&q=80"
+  },
+  {
+      "title": "Bomb Cyclone Batters US East Coast, Killing at Least Three and Cutting Power to 680,000",
+      "category": "News",
+      "excerpt": "A fast-strengthening nor'easter classed as a bomb cyclone hit the US East Coast on Monday, killing at least three people, cutting power to about 680,000 customers and cancelling more than 1,100 flights.",
+      "url": "news.html#bomb-cyclone-batters-us-east-coast-killing-three-power-680000",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1477601263568-180e2c6d046e?w=800&q=80"
+  },
+  {
+      "title": "Two Inmates Killed in Kushtia Jail Unrest After Prisoners Hold Seven Guards Hostage",
+      "category": "News",
+      "excerpt": "Two inmates were killed and several people injured during unrest at Kushtia District Jail on Monday, after prisoners held seven guards hostage and set fire to stores inside the overcrowded facility.",
+      "url": "news.html#two-inmates-killed-kushtia-jail-unrest-seven-guards-hostage",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80"
+  },
+  {
+      "title": "BSEC Clears First IPOs in Nearly Three Years as Two Firms Seek Tk 435 Crore",
+      "category": "Economic",
+      "excerpt": "Bangladesh's securities regulator conditionally cleared two companies to raise a combined Tk 434.65 crore through IPOs, the first such clearance in nearly three years, led by Confidence Power and Energy.",
+      "url": "economic.html#bsec-clears-first-ipos-nearly-three-years-two-firms-tk435-crore",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Garment Net Exports Rise 11.2 Percent to $6.77 Billion in July-September Quarter",
+      "category": "Economic",
+      "excerpt": "Bangladesh's garment sector earned $6.77 billion in net export earnings in the July-September quarter, up 11.2 percent from a year earlier, with value addition reaching 64.20 percent, Bangladesh Bank said.",
+      "url": "economic.html#garment-net-exports-rise-11-2-percent-6-77-billion-quarter",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80"
+  },
+  {
+      "title": "Former OpenAI and Anthropic Researchers Allege Safety Standards Were Lowered",
+      "category": "Trending",
+      "excerpt": "Sworn declarations from seven AI researchers allege major labs waived safety reviews and backtracked on commitments, claims OpenAI and Anthropic broadly dispute, court documents filed this month show.",
+      "url": "trending.html#former-openai-anthropic-researchers-allege-safety-standards-lowered",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "Bedingham's Career-Best 182 Puts South Africa 385 Ahead of England at Centurion",
+      "category": "Sports",
+      "excerpt": "David Bedingham scored a career-best 182 off 218 balls as South Africa reached 405 for 9 on day three at Centurion, building a 385-run lead over England in the second Test.",
+      "url": "sports.html#bedingham-career-best-182-south-africa-385-ahead-england-centurion",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=800&q=80"
+  },
+  {
+      "title": "Barrett Scores 27 as Raptors Beat Pelicans 108-95 to End Three-Game Skid",
+      "category": "Sports",
+      "excerpt": "RJ Barrett scored 27 points and Immanuel Quickley added 23 as the Toronto Raptors beat the New Orleans Pelicans 108-95 on Monday, snapping a three-game losing streak.",
+      "url": "sports.html#barrett-scores-27-raptors-beat-pelicans-108-95-end-skid",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+      "title": "Disney Becomes First Studio to Pass $6 Billion at the 2026 Global Box Office",
+      "category": "Entertainment",
+      "excerpt": "Walt Disney Studios passed $6 billion in worldwide ticket sales for 2026, the first studio to reach the mark this year, carried over the line by Avengers: Doomsday over the Christmas weekend.",
+      "url": "entertainment.html#disney-first-studio-pass-6-billion-2026-global-box-office",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80"
+  },
+  {
+      "title": "Kashmir Avalanche Toll Rises to 18 as Bodies of Four Soldiers Are Recovered",
+      "category": "News",
+      "excerpt": "Rescuers recovered the bodies of four soldiers and two civilians on Monday after avalanches in north Kashmir, with reported death tolls from the snow reaching 16 in the valley and 18 across Jammu and Kashmir.",
+      "url": "news.html#kashmir-avalanche-toll-rises-18-bodies-four-soldiers-recovered",
+      "date": "2026-12-29",
+      "img": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+  },
+  {
+      "title": "Disasi Header Holds Leaders Arsenal to 1-1 Draw at Crystal Palace",
+      "category": "Sports",
+      "excerpt": "Axel Disasi headed a late equaliser as Crystal Palace drew 1-1 with Premier League leaders Arsenal at Selhurst Park.",
+      "url": "sports.html#disasi-header-holds-leaders-arsenal-to-1-1-draw-at-crystal-palace",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Rashford Ends Two-Year United Drought in 2-0 Win Over Forest",
+      "category": "Sports",
+      "excerpt": "Marcus Rashford scored his first Manchester United goal in 756 days as United beat Nottingham Forest 2-0 at Old Trafford.",
+      "url": "sports.html#rashford-ends-two-year-united-drought-in-2-0-win-over-forest",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Bedingham Hits 182 as South Africa Build 385-Run Lead Over England",
+      "category": "Sports",
+      "excerpt": "David Bedingham scored 182 as South Africa reached 405 for nine and a 385-run lead over England at Centurion.",
+      "url": "sports.html#bedingham-hits-182-as-south-africa-build-385-run-lead-over-england",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+      "title": "Frank Ocean Returns With First New Song in Years on Instagram",
+      "category": "Entertainment",
+      "excerpt": "Frank Ocean posted an untitled Christmas-themed song on Instagram, his first new music since 2021.",
+      "url": "entertainment.html#frank-ocean-returns-with-first-new-song-in-years-on-instagram",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+  },
+  {
+      "title": "Bing Crosby Tops Billboard 200 Again After Nearly 69 Years",
+      "category": "Entertainment",
+      "excerpt": "Bing Crosby's Ultimate Christmas reached No. 1 on the Billboard 200, his first chart-topper since 1958.",
+      "url": "entertainment.html#bing-crosby-tops-billboard-200-again-after-nearly-69-years",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+  },
+  {
+      "title": "Trump Calls Federal Reserve America's Most Dangerous Enemy",
+      "category": "Economic",
+      "excerpt": "President Donald Trump attacked the Federal Reserve as the country's biggest enemy and demanded the lowest interest rates in the world.",
+      "url": "economic.html#trump-calls-federal-reserve-america-s-most-dangerous-enemy",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Hong Kong Exports Jump 43.3 Percent in November on AI Demand",
+      "category": "Economic",
+      "excerpt": "Hong Kong exports rose 43.3 percent year on year in November as AI-related electronics shipments kept flowing.",
+      "url": "economic.html#hong-kong-exports-jump-43-3-percent-in-november-on-ai-demand",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Student-Backed Professor Saicic Wins Serbia Presidential Election",
+      "category": "Politics",
+      "excerpt": "Radomir Saicic won Serbia's presidential election with about 84.7 percent of the vote, early official results show.",
+      "url": "politics.html#student-backed-professor-saicic-wins-serbia-presidential-election",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Ukraine Says It Hit Russia With Only Its Own Ballistic Missiles",
+      "category": "News",
+      "excerpt": "Ukraine said it struck a Russian missile-components plant using only domestically built missiles for the first time.",
+      "url": "news.html#ukraine-says-it-hit-russia-with-only-its-own-ballistic-missiles",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Beau Greaves Makes History as First Woman in Darts Last 16",
+      "category": "Trending",
+      "excerpt": "Beau Greaves beat Jack Drayton 4-2 to become the first woman to reach the PDC World Championship last 16.",
+      "url": "trending.html#beau-greaves-makes-history-as-first-woman-in-darts-last-16",
+      "date": "2026-12-28",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
   {
       "title": "Hasina Heads for Benapole Border as Crude Bombs Explode on Bangladesh Side",
       "category": "Politics",
