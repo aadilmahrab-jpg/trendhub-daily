@@ -1,5 +1,205 @@
 /* TrendHub Daily — all articles */
-var POSTS = [ {         "title": "Shai Gilgeous-Alexander Scores 40 on Return as Thunder Beat Bucks 116-104",         "category": "Sports",         "excerpt": "Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle as Oklahoma City beat Milwaukee 116-104.",         "url": "sports.html#shai-gilgeous-alexander-scores-40-on-return-as-thunder-beat-bucks-116-104",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Mikaela Shiffrin Wins Gosau Slalom for Record 111th World Cup Victory",         "category": "Sports",         "excerpt": "Mikaela Shiffrin led an American one-two in Gosau, Austria, for her first win of the season and 111th overall.",         "url": "sports.html#mikaela-shiffrin-wins-gosau-slalom-for-record-111th-world-cup-victory",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "BCI Origami Provisionally Wins Sydney to Hobart Overall by 10 Minutes",         "category": "Sports",         "excerpt": "New Caledonia's 10-metre BCI Origami beat defending champion Min River on corrected time in the Sydney to Hobart.",         "url": "sports.html#bci-origami-provisionally-wins-sydney-to-hobart-overall-by-10-minutes",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80" }, {         "title": "Chen, Baekhyun and Xiumin to Leave EXO on 8 January 2027",         "category": "Entertainment",         "excerpt": "SM Entertainment confirmed the three singers will no longer be EXO members when their contracts expire.",         "url": "entertainment.html#chen-baekhyun-and-xiumin-to-leave-exo-on-8-january-2027",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "Harry Potter Series Breaks HBO Record With 46.8 Million Viewers in Three Days",         "category": "Entertainment",         "excerpt": "The Harry Potter television premiere became the biggest series launch in HBO and HBO Max history.",         "url": "entertainment.html#harry-potter-series-breaks-hbo-record-with-46-8-million-viewers-in-three-days",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80" }, {         "title": "Wall Street Slips as Traders Await Federal Reserve Minutes",         "category": "Economic",         "excerpt": "US shares eased on Wednesday ahead of minutes from the Federal Reserve's December meeting.",         "url": "economic.html#wall-street-slips-as-traders-await-federal-reserve-minutes",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "BMW Recall Covers 720,796 US Cars Over Water Pump Fire Risk",         "category": "Economic",         "excerpt": "Owners of certain 2012 to 2018 BMW models are told to park outside until a free repair is ready.",         "url": "economic.html#bmw-recall-covers-720-796-us-cars-over-water-pump-fire-risk",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" }, {         "title": "Serbia Elects Student-Backed Professor Radomir Saicic as President",         "category": "Politics",         "excerpt": "Radomir Saicic won about 84.7 percent of the vote, ending Aleksandar Vucic's era in Serbia.",         "url": "politics.html#serbia-elects-student-backed-professor-radomir-saicic-as-president",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80" }, {         "title": "Zach Bryan and Wife Samantha Leonard Expecting Their First Baby",         "category": "News",         "excerpt": "Country singer Zach Bryan announced the pregnancy days before the couple's first wedding anniversary.",         "url": "news.html#zach-bryan-and-wife-samantha-leonard-expecting-their-first-baby",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80" }, {         "title": "Emily in Paris Final Season Tops Netflix Chart With 12.7 Million Views",         "category": "Trending",         "excerpt": "Season 6 of Emily in Paris debuted at No. 1 on Netflix's English-language TV chart in Christmas week.",         "url": "trending.html#emily-in-paris-final-season-tops-netflix-chart-with-12-7-million-views",         "date": "2026-12-30",         "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80" },
+var POSTS = [
+  {
+      "title": "Nahid Islam Demands Indian Envoy Be Declared Persona Non Grata",
+      "category": "Politics",
+      "excerpt": "NCP convener Nahid Islam demanded Indian High Commissioner Dinesh Trivedi be declared persona non grata and the home minister resign over the 28 December unrest.",
+      "url": "politics.html#nahid-islam-demands-indian-envoy-persona-non-grata",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Army Deployed in Five Districts as Nationwide Joint Operation Begins",
+      "category": "News",
+      "excerpt": "Troops entered Jashore, Gopalganj, Khulna, Bagerhat and Narail as a nationwide joint operation by the army, police, border guards and intelligence agencies took effect.",
+      "url": "news.html#bangladesh-army-deployed-five-districts-nationwide-joint-operation",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+      "title": "Rooppur Unit 1 Begins Trial Commercial Operation in Final Commissioning Stage",
+      "category": "News",
+      "excerpt": "Rooppur's first reactor entered trial commercial operation after the atomic energy regulator issued its licence, the final commissioning stage for Bangladesh's first nuclear plant.",
+      "url": "news.html#rooppur-unit-1-begins-trial-commercial-operation-final-commissioning",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+      "title": "Russia and Ukraine Begin New Year Ceasefire After Swapping 350 Prisoners Each",
+      "category": "News",
+      "excerpt": "A 48-hour New Year ceasefire took effect after Russia and Ukraine exchanged 350 prisoners of war each, with another 350 from each side due on 31 December.",
+      "url": "news.html#russia-ukraine-begin-new-year-ceasefire-swap-350-prisoners-each",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80"
+  },
+  {
+      "title": "Pope Leo Calls for Urgent US-Cuba Talks After Havana Strikes",
+      "category": "News",
+      "excerpt": "Pope Leo XIV urged sincere and constructive dialogue between the United States and Cuba, saying the Cuban people's welfare must guide every decision.",
+      "url": "news.html#pope-leo-calls-urgent-us-cuba-talks-havana-strikes",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+      "title": "Kim Jong Un Vows to Expand Nuclear Forces and Condemns US Strike on Cuba",
+      "category": "News",
+      "excerpt": "North Korea's leader pledged to further expand his nuclear forces and permanently cement the country as a nuclear weapons state, citing the US attack on Cuba.",
+      "url": "news.html#kim-jong-un-vows-expand-nuclear-forces-condemns-cuba-strike",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80"
+  },
+  {
+      "title": "Bangladesh Repays First Tk 5,000 Crore Sukuk That Built 37,335 Classrooms",
+      "category": "Economic",
+      "excerpt": "Bangladesh redeemed its first government sukuk, a Tk 5,000 crore Islamic bond issued in 2021 that financed 37,335 classrooms at government primary schools.",
+      "url": "economic.html#bangladesh-repays-first-tk5000-crore-sukuk-37335-classrooms",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Oil Slides as US Crude Inventories Jump by Nearly Five Million Barrels",
+      "category": "Economic",
+      "excerpt": "Brent crude fell 2.6 percent to $87.03 a barrel after US crude inventories rose 4.96 million barrels, against expectations of a small draw.",
+      "url": "economic.html#oil-slides-us-crude-inventories-jump-nearly-five-million-barrels",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80"
+  },
+  {
+      "title": "Five AI Chief Executives Called to Testify Before US Congress in February",
+      "category": "Trending",
+      "excerpt": "The heads of Anthropic, OpenAI, SpaceX, Google and Meta will testify together on AI safety at a House hearing on 9 February 2027.",
+      "url": "trending.html#five-ai-chief-executives-testify-us-congress-february",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+      "title": "Gemini Offline Chat Spotted in Google App With 2.6GB Download",
+      "category": "AI Tutorial",
+      "excerpt": "A teardown of the Google app suggests Gemini may soon offer offline chat, with an on-device model of about 2.6GB shown in the model picker.",
+      "url": "ai-tutorial.html#gemini-offline-chat-spotted-google-app-2-6gb-download",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80"
+  },
+  {
+      "title": "Utah Beats Miami 35-18 in Fiesta Bowl to Reach College Football Semifinals",
+      "category": "Sports",
+      "excerpt": "Wayshawn Parker rushed for 153 yards and two touchdowns as No. 2 Utah outscored Miami 28-8 in the second half of the Fiesta Bowl quarterfinal.",
+      "url": "sports.html#utah-beats-miami-35-18-fiesta-bowl-college-football-semifinals",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Doncic Scores 40 on Return as Lakers Beat Rockets 131-113",
+      "category": "Sports",
+      "excerpt": "Luka Doncic had 40 points and 10 assists in his return from a two-game absence, leading the Lakers past the third-place Rockets.",
+      "url": "sports.html#doncic-scores-40-return-lakers-beat-rockets-131-113",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80"
+  },
+  {
+      "title": "Celtics Beat Bulls 115-100 for 13th Straight Win as Tatum Shines",
+      "category": "Sports",
+      "excerpt": "Jayson Tatum scored 18 of his 24 points in the third quarter as Boston improved to 25-8 with a 115-100 win over Chicago.",
+      "url": "sports.html#celtics-beat-bulls-115-100-13th-straight-win-tatum",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+      "title": "New Year's Rockin' Eve Streams on Disney+ for the First Time Tonight",
+      "category": "Entertainment",
+      "excerpt": "Dick Clark's New Year's Rockin' Eve airs on ABC and livestreams on Disney+ for the first time, with Lainey Wilson headlining Times Square.",
+      "url": "entertainment.html#new-years-rockin-eve-streams-disney-plus-first-time",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80"
+  },
+  {
+      "title": "Japan's STARTO Countdown Concert Streams Worldwide on Netflix Tonight",
+      "category": "Entertainment",
+      "excerpt": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD livestreams from Tokyo Dome with 13 acts and 64 artists, hosted by Sho Sakurai.",
+      "url": "entertainment.html#japan-starto-countdown-concert-streams-netflix-tokyo-dome",
+      "date": "2026-12-31",
+      "img": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80"
+  },
+  {
+      "title": "Shai Gilgeous-Alexander Scores 40 on Return as Thunder Beat Bucks 116-104",
+      "category": "Sports",
+      "excerpt": "Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle as Oklahoma City beat Milwaukee 116-104.",
+      "url": "sports.html#shai-gilgeous-alexander-scores-40-on-return-as-thunder-beat-bucks-116-104",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Mikaela Shiffrin Wins Gosau Slalom for Record 111th World Cup Victory",
+      "category": "Sports",
+      "excerpt": "Mikaela Shiffrin led an American one-two in Gosau, Austria, for her first win of the season and 111th overall.",
+      "url": "sports.html#mikaela-shiffrin-wins-gosau-slalom-for-record-111th-world-cup-victory",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "BCI Origami Provisionally Wins Sydney to Hobart Overall by 10 Minutes",
+      "category": "Sports",
+      "excerpt": "New Caledonia's 10-metre BCI Origami beat defending champion Min River on corrected time in the Sydney to Hobart.",
+      "url": "sports.html#bci-origami-provisionally-wins-sydney-to-hobart-overall-by-10-minutes",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+      "title": "Chen, Baekhyun and Xiumin to Leave EXO on 8 January 2027",
+      "category": "Entertainment",
+      "excerpt": "SM Entertainment confirmed the three singers will no longer be EXO members when their contracts expire.",
+      "url": "entertainment.html#chen-baekhyun-and-xiumin-to-leave-exo-on-8-january-2027",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+  },
+  {
+      "title": "Harry Potter Series Breaks HBO Record With 46.8 Million Viewers in Three Days",
+      "category": "Entertainment",
+      "excerpt": "The Harry Potter television premiere became the biggest series launch in HBO and HBO Max history.",
+      "url": "entertainment.html#harry-potter-series-breaks-hbo-record-with-46-8-million-viewers-in-three-days",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
+  {
+      "title": "Wall Street Slips as Traders Await Federal Reserve Minutes",
+      "category": "Economic",
+      "excerpt": "US shares eased on Wednesday ahead of minutes from the Federal Reserve's December meeting.",
+      "url": "economic.html#wall-street-slips-as-traders-await-federal-reserve-minutes",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "BMW Recall Covers 720,796 US Cars Over Water Pump Fire Risk",
+      "category": "Economic",
+      "excerpt": "Owners of certain 2012 to 2018 BMW models are told to park outside until a free repair is ready.",
+      "url": "economic.html#bmw-recall-covers-720-796-us-cars-over-water-pump-fire-risk",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+      "title": "Serbia Elects Student-Backed Professor Radomir Saicic as President",
+      "category": "Politics",
+      "excerpt": "Radomir Saicic won about 84.7 percent of the vote, ending Aleksandar Vucic's era in Serbia.",
+      "url": "politics.html#serbia-elects-student-backed-professor-radomir-saicic-as-president",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+      "title": "Zach Bryan and Wife Samantha Leonard Expecting Their First Baby",
+      "category": "News",
+      "excerpt": "Country singer Zach Bryan announced the pregnancy days before the couple's first wedding anniversary.",
+      "url": "news.html#zach-bryan-and-wife-samantha-leonard-expecting-their-first-baby",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80"
+  },
+  {
+      "title": "Emily in Paris Final Season Tops Netflix Chart With 12.7 Million Views",
+      "category": "Trending",
+      "excerpt": "Season 6 of Emily in Paris debuted at No. 1 on Netflix's English-language TV chart in Christmas week.",
+      "url": "trending.html#emily-in-paris-final-season-tops-netflix-chart-with-12-7-million-views",
+      "date": "2026-12-30",
+      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
   {
       "title": "Bangladesh Death Toll Rises to 17 as Mashrafe Gets Six-Day Remand",
       "category": "Politics",
