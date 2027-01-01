@@ -1,5 +1,125 @@
 /* TrendHub Daily — all articles */
-var POSTS = [ {"title":"Penn State Rally Past Kentucky 27-20 to Win Music City Bowl","category":"Sports","excerpt":"Penn State beat No. 24 Kentucky 27-20 in the Music City Bowl in Nashville on Wednesday.","url":"sports.html#penn-state-rally-past-kentucky-27-20-to-win-music-city-bowl","date":"2026-12-31","img":"https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"}, {"title":"Auburn Rout Louisville 61-17 for Record Gator Bowl Score","category":"Sports","excerpt":"No. 23 Auburn beat Louisville 61-17 in the Gator Bowl in Jacksonville on Wednesday.","url":"sports.html#auburn-rout-louisville-61-17-for-record-gator-bowl-score","date":"2026-12-31","img":"https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"}, {"title":"Knicks Hold Off Jazz 115-111 After Leading by 20","category":"Sports","excerpt":"The New York Knicks beat the Utah Jazz 115-111 on Wednesday night.","url":"sports.html#knicks-hold-off-jazz-115-111-after-leading-by-20","date":"2026-12-31","img":"https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"}, {"title":"Harry Potter Series Sets HBO Record With 46.8 Million Viewers","category":"Entertainment","excerpt":"The new Harry Potter television series drew 46.8 million global viewers in its first three days.","url":"entertainment.html#harry-potter-series-sets-hbo-record-with-46-8-million-viewers","date":"2026-12-31","img":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"}, {"title":"Lil Wayne to Receive First Hollywood Walk of Fame Star of 2027","category":"Entertainment","excerpt":"Lil Wayne will receive the 2,867th Hollywood Walk of Fame star, the first of 2027.","url":"entertainment.html#lil-wayne-to-receive-first-hollywood-walk-of-fame-star-of-2027","date":"2026-12-31","img":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"}, {"title":"Woolworths Says Cyberattacks Cut Sales by A$1 Billion","category":"Economic","excerpt":"Australian grocer Woolworths said cyberattacks had cut its sales by about A$1 billion.","url":"economic.html#woolworths-says-cyberattacks-cut-sales-by-a-1-billion","date":"2026-12-31","img":"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"}, {"title":"Bitcoin Reclaims $50,000 in Year-End Rally","category":"Economic","excerpt":"Bitcoin rallied about 4.5 percent to climb back above $50,000 on the final day of 2026.","url":"economic.html#bitcoin-reclaims-50-000-in-year-end-rally","date":"2026-12-31","img":"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"}, {"title":"Trump Bans Money Transfers From US to Somalia","category":"Politics","excerpt":"US President Donald Trump has banned money transfers from the United States to Somalia.","url":"politics.html#trump-bans-money-transfers-from-us-to-somalia","date":"2026-12-31","img":"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"}, {"title":"Trump Ends Trade Preferences for South Africa and Rwanda","category":"Politics","excerpt":"President Donald Trump signed a proclamation ending South Africa's and Rwanda's AGOA status.","url":"politics.html#trump-ends-trade-preferences-for-south-africa-and-rwanda","date":"2026-12-31","img":"https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"}, {"title":"UN Peacekeeping Mission in Lebanon Ends After 48 Years","category":"News","excerpt":"The mandate of the UN Interim Force in Lebanon formally expired on 31 December after 48 years.","url":"news.html#un-peacekeeping-mission-in-lebanon-ends-after-48-years","date":"2026-12-31","img":"https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&q=80"}, {"title":"Japan Warns of Heavy Snow From New Year's Day, Up to 100cm in 24 Hours","category":"News","excerpt":"Japan has warned of heavy snow from New Year's Day, with up to 100 centimetres possible in 24 hours.","url":"news.html#japan-warns-of-heavy-snow-from-new-year-s-day-up-to-100cm-in-24-hours","date":"2026-12-31","img":"https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&q=80"}, {"title":"Max Dowman Signs First Professional Arsenal Contract at 17","category":"Trending","excerpt":"Arsenal midfielder Max Dowman has signed his first professional contract on his seventeenth birthday.","url":"trending.html#max-dowman-signs-first-professional-arsenal-contract-at-17","date":"2026-12-31","img":"https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"}, {"title":"Canada Breach Settlement Claim Deadline Set for 3 February 2027","category":"Trending","excerpt":"Canadians affected by the 2020 government-account breach have until 3 February 2027 to submit claims.","url":"trending.html#canada-breach-settlement-claim-deadline-set-for-3-february-2027","date":"2026-12-31","img":"https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"},
+var POSTS = [
+  {
+        "title": "Tarique Rahman Sends New Year Gifts to Modi and Five Regional Leaders",
+        "category": "Politics",
+        "excerpt": "Prime Minister Tarique Rahman sent New Year gifts and greetings to Narendra Modi and leaders of Pakistan, Maldives, Nepal, Bhutan and Sri Lanka.",
+        "url": "politics.html#tarique-rahman-sends-new-year-gifts-modi-five-regional-leaders",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+        "title": "Dhaka Rings in 2027 With Fireworks Despite Police Ban",
+        "category": "News",
+        "excerpt": "Fireworks and sky lanterns lit up Dhaka at midnight despite a DMP ban, and a rooftop fire was reported in Mirpur.",
+        "url": "news.html#dhaka-rings-in-2027-fireworks-despite-police-ban",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80"
+  },
+  {
+        "title": "New Year Brings New Rules for Train Tickets, Bank Lockers and Mobile Phones in Bangladesh",
+        "category": "Economic",
+        "excerpt": "Advance train tickets now open seven days ahead, bank lockers face new restrictions, and mobile handset registration begins in phases.",
+        "url": "economic.html#new-year-new-rules-train-tickets-bank-lockers-mobile-phones-bangladesh",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80"
+  },
+  {
+        "title": "Dhaka International Trade Fair Opens Today With 378 Stalls",
+        "category": "Economic",
+        "excerpt": "The 31st Dhaka International Trade Fair opens at Purbachal with 378 pavilions and stalls and 12 foreign companies.",
+        "url": "economic.html#dhaka-international-trade-fair-opens-378-stalls-purbachal",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1531058020387-3be344556be6?w=800&q=80"
+  },
+  {
+        "title": "Kashmir Avalanche Death Toll Reaches at Least 60 as Rescue Continues",
+        "category": "News",
+        "excerpt": "Avalanches and snow incidents across Jammu and Kashmir and Ladakh have killed at least 60 people as rescue efforts continue.",
+        "url": "news.html#kashmir-avalanche-death-toll-at-least-60-rescue-continues",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&q=80"
+  },
+  {
+        "title": "Russia and Ukraine Trade Truce Violation Claims on First Day of New Year Ceasefire",
+        "category": "News",
+        "excerpt": "Ukraine reported 3,940 Russian violations and three civilian deaths, while Russia alleged about 420 Ukrainian violations.",
+        "url": "news.html#russia-ukraine-trade-truce-violation-claims-new-year-ceasefire",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+        "title": "Brent Oil Jumps Above $90 as Trump Weighs New Strikes on Iran",
+        "category": "Economic",
+        "excerpt": "Brent settled up 7.1 percent at $90.33 after President Trump said he had not yet decided on resuming major strikes on Iran.",
+        "url": "economic.html#brent-oil-jumps-above-90-trump-weighs-iran-strikes",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+        "title": "Trump Raises Tariff on Canadian Cars to 35 Percent",
+        "category": "Politics",
+        "excerpt": "President Trump signed a proclamation setting a 35 percent tariff on Canadian passenger vehicles and core auto parts, short of a threatened 50 percent.",
+        "url": "politics.html#trump-raises-tariff-canadian-cars-35-percent",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80"
+  },
+  {
+        "title": "US Copper Tariff of 15 Percent Takes Effect on New Year's Day",
+        "category": "Economic",
+        "excerpt": "A 15 percent tariff on refined copper imports begins on 1 January 2027 and is scheduled to rise to 30 percent in 2028.",
+        "url": "economic.html#us-copper-tariff-15-percent-takes-effect-new-years-day",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1565043666747-69f6646db940?w=800&q=80"
+  },
+  {
+        "title": "Grok 5 Enters Closed Beta at $1 per Million Input Tokens",
+        "category": "Trending",
+        "excerpt": "xAI opened a closed Grok 5 beta on 31 December with pricing of $1 per million input tokens, with API access still invite-only.",
+        "url": "trending.html#grok-5-enters-closed-beta-one-dollar-million-tokens",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+        "title": "Anthropic Says It Blocked Coordinated Cyberattack and Makes Security Top 2027 Priority",
+        "category": "Trending",
+        "excerpt": "Anthropic said it repelled attacks in the same window as the Google Gemini code theft, with no evidence models or customer data were compromised.",
+        "url": "trending.html#anthropic-blocked-coordinated-cyberattack-security-top-priority-2027",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+        "title": "Gemini Flash Prices Double Today as Google Raises AI Rates",
+        "category": "AI Tutorial",
+        "excerpt": "Gemini 3.8 and 3.6 Flash input prices rose from $0.75 to $1.50 per million tokens on 1 January, with output doubling to $7.50.",
+        "url": "ai-tutorial.html#gemini-flash-prices-double-google-raises-ai-rates",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80"
+  },
+  {
+        "title": "Mitchell Scores Season-High 42 as Cavaliers Beat Clippers 135-123",
+        "category": "Sports",
+        "excerpt": "Donovan Mitchell scored 42 points with nine assists and Evan Mobley added 21 points and 10 rebounds in Cleveland's win over the Clippers.",
+        "url": "sports.html#mitchell-season-high-42-cavaliers-beat-clippers-135-123",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+  },
+  {
+        "title": "Wembanyama Leads Spurs to Seventh Straight Win Over Hornets",
+        "category": "Sports",
+        "excerpt": "Victor Wembanyama recorded 31 points and 13 rebounds as San Antonio beat Charlotte 115-93, ending the Hornets' five-game streak.",
+        "url": "sports.html#wembanyama-leads-spurs-seventh-straight-win-hornets-115-93",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800&q=80"
+  },
+  {
+        "title": "Avengers Doomsday Passes Five Million Admissions in South Korea",
+        "category": "Entertainment",
+        "excerpt": "Avengers: Doomsday reached 5,049,877 Korean admissions on its 17th day and has held the No. 1 spot since opening.",
+        "url": "entertainment.html#avengers-doomsday-passes-five-million-admissions-south-korea",
+        "date": "2027-01-01",
+        "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
   {
       "title": "Nahid Islam Demands Indian Envoy Be Declared Persona Non Grata",
       "category": "Politics",
