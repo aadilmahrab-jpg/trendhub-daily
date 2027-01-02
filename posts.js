@@ -1,6 +1,126 @@
 /* TrendHub Daily — all articles */
 var POSTS = [
   {
+        "title": "Awami League Calls 48-Hour Nationwide Hartal for January 2 and 3",
+        "category": "Politics",
+        "excerpt": "The Awami League announced a 48-hour general strike for 2 and 3 January demanding Prime Minister Tarique Rahman's resignation.",
+        "url": "politics.html#awami-league-calls-48-hour-nationwide-hartal-january-2-3",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+        "title": "Six Killed in Gopalganj Clashes as Section 144 Imposed District-Wide",
+        "category": "News",
+        "excerpt": "At least six people were killed and 20 injured in Tungipara, Gopalganj, and authorities imposed indefinite Section 144 restrictions.",
+        "url": "news.html#six-killed-gopalganj-clashes-section-144-imposed",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+        "title": "Modi Replies to Tarique Rahman's Call for a Reset in Bangladesh-India Ties",
+        "category": "Politics",
+        "excerpt": "Narendra Modi thanked Tarique Rahman for New Year wishes and said he hopes to advance shared aspirations between the two countries.",
+        "url": "politics.html#modi-replies-tarique-rahman-call-reset-bangladesh-india-ties",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+        "title": "Bangladesh Foreign Exchange Reserves Fall Below $29 Billion",
+        "category": "Economic",
+        "excerpt": "Reserves stood at $28.56 billion on 30 December under the IMF BPM6 method, Bangladesh Bank said.",
+        "url": "economic.html#bangladesh-foreign-exchange-reserves-fall-below-29-billion",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80"
+  },
+  {
+        "title": "Chattogram Port Sets Container Record as Surplus Jumps 67 Percent",
+        "category": "Economic",
+        "excerpt": "Chattogram Port handled a record 3.5 million TEUs in 2026 and its pre-tax surplus rose to Tk 52.5 billion.",
+        "url": "economic.html#chattogram-port-container-record-surplus-jumps-67-percent",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=800&q=80"
+  },
+  {
+        "title": "Bangladesh Plans $55.4 Billion Borrowing in Fiscal 2027, Mostly to Refinance Debt",
+        "category": "Economic",
+        "excerpt": "The government plans to borrow Tk 6.93 trillion in 2026-27, with nearly two-thirds earmarked to refinance maturing debt.",
+        "url": "economic.html#bangladesh-plans-55-4-billion-borrowing-fiscal-2027-refinance-debt",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+        "title": "US and Israel Launch Strikes on Iran as Tehran Responds With Missiles",
+        "category": "News",
+        "excerpt": "The United States and Israel launched joint air strikes against Iran, and Tehran responded with missiles, reports said on Saturday.",
+        "url": "news.html#us-israel-launch-strikes-iran-tehran-responds-missiles",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&q=80"
+  },
+  {
+        "title": "Air Strikes in Yemen Kill 17 as Houthis Blame Saudi Arabia",
+        "category": "News",
+        "excerpt": "At least 17 people were killed in two air strikes in Houthi-held Yemen, the group's health ministry said.",
+        "url": "news.html#air-strikes-yemen-kill-17-houthis-blame-saudi-arabia",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+  },
+  {
+        "title": "EU Ban on Russian Liquefied Natural Gas Takes Full Effect",
+        "category": "News",
+        "excerpt": "The European Union's ban on Russian LNG took full effect on Friday, closing a major energy route into the bloc.",
+        "url": "news.html#eu-ban-russian-liquefied-natural-gas-takes-full-effect",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&q=80"
+  },
+  {
+        "title": "Anthropic Admits Claude Chat Titles and Location Data Went to Vendor Sift",
+        "category": "Trending",
+        "excerpt": "Anthropic said it unintentionally sent Claude chat titles and some location data to fraud-prevention firm Sift for more than two years.",
+        "url": "trending.html#anthropic-claude-chat-titles-location-data-vendor-sift",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+  },
+  {
+        "title": "New York AI Law Takes Effect: Big Labs Must Report Incidents in 72 Hours",
+        "category": "AI Tutorial",
+        "excerpt": "New York's RAISE Act took effect on 1 January, requiring six registered frontier AI developers to report serious incidents within 72 hours.",
+        "url": "ai-tutorial.html#new-york-ai-law-big-labs-report-incidents-72-hours",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+  },
+  {
+        "title": "Calvert-Lewin Haunts Everton as Leeds Win 3-1 to Go Fourth",
+        "category": "Sports",
+        "excerpt": "Dominic Calvert-Lewin set up the opener and scored the third as Leeds beat Everton 3-1 at Elland Road.",
+        "url": "sports.html#calvert-lewin-haunts-everton-leeds-win-3-1-fourth",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
+  },
+  {
+        "title": "Manik Overhead Kick Sends Police FC Top as Bashundhara Kings Lose Unbeaten Run",
+        "category": "Sports",
+        "excerpt": "Bangladesh Police FC beat defending champions Bashundhara Kings 1-0 in Gazipur to move top of the Bangladesh Football League.",
+        "url": "sports.html#manik-overhead-kick-police-fc-top-bashundhara-kings-unbeaten-run",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800&q=80"
+  },
+  {
+        "title": "Reviving the BPL Is the BCB's Biggest Test of 2027",
+        "category": "Sports",
+        "excerpt": "The BPL Governing Council has met as the Tamim Iqbal-led BCB weighs a December relaunch with five teams.",
+        "url": "sports.html#reviving-bpl-bcb-biggest-test-2027",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800&q=80"
+  },
+  {
+        "title": "Hulu Adds Twilight and John Wick Films to Start 2027",
+        "category": "Entertainment",
+        "excerpt": "Nine films from the Twilight and John Wick franchises arrived on Hulu on New Year's Day, leading its January 2027 lineup.",
+        "url": "entertainment.html#hulu-adds-twilight-john-wick-films-start-2027",
+        "date": "2027-01-02",
+        "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80"
+  },
+  {
         "title": "Tarique Rahman Sends New Year Gifts to Modi and Five Regional Leaders",
         "category": "Politics",
         "excerpt": "Prime Minister Tarique Rahman sent New Year gifts and greetings to Narendra Modi and leaders of Pakistan, Maldives, Nepal, Bhutan and Sri Lanka.",
